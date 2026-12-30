@@ -1,0 +1,149 @@
+---
+import type { CanonicalQuestionRecord } from '../../data/assignments/types';
+import InteractiveQuestion from './InteractiveQuestion.astro';
+import QuestionProgress from './QuestionProgress.astro';
+
+interface Props {
+  title: string;
+  questions: CanonicalQuestionRecord[];
+  defaultView?: 'single' | 'all';
+  showLectureLink?: boolean;
+  showAssignmentLink?: boolean;
+  instanceKey?: string;
+}
+
+const {
+  title,
+  questions,
+  defaultView = 'single',
+  showLectureLink = true,
+  showAssignmentLink = false,
+  instanceKey = 'quiz',
+} = Astro.props;
+
+const questionIds = questions.map((q) => q.id);
+---
+
+<div
+  class="iq-quiz-shell"
+  data-assignment-quiz
+  data-quiz-mode="study"
+  data-exam-submitted="false"
+  data-default-view={defaultView}
+>
+  <QuestionProgress title={`التقدم في: ${title}`} questionIds={questionIds} />
+
+  <!-- Mode & Layout Toolbar -->
+  <div class="iq-quiz-toolbar no-print" role="toolbar" aria-label="أوضاع التدريب وطريقة العرض">
+    <div class="iq-mode-group" role="group" aria-label="اختيار وضع التدريب">
+      <button type="button" class="btn btn-sm btn-primary" data-quiz-mode-btn="study" aria-pressed="true">
+        📖 وضع المذاكرة (Study)
+      </button>
+      <button type="button" class="btn btn-sm" data-quiz-mode-btn="exam" aria-pressed="false">
+        ⏱ وضع الامتحان (Exam)
+      </button>
+      <button type="button" class="btn btn-sm" data-quiz-mode-btn="review" aria-pressed="false">
+        🔍 وضع المراجعة (Review)
+      </button>
+    </div>
+
+    <div class="iq-view-group" role="group" aria-label="طريقة عرض الأسئلة">
+      <button
+        type="button"
+        class:list={['btn btn-sm', { 'btn-primary': defaultView === 'single' }]}
+        data-quiz-view-btn="single"
+      >
+        سؤال بسؤال
+      </button>
+      <button
+        type="button"
+        class:list={['btn btn-sm', { 'btn-primary': defaultView === 'all' }]}
+        data-quiz-view-btn="all"
+      >
+        عرض الكل ({questions.length})
+      </button>
+    </div>
+  </div>
+
+  <!-- Exam Mode Banner -->
+  <div class="callout callout-warning iq-exam-banner no-print" data-quiz-exam-banner hidden>
+    <div class="iq-exam-banner-inner">
+      <div>
+        <strong>وضع الامتحان مفعّل (Exam Mode):</strong> الإجابات الصحيحة والشروحات مخفية حتى تسليم الامتحان. أجب عن الأسئلة ثم اضغط «إنهاء وتسليم الامتحان» لحساب الدرجة.
+      </div>
+      <button type="button" class="btn btn-gold" data-quiz-submit-exam>
+        ✓ إنهاء وتسليم الامتحان — Submit Exam
+      </button>
+    </div>
+  </div>
+
+  <!-- Exam Final Results Summary -->
+  <div class="iq-exam-results no-print" data-quiz-exam-results role="region" aria-label="نتيجة الامتحان" hidden>
+    <div class="iq-exam-results-main">
+      <div class="iq-exam-score-label">نتيجة المحاولة الامتحانية</div>
+      <div class="iq-exam-score-val" data-exam-score-val dir="ltr">0 / {questions.length} (0%)</div>
+      <div class="iq-exam-score-breakdown" data-exam-score-breakdown></div>
+    </div>
+    <div class="iq-exam-results-actions">
+      <button type="button" class="btn btn-gold" data-quiz-retry-incorrect hidden>
+        ↻ إعادة محاولة الأسئلة الخاطئة فقط
+      </button>
+      <button type="button" class="btn" data-quiz-restart-exam>
+        إعادة الامتحان بالكامل
+      </button>
+    </div>
+  </div>
+
+  <!-- Review Mode Filter Bar -->
+  <div class="iq-review-bar no-print" data-quiz-review-bar hidden>
+    <span class="iq-review-label">تصفية وضع المراجعة:</span>
+    <button type="button" class="btn btn-sm btn-primary" data-review-filter="all">جميع الأسئلة</button>
+    <button type="button" class="btn btn-sm" data-review-filter="incorrect">الخاطئة وتحتاج مراجعة</button>
+    <button type="button" class="btn btn-sm" data-review-filter="unanswered">غير المجاب عنها</button>
+  </div>
+
+  <!-- Question Number Navigation Grid -->
+  <nav class="iq-qnav-panel no-print" aria-label="التنقل السريع بين أرقام الأسئلة">
+    <div class="iq-qnav-legend">
+      <span><strong aria-hidden="true">✓</strong> صحيح</span>
+      <span><strong aria-hidden="true">✗</strong> خطأ</span>
+      <span><strong aria-hidden="true">●</strong> مُختار</span>
+      <span><strong aria-hidden="true">○</strong> لم يُجب</span>
+    </div>
+    <div class="iq-qnav-grid">
+      {questions.map((q, idx) => (
+        <button
+          type="button"
+          class="iq-qnav-btn"
+          data-qnav-idx={String(idx)}
+          data-qnav-label={q.questionNumber}
+          data-qnav-state="unanswered"
+          aria-label={`${q.questionNumber} — لم يُجب`}
+        >
+          <span class="iq-qnav-num" dir="ltr">{q.questionNumber}</span>
+          <span class="iq-qnav-icon" data-qnav-icon aria-hidden="true">○</span>
+        </button>
+      ))}
+    </div>
+  </nav>
+
+  <!-- Interactive Question Cards -->
+  <div class="iq-quiz-cards">
+    {questions.map((q) => (
+      <InteractiveQuestion
+        item={q}
+        showLectureLink={showLectureLink}
+        showAssignmentLink={showAssignmentLink}
+        compactAnchor={true}
+        instanceKey={instanceKey}
+      />
+    ))}
+  </div>
+
+  <!-- Previous / Next Question Pager -->
+  <div class="iq-quiz-pager no-print" data-quiz-pager>
+    <button type="button" class="btn" data-quiz-prev>→ السؤال السابق (Previous)</button>
+    <span class="iq-pager-info" data-quiz-pager-info>السؤال 1 من {questions.length}</span>
+    <button type="button" class="btn btn-primary" data-quiz-next>السؤال التالي (Next) ←</button>
+  </div>
+</div>

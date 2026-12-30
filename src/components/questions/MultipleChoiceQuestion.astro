@@ -1,0 +1,34 @@
+---
+import { renderInline } from '../../lib/math-markdown';
+import type { QuestionChoice } from '../../data/assignments/types';
+
+interface Props {
+  questionId: string;
+  choices: QuestionChoice[];
+  multiSelect?: boolean;
+  instanceKey?: string;
+}
+
+const { questionId, choices, multiSelect = false, instanceKey = '' } = Astro.props;
+const groupName = instanceKey ? `q-${questionId}-${instanceKey}` : `q-${questionId}`;
+---
+
+<fieldset class="iq-fieldset" dir="ltr">
+  <legend class="sr-only">
+    {multiSelect ? 'Select all correct answers' : 'Select one answer'}
+  </legend>
+  <div class="iq-choices-list" role={multiSelect ? 'group' : 'radiogroup'}>
+    {choices.map((choice) => (
+      <label class="iq-choice">
+        <input
+          type={multiSelect ? 'checkbox' : 'radio'}
+          name={groupName}
+          value={choice.key}
+          data-choice-input
+        />
+        <span class="iq-choice-key" aria-hidden="true">{choice.label}</span>
+        <span class="iq-choice-text" set:html={renderInline(choice.text)} />
+      </label>
+    ))}
+  </div>
+</fieldset>

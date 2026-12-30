@@ -1,0 +1,428 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import Breadcrumbs from '../../components/navigation/Breadcrumbs.astro';
+import constants from '../../data/formulas/constants.json';
+import formulas from '../../data/formulas/formulas.json';
+import { pdfPageUrl } from '../../data/course';
+import { renderInline } from '../../lib/math-markdown';
+
+const FORMULA_EN_KEYWORDS: Record<string, string> = {
+  'تكميم الشحنة': 'quantization electric charge elementary',
+  'قانون كولوم (المقدار)': 'coulomb law electrostatic force',
+  'محصلة القوى المتجهة': 'vector resultant force components fx fy cos sin theta phi atan2 quadrant superposition',
+  'شدة المجال الكهربي': 'electric field intensity force',
+  'مجال شحنة نقطية': 'point charge electric field',
+  'كثافات الشحنة': 'charge density linear surface volume lambda sigma rho',
+  'الفيض الكهربي': 'electric flux phi',
+  'قانون جاوس': 'gauss law closed surface flux',
+  'مجال كرة عازلة ($r < a$)': 'insulating sphere inside electric field gauss',
+  'مجال سلك لا نهائي': 'infinite line wire charge electric field',
+  'مجال صفيحة لا نهائية': 'infinite plane sheet electric field',
+  'طاقة الوضع والشغل': 'potential energy work electric',
+  'فرق الجهد الكهربي': 'electric potential difference voltage volt',
+  'الجهد في مجال منتظم': 'uniform electric field potential',
+  'جهد شحنة نقطية': 'point charge potential',
+  'طاقة الوضع لنظام شحنات': 'system of charges potential energy',
+  'الإلكترون-فولت': 'electron volt ev energy',
+  'تعريف السعة': 'capacitance capacitor farad',
+  'المكثف متوازي الألواح': 'parallel plate capacitor',
+  'المكثف مع مادة عازلة': 'dielectric constant kappa capacitor',
+  'توصيل المكثفات': 'capacitors series parallel equivalent',
+  'الطاقة المخزنة في مكثف': 'energy stored capacitor',
+  'كثافة الطاقة الكهربية': 'electric energy density dielectric',
+  'التيار الكهربي وسرعة الانجراف': 'electric current drift velocity speed ampere',
+  'قانون أوم والمقاومة': 'ohm law resistance resistivity conductivity rho',
+  'القدرة الكهربية': 'electric power watt',
+  'البطارية والمقاومة الداخلية': 'emf battery internal resistance terminal voltage',
+  'توصيل المقاومات': 'resistors series parallel equivalent',
+  'قواعد كيرشوف': 'kirchhoff junction loop rules',
+  'القوة المغناطيسية على شحنة': 'magnetic force moving charge tesla',
+  'الحركة الدائرية في مجال مغناطيسي': 'circular motion magnetic field cyclotron radius period',
+  'قوة لورنتز': 'lorentz force electric magnetic',
+  'القوة المغناطيسية على سلك': 'magnetic force current carrying wire',
+  'الفيض المغناطيسي وقانون فراداي': 'magnetic flux faraday law induction weber',
+  'المولد الكهربي (AC Generator)': 'ac generator emf rotating coil',
+  'الحث الذاتي': 'self inductance inductor henry',
+  'القيم الفعالة (rms)': 'rms current voltage average power ac',
+  'المفاعلة الحثية والسعوية': 'inductive capacitive reactance xl xc',
+  'دائرة RLC على التوالي': 'rlc series circuit impedance phase angle resonance',
+  'طاقة الفوتون ومعامل الانكسار': 'photon energy planck refractive index wavelength',
+  'قانون سنيل والزاوية الحرجة': 'snell law refraction critical angle total internal reflection',
+  'معادلة المرايا والعدسات وقوة العدسة': 'mirror thin lens equation magnification focal length diopter lens power',
+};
+
+const CATEGORIES = [
+  { id: 'electrostatics', num: 2, ar: 'الكهرباء الساكنة وقانون كولوم', en: 'Electrostatics', lec: 1 },
+  { id: 'electric-field-gauss', num: 3, ar: 'المجال الكهربي وقانون جاوس', en: "Electric Field & Gauss's Law", lec: 2 },
+  { id: 'electric-potential', num: 4, ar: 'الجهد الكهربي وطاقة الوضع الكهربية', en: 'Electric Potential & Potential Energy', lec: 4 },
+  { id: 'capacitors-dielectrics', num: 5, ar: 'السعة الكهربية والمكثفات والمواد العازلة', en: 'Capacitors & Dielectrics', lec: 5 },
+  { id: 'current-resistance-dc', num: 6, ar: 'التيار الكهربي والمقاومة ودوائر التيار المستمر', en: 'Current, Resistance & DC Circuits', lec: 6 },
+  { id: 'kirchhoff', num: 7, ar: 'قواعد كيرشوف لتحليل الدوائر', en: "Kirchhoff's Rules", lec: 7 },
+  { id: 'magnetism-faraday', num: 8, ar: 'المغناطيسية وقانون فراداي للحث', en: "Magnetism & Faraday's Law", lec: 8 },
+  { id: 'ac-rlc', num: 9, ar: 'التيار المتردد ودوائر RLC', en: 'Alternating Current & RLC Circuits', lec: 9 },
+  { id: 'geometric-optics', num: 10, ar: 'البصريات الهندسية والمرايا والعدسات', en: 'Geometric Optics, Mirrors & Lenses', lec: 10 },
+];
+---
+
+<MainLayout
+  title="ورقة القوانين الشاملة والثوابت الفيزيائية"
+  description="ورقة القوانين الشاملة لمقرر الفيزياء 2 (PHY211): الثوابت الفيزيائية وجميع قوانين المنهج مع الرموز والوحدات وشروط الاستخدام ونسخ LaTeX."
+  wide={true}
+>
+  <Breadcrumbs items={[{ label: 'الرئيسية', href: '/' }, { label: 'ورقة القوانين الشاملة' }]} />
+
+  <header class="page-banner">
+    <div class="banner-meta-row">
+      <span class="banner-pill banner-pill-gold">7 ثوابت + {formulas.length} قانوناً</span>
+      <a href={pdfPageUrl(3)} target="_blank" rel="noopener" class="banner-pill">PDF ص 3–4</a>
+      <button type="button" class="banner-pill" style="cursor:pointer;" onclick="window.print()">طباعة ورقة القوانين</button>
+    </div>
+    <h1>ورقة القوانين الشاملة والثوابت الفيزيائية</h1>
+    <div class="banner-en">Comprehensive Formula Sheet & Fundamental Constants — PHY211</div>
+    <p class="banner-desc">
+      كافة الثوابت الفيزيائية الأساسية وقوانين المنهج العشر مصنّفة موضوعياً مع الرموز، وحدات SI، شروط الاستخدام، قواعد الإشارات والاتجاهات، وإمكانية البحث ونسخ صيغة LaTeX.
+    </p>
+  </header>
+
+  <section class="filter-bar no-print" aria-label="البحث والتصفية في ورقة القوانين">
+    <label for="formula-search" class="sr-only">ابحث باسم القانون أو الرمز أو المصطلح الإنجليزي</label>
+    <input
+      id="formula-search"
+      type="search"
+      class="filter-input"
+      placeholder="ابحث بالقانون أو الرمز (جاوس، Snell، RLC)..."
+    />
+
+    <label for="formula-cat-filter" class="sr-only">تصفية حسب الموضوع</label>
+    <select id="formula-cat-filter" class="filter-select">
+      <option value="all">جميع الموضوعات (10 محاور)</option>
+      <option value="constants">1. الثوابت الفيزيائية الأساسية</option>
+      {CATEGORIES.map((c) => (
+        <option value={c.id}>{c.num}. {c.ar}</option>
+      ))}
+    </select>
+
+    <label for="formula-lec-filter" class="sr-only">تصفية حسب المحاضرة</label>
+    <select id="formula-lec-filter" class="filter-select">
+      <option value="all">جميع المحاضرات</option>
+      {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => (
+        <option value={String(n)}>المحاضرة {n}</option>
+      ))}
+    </select>
+
+    <button type="button" id="formula-toggle-all" class="btn btn-sm">توسيع/طي كل الشروحات</button>
+    <span class="filter-count" id="formula-result-count">عرض {formulas.length} قانوناً</span>
+  </section>
+
+  <!-- 1. Fundamental Physical Constants -->
+  <section class="formula-group" id="sec-constants" data-formula-group="constants">
+    <div class="group-header">
+      <h2>1. الثوابت الفيزيائية الأساسية (<bdi class="en-term">Fundamental Physical Constants</bdi>)</h2>
+      <a href={pdfPageUrl(3)} target="_blank" rel="noopener" class="btn btn-sm">PDF ص 3</a>
+    </div>
+
+    <div class="table-wrapper" tabindex="0" role="region" aria-label="جدول الثوابت الفيزيائية الأساسية">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th scope="col">الثابت</th>
+            <th scope="col">الرمز</th>
+            <th scope="col">القيمة</th>
+            <th scope="col">وحدة SI</th>
+            <th scope="col" class="no-print">نسخ LaTeX</th>
+          </tr>
+        </thead>
+        <tbody>
+          {constants.map((c) => (
+            <tr id={c.id} data-constant-row data-search={`${c.name} ${c.symbol} ${c.symbolLatex} ${c.value} ${c.unit}`.toLowerCase()}>
+              <td><strong>{c.name}</strong></td>
+              <td set:html={renderInline(c.symbol)} />
+              <td set:html={renderInline(c.value)} />
+              <td set:html={renderInline(c.unit)} />
+              <td class="no-print">
+                <button
+                  type="button"
+                  class="btn btn-sm copy-latex-btn"
+                  data-copy-text={`${c.symbolLatex} = ${c.valueLatex}`}
+                >
+                  نسخ
+                </button>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 2..10. Subject Formula Categories -->
+  {CATEGORIES.map((cat) => {
+    const items = formulas.filter((f) => f.categoryId === cat.id);
+    return (
+      <section
+        class="formula-group"
+        id={`cat-${cat.id}`}
+        data-formula-group={cat.id}
+      >
+        <div class="group-header" id={`lec-${cat.lec}-formulas`}>
+          <h2>
+            {cat.num}. {cat.ar} (<bdi class="en-term">{cat.en}</bdi>)
+          </h2>
+          <span class="badge badge-neutral">{items.length} قوانين</span>
+        </div>
+
+        <div class="formulas-grid">
+          {items.map((f) => (
+            <article
+              class="formula-card"
+              id={f.id}
+              data-formula-card
+              data-cat={f.categoryId}
+              data-lec={String(f.lecture)}
+              data-search={`${f.name} ${FORMULA_EN_KEYWORDS[f.name] ?? ''} ${f.categoryAr} ${f.categoryEn} ${f.latex} ${f.symbolsAndUnits} ${f.conditions} ${f.convention}`.toLowerCase()}
+            >
+              <div class="formula-card-top">
+                <h3>{f.name}</h3>
+                <div class="formula-card-actions no-print">
+                  <a href={`/lectures/${f.lectureSlug}/`} class="btn btn-sm">المحاضرة {f.lecture}</a>
+                  <a href={`/assignments/?lecture=${f.lecture}`} class="btn btn-sm">أسئلة تفاعلية</a>
+                  <a href={pdfPageUrl(f.pdfPage)} target="_blank" rel="noopener" class="btn btn-sm">
+                    ص {f.pdfPage}
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn-sm copy-latex-btn"
+                    data-copy-text={f.latex}
+                    title="نسخ الصيغة بصيغة LaTeX"
+                  >
+                    نسخ LaTeX
+                  </button>
+                </div>
+              </div>
+
+              <div class="formula-expr-box" dir="ltr" set:html={renderInline(f.expression)} />
+
+              <details class="formula-details" open>
+                <summary>الرموز والوحدات وشروط الاستخدام وقواعد الإشارة</summary>
+                <dl class="formula-dl">
+                  <div>
+                    <dt>الرموز ووحدات SI:</dt>
+                    <dd set:html={renderInline(f.symbolsAndUnits)} />
+                  </div>
+                  <div>
+                    <dt>شروط الاستخدام:</dt>
+                    <dd set:html={renderInline(f.conditions)} />
+                  </div>
+                  <div>
+                    <dt>قواعد الإشارة والاتجاه:</dt>
+                    <dd set:html={renderInline(f.convention)} />
+                  </div>
+                </dl>
+              </details>
+            </article>
+          ))}
+        </div>
+      </section>
+    );
+  })}
+
+  <div id="formula-empty" class="empty-state" hidden>
+    <h3>لا توجد قوانين مطابقة لمعايير البحث الحالية</h3>
+    <p>جرّب مسح التصفية أو البحث باسم القانون أو أحد رموزه.</p>
+  </div>
+</MainLayout>
+
+<script>
+  const searchEl = document.getElementById('formula-search') as HTMLInputElement | null;
+  const catEl = document.getElementById('formula-cat-filter') as HTMLSelectElement | null;
+  const lecEl = document.getElementById('formula-lec-filter') as HTMLSelectElement | null;
+  const countEl = document.getElementById('formula-result-count');
+  const emptyEl = document.getElementById('formula-empty');
+  const toggleAllBtn = document.getElementById('formula-toggle-all');
+
+  function normAr(s: string) {
+    return s
+      .toLowerCase()
+      .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
+      .replace(/[أإآٱ]/g, 'ا')
+      .replace(/ى/g, 'ي')
+      .replace(/ة/g, 'ه')
+      .trim();
+  }
+
+  function applyFormulaFilters() {
+    const q = normAr(searchEl?.value || '');
+    const cat = catEl?.value || 'all';
+    const lec = lecEl?.value || 'all';
+
+    // Constants section
+    const constSec = document.querySelector<HTMLElement>('[data-formula-group="constants"]');
+    let visibleConstants = 0;
+    document.querySelectorAll<HTMLElement>('[data-constant-row]').forEach((row) => {
+      const matchQ = !q || normAr(row.dataset.search || '').includes(q);
+      const show = (cat === 'all' || cat === 'constants') && lec === 'all' && matchQ;
+      row.hidden = !show;
+      if (show) visibleConstants++;
+    });
+    if (constSec) constSec.hidden = visibleConstants === 0;
+
+    // Formula cards
+    let visibleFormulas = 0;
+    document.querySelectorAll<HTMLElement>('[data-formula-card]').forEach((card) => {
+      const matchCat = cat === 'all' || card.dataset.cat === cat;
+      const matchLec = lec === 'all' || card.dataset.lec === lec;
+      const matchQ = !q || normAr(card.dataset.search || '').includes(q);
+      const show = matchCat && matchLec && matchQ;
+      card.hidden = !show;
+      if (show) visibleFormulas++;
+    });
+
+    // Hide empty category sections
+    document.querySelectorAll<HTMLElement>('[data-formula-group]').forEach((sec) => {
+      if (sec.dataset.formulaGroup === 'constants') return;
+      const anyVisible = Array.from(sec.querySelectorAll<HTMLElement>('[data-formula-card]')).some(
+        (c) => !c.hidden
+      );
+      sec.hidden = !anyVisible;
+    });
+
+    if (countEl) {
+      countEl.textContent = `عرض ${visibleFormulas} قانوناً${visibleConstants ? ` و${visibleConstants} ثوابت` : ''}`;
+    }
+    if (emptyEl) {
+      emptyEl.hidden = visibleFormulas + visibleConstants > 0;
+    }
+  }
+
+  searchEl?.addEventListener('input', applyFormulaFilters);
+  catEl?.addEventListener('change', applyFormulaFilters);
+  lecEl?.addEventListener('change', applyFormulaFilters);
+
+  let allOpen = true;
+  toggleAllBtn?.addEventListener('click', () => {
+    allOpen = !allOpen;
+    document.querySelectorAll<HTMLDetailsElement>('.formula-details').forEach((d) => {
+      d.open = allOpen;
+    });
+  });
+
+  document.addEventListener('click', async (e) => {
+    const btn = (e.target as HTMLElement | null)?.closest<HTMLButtonElement>('.copy-latex-btn');
+    if (!btn) return;
+    const text = btn.dataset.copyText || '';
+    try {
+      await navigator.clipboard.writeText(text);
+      const prev = btn.textContent;
+      btn.textContent = '✓ تم النسخ';
+      setTimeout(() => {
+        btn.textContent = prev;
+      }, 1500);
+    } catch {
+      btn.textContent = 'تعذر النسخ';
+    }
+  });
+</script>
+
+<style>
+  .filter-count {
+    font-family: var(--font-heading);
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: var(--accent-teal);
+    margin-inline-start: auto;
+  }
+  .formula-group {
+    margin-block-end: 2rem;
+  }
+  .group-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-block-end: 0.9rem;
+    padding-block-end: 0.45rem;
+    border-block-end: 2px solid var(--border-subtle);
+  }
+  .group-header h2 {
+    margin: 0;
+    font-size: 1.24rem;
+  }
+  .formulas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 1rem;
+  }
+  .formula-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 1rem 1.15rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+  .formula-card:target {
+    border-color: var(--gold-400);
+    box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.25);
+  }
+  .formula-card-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+  .formula-card-top h3 {
+    margin: 0;
+    font-size: 1.04rem;
+  }
+  .formula-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .formula-expr-box {
+    background: var(--bg-math);
+    border: 1px solid var(--border-subtle);
+    border-inline-start: 4px solid var(--accent-teal);
+    border-radius: var(--radius-sm);
+    padding: 0.75rem 0.95rem;
+    overflow-x: auto;
+    font-size: 1.04rem;
+    line-height: 1.85;
+  }
+  .formula-details {
+    font-size: 0.88rem;
+  }
+  .formula-details summary {
+    cursor: pointer;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--accent-teal);
+  }
+  .formula-dl {
+    margin: 0.6rem 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+  .formula-dl dt {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--text-heading);
+    display: inline;
+    margin-inline-end: 0.35rem;
+  }
+  .formula-dl dd {
+    display: inline;
+    margin: 0;
+    color: var(--text-secondary);
+  }
+  @media (max-width: 480px) {
+    .formulas-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

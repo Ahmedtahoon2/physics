@@ -1,0 +1,147 @@
+/* Typography, Arabic RTL & Math BiDi Isolation */
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--topbar-height) + 1.25rem);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.78;
+  color: var(--text-primary);
+  background: var(--bg-page);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--text-heading);
+  line-height: 1.35;
+  margin-block-start: 0;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: clamp(1.65rem, 2.5vw + 1rem, 2.25rem);
+  font-weight: 800;
+  margin-block-end: 0.75rem;
+}
+
+h2 {
+  font-size: clamp(1.3rem, 1.5vw + 0.85rem, 1.65rem);
+  margin-block-end: 0.65rem;
+}
+
+h3 {
+  font-size: clamp(1.1rem, 1vw + 0.85rem, 1.28rem);
+  margin-block-start: 1.75rem;
+  margin-block-end: 0.65rem;
+}
+
+h4 {
+  font-size: 1.05rem;
+  margin-block-start: 1.25rem;
+  margin-block-end: 0.5rem;
+}
+
+p {
+  margin-block: 0 0.9rem;
+  text-align: start;
+}
+
+ul, ol {
+  margin-block: 0.35rem 1rem;
+  padding-inline-start: 1.5rem;
+}
+
+li {
+  margin-block-end: 0.45rem;
+}
+
+strong {
+  color: var(--text-heading);
+  font-weight: 700;
+}
+
+a {
+  color: var(--accent-teal);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--accent-blue);
+}
+
+/* BiDi & Scientific Term Isolation */
+.ltr, bdi.ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.en-term {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-family: var(--font-latin);
+  font-size: 0.94em;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.inline-code {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background: var(--bg-code);
+  color: var(--text-heading);
+  padding: 0.12em 0.4em;
+  border-radius: 4px;
+  border: 1px solid var(--border-subtle);
+}
+
+/* KaTeX Math Rendering & LTR Isolation */
+.math-inline {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+  vertical-align: baseline;
+  padding-inline: 2px;
+}
+
+.math-inline .katex {
+  font-size: 1.05em;
+}
+
+.math-block {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: center;
+  background: var(--bg-math);
+  border: 1px solid var(--border-subtle);
+  border-inline-start: 4px solid var(--accent-teal);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1.15rem;
+  margin-block: 0.9rem 1.1rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-inline-size: 100%;
+}
+
+.math-block .katex-display {
+  margin: 0 !important;
+}
+
+.math-block .katex {
+  font-size: 1.12em;
+}

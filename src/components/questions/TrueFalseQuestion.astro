@@ -1,0 +1,32 @@
+---
+import type { QuestionChoice } from '../../data/assignments/types';
+
+interface Props {
+  questionId: string;
+  choices?: QuestionChoice[];
+  instanceKey?: string;
+}
+
+const {
+  questionId,
+  choices = [
+    { key: 'TRUE', label: '✓', text: 'True — صحيح' },
+    { key: 'FALSE', label: '✗', text: 'False — خطأ' },
+  ],
+  instanceKey = '',
+} = Astro.props;
+const groupName = instanceKey ? `q-${questionId}-${instanceKey}` : `q-${questionId}`;
+---
+
+<fieldset class="iq-fieldset">
+  <legend class="sr-only">اختر صح أو خطأ</legend>
+  <div class="iq-tf-grid" role="radiogroup">
+    {choices.map((choice) => (
+      <label class="iq-choice iq-tf-choice">
+        <input type="radio" name={groupName} value={choice.key} data-choice-input />
+        <span class="iq-choice-key" aria-hidden="true">{choice.label}</span>
+        <span class="iq-choice-text">{choice.text}</span>
+      </label>
+    ))}
+  </div>
+</fieldset>

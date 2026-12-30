@@ -1,0 +1,190 @@
+---
+import MainLayout from './MainLayout.astro';
+import Breadcrumbs from '../components/navigation/Breadcrumbs.astro';
+import { LECTURE_NAV } from '../data/navigation';
+import { pdfPageUrl } from '../data/course';
+import { renderInline } from '../lib/math-markdown';
+
+interface TocItem {
+  id: string;
+  title: string;
+  code: string;
+}
+
+interface Props {
+  lectureNumber: number;
+  titleAr: string;
+  titleEn: string;
+  overview: string;
+  pdfStartPage: number;
+  pdfEndPage: number;
+  figuresCount: number;
+  examplesCount: number;
+  assignmentsCount: number;
+  toc: TocItem[];
+}
+
+const {
+  lectureNumber,
+  titleAr,
+  titleEn,
+  overview,
+  pdfStartPage,
+  pdfEndPage,
+  figuresCount,
+  examplesCount,
+  assignmentsCount,
+  toc,
+} = Astro.props;
+
+const prevLecture = LECTURE_NAV.find((l) => l.num === lectureNumber - 1);
+const nextLecture = LECTURE_NAV.find((l) => l.num === lectureNumber + 1);
+---
+
+<MainLayout
+  title={`المحاضرة ${lectureNumber}: ${titleAr}`}
+  description={`المحاضرة ${lectureNumber} في مقرر الفيزياء 2 (PHY211): ${titleAr} (${titleEn}) — ${overview}`}
+  isLectureShell={true}
+>
+  <div class="lecture-shell">
+    <article class="lecture-article">
+      <Breadcrumbs
+        items={[
+          { label: 'الرئيسية', href: '/' },
+          { label: 'المحاضرات العشر', href: '/lectures/' },
+          { label: `المحاضرة ${lectureNumber}: ${titleAr}` },
+        ]}
+      />
+
+      <header class="page-banner">
+        <div class="banner-meta-row">
+          <span class="banner-pill banner-pill-gold">المحاضرة {String(lectureNumber).padStart(2, '0')}</span>
+          <a
+            href={pdfPageUrl(pdfStartPage)}
+            target="_blank"
+            rel="noopener"
+            class="banner-pill"
+          >
+            PDF ص {pdfStartPage}–{pdfEndPage}
+          </a>
+          <span class="banner-pill">{figuresCount} شكلاً أصلياً</span>
+          <span class="banner-pill">{examplesCount} أمثلة محلولة</span>
+          <span class="banner-pill">{assignmentsCount} أسئلة واجبات</span>
+        </div>
+
+        <h1>المحاضرة {lectureNumber}: {titleAr}</h1>
+        <div class="banner-en">Lecture {lectureNumber}: {titleEn}</div>
+        <p class="banner-desc">{overview}</p>
+
+        <div class="lecture-banner-actions no-print">
+          <button
+            type="button"
+            class="btn btn-sm"
+            data-toggle-lecture-done={lectureNumber}
+            aria-pressed="false"
+          >
+            تحديد المحاضرة كمكتملة
+          </button>
+          <a href={`/formula-sheet/#lec-${lectureNumber}-formulas`} class="btn btn-sm">
+            ورقة القوانين
+          </a>
+          <a href={`/assignments/?lecture=${lectureNumber}`} class="btn btn-sm">
+            أسئلة هذه المحاضرة في البنك
+          </a>
+          <button type="button" class="btn btn-sm" onclick="window.print()">
+            طباعة المحاضرة (A4)
+          </button>
+        </div>
+      </header>
+
+      <details class="mobile-toc-details no-print">
+        <summary>فهرس محتويات المحاضرة {lectureNumber}</summary>
+        <ul class="toc-links" style="margin-block-start:0.65rem;">
+          {toc.map((item) => (
+            <li>
+              <a href={`#${item.id}`} set:html={renderInline(item.title)} />
+            </li>
+          ))}
+          <li>
+            <a href={`#lec-${lectureNumber}-summary`}>ملخص نهاية المحاضرة</a>
+          </li>
+        </ul>
+      </details>
+
+      <slot />
+
+      <nav class="lecture-pager no-print" aria-label="التنقل بين المحاضرات">
+        {prevLecture ? (
+          <a href={prevLecture.href} class="pager-card">
+            <span class="pager-label">→ المحاضرة السابقة</span>
+            <span class="pager-title">المحاضرة {prevLecture.num}: {prevLecture.titleAr}</span>
+          </a>
+        ) : (
+          <a href="/formula-sheet/" class="pager-card">
+            <span class="pager-label">→ المرجع السابق</span>
+            <span class="pager-title">ورقة القوانين الشاملة والثوابت</span>
+          </a>
+        )}
+
+        {nextLecture ? (
+          <a href={nextLecture.href} class="pager-card" style="text-align:end;">
+            <span class="pager-label">المحاضرة التالية ←</span>
+            <span class="pager-title">المحاضرة {nextLecture.num}: {nextLecture.titleAr}</span>
+          </a>
+        ) : (
+          <a href="/assignments/" class="pager-card" style="text-align:end;">
+            <span class="pager-label">الخطوة التالية ←</span>
+            <span class="pager-title">بنك أسئلة الواجبات المفهرس (114 سؤالاً)</span>
+          </a>
+        )}
+      </nav>
+    </article>
+
+    <aside class="lecture-toc-panel no-print" aria-label="محتويات المحاضرة">
+      <div class="toc-heading">فهرس المحاضرة {lectureNumber}</div>
+      <ul class="toc-links">
+        {toc.map((item) => (
+          <li>
+            <a href={`#${item.id}`} set:html={renderInline(item.title)} />
+          </li>
+        ))}
+        <li>
+          <a href={`#lec-${lectureNumber}-summary`}>ملخص نهاية المحاضرة</a>
+        </li>
+      </ul>
+    </aside>
+  </div>
+</MainLayout>
+
+<style>
+  .lecture-article {
+    min-inline-size: 0;
+  }
+  .lecture-banner-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-block-start: 1rem;
+  }
+  .mobile-toc-details {
+    display: none;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 0.75rem 1rem;
+    margin-block-end: 1.25rem;
+    box-shadow: var(--shadow-sm);
+  }
+  .mobile-toc-details summary {
+    cursor: pointer;
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 0.92rem;
+    color: var(--text-heading);
+  }
+  @media (max-width: 1220px) {
+    .mobile-toc-details {
+      display: block;
+    }
+  }
+</style>

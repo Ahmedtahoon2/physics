@@ -1,0 +1,38 @@
+---
+import { renderInline, renderMarkdownBlocks } from '../../lib/math-markdown';
+
+interface Props {
+  answer: string;
+  explanation: string;
+  statusLabelAr: string;
+  statusLabelEn: string;
+  precisionNotes?: string[];
+}
+
+const { answer, explanation, statusLabelAr, statusLabelEn, precisionNotes = [] } = Astro.props;
+  const hasArabic = /[\u0600-\u06FF]/.test(answer);
+---
+
+<div class="iq-solution" data-q-solution hidden>
+  <div class="iq-solution-header">
+    <strong>الشرح والحل التفصيلي</strong>
+    <span class="iq-solution-prov">{statusLabelAr} ({statusLabelEn})</span>
+  </div>
+  <div class="q-answer-bar">
+    <span>✓ الإجابة المعتمدة:</span>
+    <bdi dir={hasArabic ? 'rtl' : 'ltr'} set:html={renderInline(answer)} />
+  </div>
+  {precisionNotes && precisionNotes.length > 0 && (
+    <div class="q-precision-notes">
+      <strong>ملاحظة الدقة والتقريب:</strong>
+      <ul>
+        {precisionNotes.map((n) => (
+          <li set:html={renderInline(n)} />
+        ))}
+      </ul>
+    </div>
+  )}
+  {explanation && (
+    <div class="q-explanation-text" set:html={renderMarkdownBlocks(explanation)} />
+  )}
+</div>

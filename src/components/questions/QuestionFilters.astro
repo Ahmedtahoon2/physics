@@ -1,0 +1,70 @@
+---
+interface Props {
+  assignmentGroups: string[];
+  totalCount: number;
+}
+
+const { assignmentGroups, totalCount } = Astro.props;
+---
+
+<section class="filter-bar no-print" aria-label="تصفية وبحث بنك الأسئلة التفاعلي">
+  <label for="bank-search" class="sr-only">ابحث في نص السؤال أو الرقم أو المصطلح</label>
+  <input
+    id="bank-search"
+    type="search"
+    class="filter-input"
+    placeholder="ابحث برقم السؤال أو المصطلح (Q14، Gauss، مكثف)..."
+  />
+
+  <label for="bank-assignment" class="sr-only">تصفية حسب الواجب الأصلي</label>
+  <select id="bank-assignment" class="filter-select">
+    <option value="all">جميع الواجبات ({totalCount})</option>
+    {assignmentGroups.map((grp) => (
+      <option value={grp}>{grp}</option>
+    ))}
+  </select>
+
+  <label for="bank-lecture" class="sr-only">تصفية حسب المحاضرة</label>
+  <select id="bank-lecture" class="filter-select">
+    <option value="all">جميع المحاضرات (1–10)</option>
+    {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => (
+      <option value={String(n)}>المحاضرة {n}</option>
+    ))}
+  </select>
+
+  <label for="bank-status" class="sr-only">تصفية حسب حالة الإجابة المصدرية</label>
+  <select id="bank-status" class="filter-select">
+    <option value="all">كل حالات المصدر</option>
+    <option value="official">مفتاح رسمي (Official Key)</option>
+    <option value="derived">حل مستنتج (Derived)</option>
+    <option value="hw">واجب محاضرة (Lecture HW)</option>
+  </select>
+
+  <label for="bank-type" class="sr-only">تصفية حسب نوع السؤال</label>
+  <select id="bank-type" class="filter-select">
+    <option value="all">كل أنواع الأسئلة</option>
+    <option value="mcq">اختيار من متعدد (MCQ)</option>
+    <option value="numerical">عددي / مسألة (Numerical)</option>
+    <option value="short-answer">إجابة قصيرة (Short Answer)</option>
+    <option value="true-false">صح / خطأ (True/False)</option>
+    <option value="multi-select">اختيار متعدد (Multi-Select)</option>
+  </select>
+
+  <label for="bank-progress-filter" class="sr-only">تصفية حسب حالة حل الطالب</label>
+  <select id="bank-progress-filter" class="filter-select">
+    <option value="all">كل حالات التقدم</option>
+    <option value="unanswered">غير مجاب عنها (Unanswered)</option>
+    <option value="answered">تمت الإجابة عنها (Answered)</option>
+    <option value="correct">صحيحة (Correct)</option>
+    <option value="incorrect">خاطئة / مراجعة (Incorrect)</option>
+  </select>
+
+  <label for="bank-sort" class="sr-only">الترتيب</label>
+  <select id="bank-sort" class="filter-select">
+    <option value="assignment">الترتيب: حسب الواجب الأصلي</option>
+    <option value="lecture">الترتيب: حسب المحاضرة</option>
+    <option value="qnum">الترتيب: حسب رقم السؤال</option>
+  </select>
+
+  <button type="button" id="bank-reset-filters" class="btn btn-sm">إعادة التصفية</button>
+</section>

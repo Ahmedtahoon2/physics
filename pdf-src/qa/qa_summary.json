@@ -1,0 +1,774 @@
+{
+  "pdfPath": "C:\\Users\\Speedlink\\Desktop\\physics\\PHY211_Final_Revision.pdf",
+  "bytes": 8573056,
+  "sizeMB": 8.18,
+  "numPages": 90,
+  "totalChars": 115484,
+  "a4Check": true,
+  "samplePageSizeMm": "209.9 x 297",
+  "outlineTopCount": 1,
+  "outlineTotalNodes": 81,
+  "totalInternalLinks": 257,
+  "brokenInternalLinks": [],
+  "stalePageRefs": [],
+  "replacementCharPages": [],
+  "nullCharCount": 1,
+  "rawLatexHits": [],
+  "sparsePages": [],
+  "lowFillPages": [
+    {
+      "page": 11,
+      "fillPct": 36
+    },
+    {
+      "page": 28,
+      "fillPct": 29
+    },
+    {
+      "page": 43,
+      "fillPct": 40
+    },
+    {
+      "page": 80,
+      "fillPct": 16
+    },
+    {
+      "page": 90,
+      "fillPct": 32
+    }
+  ],
+  "searchResults": {
+    "كولوم": false,
+    "جاوس": false,
+    "كيرشوف": false,
+    "فراداي": false,
+    "المعاوقة": false,
+    "سنيل": false,
+    "PHY211": true,
+    "atan2": true,
+    "Lecture 7 Homework": true
+  },
+  "contactSheetsCount": 10,
+  "pageStats": [
+    {
+      "page": 1,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 936,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 2,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1890,
+      "hasArabic": true,
+      "fillPct": 95
+    },
+    {
+      "page": 3,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1902,
+      "hasArabic": true,
+      "fillPct": 99
+    },
+    {
+      "page": 4,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 2327,
+      "hasArabic": true,
+      "fillPct": 95
+    },
+    {
+      "page": 5,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1641,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 6,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1054,
+      "hasArabic": true,
+      "fillPct": 68
+    },
+    {
+      "page": 7,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1103,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 8,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1059,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 9,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 2014,
+      "hasArabic": true,
+      "fillPct": 91
+    },
+    {
+      "page": 10,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1657,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 11,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 870,
+      "hasArabic": true,
+      "fillPct": 36
+    },
+    {
+      "page": 12,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1105,
+      "hasArabic": true,
+      "fillPct": 99
+    },
+    {
+      "page": 13,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1111,
+      "hasArabic": true,
+      "fillPct": 88
+    },
+    {
+      "page": 14,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 663,
+      "hasArabic": true,
+      "fillPct": 86
+    },
+    {
+      "page": 15,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 927,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 16,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1367,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 17,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1914,
+      "hasArabic": true,
+      "fillPct": 97
+    },
+    {
+      "page": 18,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1347,
+      "hasArabic": true,
+      "fillPct": 85
+    },
+    {
+      "page": 19,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1881,
+      "hasArabic": true,
+      "fillPct": 88
+    },
+    {
+      "page": 20,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1313,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 21,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1170,
+      "hasArabic": true,
+      "fillPct": 78
+    },
+    {
+      "page": 22,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 878,
+      "hasArabic": true,
+      "fillPct": 85
+    },
+    {
+      "page": 23,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 973,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 24,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 821,
+      "hasArabic": true,
+      "fillPct": 74
+    },
+    {
+      "page": 25,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1069,
+      "hasArabic": true,
+      "fillPct": 91
+    },
+    {
+      "page": 26,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 2034,
+      "hasArabic": true,
+      "fillPct": 94
+    },
+    {
+      "page": 27,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1394,
+      "hasArabic": true,
+      "fillPct": 94
+    },
+    {
+      "page": 28,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 585,
+      "hasArabic": true,
+      "fillPct": 29
+    },
+    {
+      "page": 29,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1184,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 30,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1040,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 31,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1482,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 32,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 913,
+      "hasArabic": true,
+      "fillPct": 86
+    },
+    {
+      "page": 33,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1120,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 34,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1393,
+      "hasArabic": true,
+      "fillPct": 84
+    },
+    {
+      "page": 35,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1383,
+      "hasArabic": true,
+      "fillPct": 93
+    },
+    {
+      "page": 36,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1524,
+      "hasArabic": true,
+      "fillPct": 92
+    },
+    {
+      "page": 37,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1165,
+      "hasArabic": true,
+      "fillPct": 94
+    },
+    {
+      "page": 38,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 958,
+      "hasArabic": true,
+      "fillPct": 86
+    },
+    {
+      "page": 39,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1115,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 40,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1173,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 41,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1048,
+      "hasArabic": true,
+      "fillPct": 96
+    },
+    {
+      "page": 42,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1612,
+      "hasArabic": true,
+      "fillPct": 96
+    },
+    {
+      "page": 43,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 772,
+      "hasArabic": true,
+      "fillPct": 40
+    },
+    {
+      "page": 44,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1594,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 45,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 938,
+      "hasArabic": true,
+      "fillPct": 99
+    },
+    {
+      "page": 46,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 814,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 47,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1198,
+      "hasArabic": true,
+      "fillPct": 80
+    },
+    {
+      "page": 48,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1190,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 49,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1303,
+      "hasArabic": true,
+      "fillPct": 88
+    },
+    {
+      "page": 50,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1717,
+      "hasArabic": true,
+      "fillPct": 97
+    },
+    {
+      "page": 51,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1242,
+      "hasArabic": true,
+      "fillPct": 89
+    },
+    {
+      "page": 52,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1155,
+      "hasArabic": true,
+      "fillPct": 98
+    },
+    {
+      "page": 53,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1033,
+      "hasArabic": true,
+      "fillPct": 88
+    },
+    {
+      "page": 54,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 789,
+      "hasArabic": true,
+      "fillPct": 72
+    },
+    {
+      "page": 55,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1240,
+      "hasArabic": true,
+      "fillPct": 80
+    },
+    {
+      "page": 56,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1224,
+      "hasArabic": true,
+      "fillPct": 80
+    },
+    {
+      "page": 57,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1177,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 58,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1467,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 59,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1199,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 60,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1588,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 61,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1758,
+      "hasArabic": true,
+      "fillPct": 98
+    },
+    {
+      "page": 62,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1738,
+      "hasArabic": true,
+      "fillPct": 97
+    },
+    {
+      "page": 63,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1111,
+      "hasArabic": true,
+      "fillPct": 87
+    },
+    {
+      "page": 64,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1041,
+      "hasArabic": true,
+      "fillPct": 98
+    },
+    {
+      "page": 65,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 565,
+      "hasArabic": true,
+      "fillPct": 96
+    },
+    {
+      "page": 66,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1009,
+      "hasArabic": true,
+      "fillPct": 84
+    },
+    {
+      "page": 67,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 722,
+      "hasArabic": true,
+      "fillPct": 88
+    },
+    {
+      "page": 68,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1316,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 69,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1063,
+      "hasArabic": true,
+      "fillPct": 94
+    },
+    {
+      "page": 70,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1417,
+      "hasArabic": true,
+      "fillPct": 90
+    },
+    {
+      "page": 71,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 930,
+      "hasArabic": true,
+      "fillPct": 46
+    },
+    {
+      "page": 72,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1878,
+      "hasArabic": true,
+      "fillPct": 98
+    },
+    {
+      "page": 73,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1102,
+      "hasArabic": true,
+      "fillPct": 98
+    },
+    {
+      "page": 74,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 956,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 75,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1451,
+      "hasArabic": true,
+      "fillPct": 98
+    },
+    {
+      "page": 76,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 930,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 77,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 869,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 78,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 828,
+      "hasArabic": true,
+      "fillPct": 92
+    },
+    {
+      "page": 79,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1898,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 80,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 505,
+      "hasArabic": true,
+      "fillPct": 16
+    },
+    {
+      "page": 81,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1697,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 82,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1566,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 83,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1604,
+      "hasArabic": true,
+      "fillPct": 100
+    },
+    {
+      "page": 84,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 877,
+      "hasArabic": true,
+      "fillPct": 51
+    },
+    {
+      "page": 85,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1983,
+      "hasArabic": true,
+      "fillPct": 96
+    },
+    {
+      "page": 86,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 2408,
+      "hasArabic": true,
+      "fillPct": 96
+    },
+    {
+      "page": 87,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 2186,
+      "hasArabic": true,
+      "fillPct": 88
+    },
+    {
+      "page": 88,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1393,
+      "hasArabic": true,
+      "fillPct": 59
+    },
+    {
+      "page": 89,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1786,
+      "hasArabic": true,
+      "fillPct": 69
+    },
+    {
+      "page": 90,
+      "widthMm": 209.9,
+      "heightMm": 297,
+      "chars": 1142,
+      "hasArabic": true,
+      "fillPct": 32
+    }
+  ]
+}

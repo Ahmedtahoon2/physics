@@ -1,0 +1,135 @@
+---
+import { PRIMARY_NAV, LECTURE_NAV } from '../../data/navigation';
+
+interface Props {
+  currentPath: string;
+  idPrefix?: string;
+}
+
+const { currentPath, idPrefix = 'side' } = Astro.props;
+const norm = (p: string) => (p.endsWith('/') ? p : `${p}/`);
+const activePath = norm(currentPath);
+---
+
+<nav class="sidebar-nav" aria-label="التنقل الرئيسي في المقرر">
+  <div class="nav-section-label">الأقسام الرئيسية</div>
+  <ul class="nav-list">
+    {PRIMARY_NAV.map((item) => {
+      const isActive =
+        item.href === '/'
+          ? activePath === '/'
+          : activePath === norm(item.href) ||
+            (item.href === '/lectures/' && activePath === '/lectures/');
+      return (
+        <li>
+          <a
+            href={item.href}
+            class:list={['nav-link', { 'is-active': isActive }]}
+            aria-current={isActive ? 'page' : undefined}
+          >
+            <span class="nav-link-main">
+              <span>{item.labelAr}</span>
+            </span>
+            {item.badge && <span class="nav-pill">{item.badge}</span>}
+          </a>
+        </li>
+      );
+    })}
+  </ul>
+
+  <div class="nav-section-label">المحاضرات العشر <bdi dir="ltr">(Lectures 1–10)</bdi></div>
+  <ul class="nav-list">
+    {LECTURE_NAV.map((lec) => {
+      const isActive = activePath === norm(lec.href);
+      return (
+        <li>
+          <a
+            href={lec.href}
+            class:list={['nav-link', { 'is-active': isActive }]}
+            aria-current={isActive ? 'page' : undefined}
+            data-progress-nav-lecture={lec.num}
+            title={`المحاضرة ${lec.num}: ${lec.titleAr} (${lec.titleEn})`}
+          >
+            <span class="nav-link-main">
+              <span class="nav-lec-num">{String(lec.num).padStart(2, '0')}</span>
+              <span class="nav-lec-label">{lec.titleAr}</span>
+            </span>
+            <span class="nav-done-dot" aria-label="مكتملة" title="تمت مراجعة المحاضرة"></span>
+          </a>
+        </li>
+      );
+    })}
+  </ul>
+
+  <div class="progress-widget" id={`${idPrefix}-progress-widget`}>
+    <div class="progress-head">
+      <span>تقدم المذاكرة المحلي</span>
+      <span class="progress-count" data-progress-summary>0 / 10 محاضرات</span>
+    </div>
+    <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" data-progress-bar-wrap>
+      <div class="progress-fill" data-progress-bar-fill style="width: 0%;"></div>
+    </div>
+    <div class="progress-foot">
+      <span data-progress-q-summary>0 / 114 سؤالاً</span>
+      <button type="button" class="progress-reset-btn" data-open-reset-progress>إعادة ضبط</button>
+    </div>
+  </div>
+</nav>
+
+<style>
+  .progress-widget {
+    margin-block-start: 1rem;
+    padding: 0.75rem 0.85rem;
+    border-radius: var(--radius-md);
+    background: var(--bg-subtle);
+    border: 1px solid var(--border-subtle);
+    font-size: 0.79rem;
+  }
+  .progress-head,
+  .progress-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+  .progress-head {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--text-heading);
+    margin-block-end: 0.45rem;
+  }
+  .progress-count {
+    color: var(--accent-teal);
+    font-weight: 800;
+  }
+  .progress-track {
+    block-size: 7px;
+    border-radius: var(--radius-full);
+    background: var(--border-subtle);
+    overflow: hidden;
+    margin-block-end: 0.5rem;
+  }
+  .progress-fill {
+    block-size: 100%;
+    background: linear-gradient(90deg, var(--teal-600), var(--gold-400));
+    border-radius: var(--radius-full);
+    transition: width 0.25s ease;
+  }
+  .progress-foot {
+    color: var(--text-muted);
+  }
+  .progress-reset-btn {
+    border: 0;
+    background: transparent;
+    color: var(--text-secondary);
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: underline;
+    padding: 0;
+  }
+  .progress-reset-btn:hover {
+    color: var(--accent-gold);
+  }
+</style>

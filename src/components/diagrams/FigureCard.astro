@@ -1,0 +1,45 @@
+---
+import { Image } from 'astro:assets';
+import { getFigureAsset } from '../../lib/figure-assets';
+import { renderInline } from '../../lib/math-markdown';
+import type { FigureEntry } from '../../lib/lecture-parser';
+
+interface Props {
+  figure: FigureEntry;
+  eager?: boolean;
+}
+
+const { figure, eager = false } = Astro.props;
+const asset = getFigureAsset(figure.file);
+const captionHtml = renderInline(figure.caption);
+---
+
+{asset && (
+  <figure class="figure-card" id={`fig-${figure.figureNumber.replace('.', '-')}`}>
+    <button
+      type="button"
+      class="figure-media-btn"
+      data-lightbox-src={asset.src}
+      data-lightbox-alt={figure.alt}
+      data-lightbox-label={figure.figureLabel}
+      data-lightbox-caption={figure.caption}
+      aria-label={`تكبير ${figure.figureLabel}: ${figure.alt}`}
+    >
+      <Image
+        src={asset}
+        alt={figure.alt}
+        widths={[360, 640, 960]}
+        sizes="(max-width: 700px) 92vw, 480px"
+        loading={eager ? 'eager' : 'lazy'}
+        decoding="async"
+      />
+    </button>
+    <figcaption class="figure-caption">
+      <div class="figure-caption-top">
+        <span class="figure-num">{figure.figureLabel}</span>
+        <span class="figure-zoom-inline no-print">انقر على الشكل للتكبير</span>
+      </div>
+      <span set:html={captionHtml} />
+    </figcaption>
+  </figure>
+)}

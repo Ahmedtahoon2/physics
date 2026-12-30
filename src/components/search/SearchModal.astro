@@ -1,0 +1,162 @@
+---
+---
+
+<dialog
+  id="site-search-dialog"
+  class="portal-dialog search-dialog"
+  closedby="any"
+  aria-labelledby="search-dialog-label"
+>
+  <div class="search-head">
+    <label id="search-dialog-label" for="site-search-input" class="sr-only">
+      البحث الشامل في بوابة الفيزياء 2 (عربي وإنجليزي)
+    </label>
+    <input
+      id="site-search-input"
+      type="search"
+      class="search-field"
+      placeholder="ابحث بالعربية أو الإنجليزية: قانون جاوس، Gauss، كيرشوف، Q14، Farad..."
+      autocomplete="off"
+      spellcheck="false"
+    />
+    <button type="button" class="btn btn-sm" id="search-close-btn" aria-label="إغلاق البحث">
+      Esc
+    </button>
+  </div>
+
+  <div class="search-cats" role="group" aria-label="تصفية نتائج البحث حسب القسم">
+    <button type="button" class="cat-chip is-active" data-search-cat="all">الكل</button>
+    <button type="button" class="cat-chip" data-search-cat="lecture">المحاضرات</button>
+    <button type="button" class="cat-chip" data-search-cat="formula">القوانين والثوابت</button>
+    <button type="button" class="cat-chip" data-search-cat="assignment">بنك الواجبات</button>
+    <button type="button" class="cat-chip" data-search-cat="exam">تدريبات الامتحان</button>
+    <button type="button" class="cat-chip" data-search-cat="revision">مراجعة سريعة</button>
+  </div>
+
+  <div class="search-status" id="search-status" aria-live="polite">
+    اكتب كلمة بحث للوصول السريع إلى المحاضرات والقوانين والأسئلة.
+  </div>
+
+  <ul class="search-results" id="search-results" role="listbox" aria-label="نتائج البحث"></ul>
+
+  <div class="search-foot">
+    <span>يدعم البحث تطبيع الهمزات والتاء المربوطة والمصطلحات الإنجليزية ورموز القوانين.</span>
+    <span dir="ltr">↑ ↓ • Enter • Esc</span>
+  </div>
+</dialog>
+
+<style>
+  .search-dialog {
+    display: flex;
+    flex-direction: column;
+  }
+  .search-dialog:not([open]) {
+    display: none;
+  }
+  .search-head {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.85rem 1rem;
+    border-block-end: 1px solid var(--border-subtle);
+    background: var(--bg-subtle);
+  }
+  .search-field {
+    flex: 1;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    padding: 0.6rem 0.85rem;
+    font-family: var(--font-body);
+    font-size: 0.98rem;
+    background: var(--bg-surface);
+    color: var(--text-primary);
+  }
+  .search-cats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    padding: 0.6rem 1rem;
+    border-block-end: 1px solid var(--border-subtle);
+  }
+  .cat-chip {
+    border: 1px solid var(--border-strong);
+    background: var(--bg-page);
+    color: var(--text-secondary);
+    font-family: var(--font-heading);
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.22rem 0.65rem;
+    border-radius: var(--radius-full);
+    cursor: pointer;
+  }
+  .cat-chip.is-active {
+    background: var(--navy-900);
+    color: #ffffff;
+    border-color: var(--navy-900);
+  }
+  .search-status {
+    padding: 0.5rem 1rem;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    border-block-end: 1px solid var(--border-subtle);
+  }
+  .search-results {
+    list-style: none;
+    margin: 0;
+    padding: 0.5rem;
+    overflow-y: auto;
+    max-block-size: 52dvh;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+  .search-results :global(.search-item-link) {
+    display: block;
+    padding: 0.7rem 0.85rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid transparent;
+    text-decoration: none;
+    color: var(--text-primary);
+  }
+  .search-results :global(.search-item-link:hover),
+  .search-results :global(.search-item-link.is-selected) {
+    background: var(--accent-soft);
+    border-color: var(--accent-soft-border);
+  }
+  .search-results :global(.search-item-top) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem;
+    margin-block-end: 0.25rem;
+  }
+  .search-results :global(.search-item-title) {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 0.94rem;
+    color: var(--text-heading);
+  }
+  .search-results :global(.search-item-meta) {
+    font-size: 0.74rem;
+    color: var(--accent-teal);
+    font-family: var(--font-heading);
+    font-weight: 700;
+  }
+  .search-results :global(.search-item-snippet) {
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+  }
+  .search-foot {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.55rem 1rem;
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    background: var(--bg-subtle);
+    border-block-start: 1px solid var(--border-subtle);
+  }
+</style>

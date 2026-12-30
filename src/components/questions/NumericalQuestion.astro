@@ -1,0 +1,42 @@
+---
+import { renderInline } from '../../lib/math-markdown';
+import type { NumericalFieldSpec } from '../../data/assignments/types';
+
+interface Props {
+  questionId: string;
+  fields: NumericalFieldSpec[];
+  instanceKey?: string;
+}
+
+const { questionId, fields, instanceKey = '' } = Astro.props;
+const prefix = instanceKey ? `${questionId}-${instanceKey}` : questionId;
+---
+
+<div class="iq-numerical-wrap">
+  <div class="iq-num-hint">
+    أدخل القيمة العددية (يُقبل النظام العشري والعلمي مثل <code class="inline-code">40</code> أو <code class="inline-code">4e1</code> أو <code class="inline-code">2.5×10^-4</code>).
+  </div>
+  <div class="iq-num-fields">
+    {fields.map((field) => {
+      const inputId = `num-${prefix}-${field.id}`;
+      return (
+        <div class="iq-num-field-row" data-num-row={field.id}>
+          <label for={inputId} class="iq-num-label" set:html={renderInline(field.label)} />
+          <div class="iq-num-input-group" dir="ltr">
+            <input
+              id={inputId}
+              type="text"
+              inputmode="decimal"
+              autocomplete="off"
+              class="iq-num-input"
+              data-num-field={field.id}
+              placeholder="مثال: 40 أو 4e1"
+              aria-describedby={field.precisionNote ? `${inputId}-note` : undefined}
+            />
+            <span class="iq-num-unit" aria-label={`الوحدة: ${field.unit}`}>{field.unit}</span>
+          </div>
+        </div>
+      );
+    })}
+  </div>
+</div>

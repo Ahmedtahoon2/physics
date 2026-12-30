@@ -1,0 +1,130 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import Breadcrumbs from '../../components/navigation/Breadcrumbs.astro';
+import { COURSE, PDF_SECTION_LINKS, pdfPageUrl } from '../../data/course';
+---
+
+<MainLayout
+  title="كتاب المراجعة الأصلي (PDF — 90 صفحة)"
+  description="تحميل وعرض النسخة الأصلية غير المعدّلة من كتاب المراجعة النهائية لمقرر الفيزياء 2 (PHY211 — 90 صفحة A4) مع روابط انتقال مباشر لكل فصل."
+  wide={true}
+>
+  <Breadcrumbs items={[{ label: 'الرئيسية', href: '/' }, { label: 'نسخة PDF الأصلية' }]} />
+
+  <header class="page-banner">
+    <div class="banner-meta-row">
+      <span class="banner-pill banner-pill-gold">90 صفحة A4</span>
+      <span class="banner-pill">النسخة المرجعية الأصلية غير المعدّلة</span>
+    </div>
+    <h1>كتاب المراجعة النهائية الأصلي (PDF)</h1>
+    <div class="banner-en">Original 90-Page Physics II (PHY211) Revision Book — Reference Copy</div>
+    <p class="banner-desc">
+      توفّر البوابة التعليمية كامل محتوى الكتاب كموقع تفاعلي قابل للبحث، مع الإبقاء على ملف PDF الأصلي الكامل
+      (90 صفحة، 115 شكلاً، 81 إشارة مرجعية) متاحاً للتحميل أو العرض المباشر كمرجع بديل وموثوق.
+    </p>
+
+    <div class="pdf-cta-row">
+      <a href={COURSE.pdfUrl} download={COURSE.pdfFilename} class="btn btn-gold">
+        تحميل ملف PDF الكامل ({COURSE.pdfFilename})
+      </a>
+      <a href={COURSE.pdfUrl} target="_blank" rel="noopener" class="btn">
+        فتح الملف في تبويب جديد ↗
+      </a>
+    </div>
+  </header>
+
+  <section class="section-block" aria-labelledby="pdf-viewer-heading">
+    <div class="section-head-row">
+      <h2 id="pdf-viewer-heading">معاينة تفاعلية داخل الصفحة</h2>
+      <span class="badge badge-neutral">يدعم الانتقال المباشر بالصفحة (#page=N)</span>
+    </div>
+
+    <div class="pdf-viewer-frame">
+      <object
+        data={COURSE.pdfUrl}
+        type="application/pdf"
+        width="100%"
+        height="760"
+        aria-label="عارض ملف PDF الأصلي لمقرر الفيزياء 2 (PHY211)"
+      >
+        <div class="pdf-fallback">
+          <h3>تعذر عرض PDF المدمج في هذا المتصفح</h3>
+          <p>يمكنك فتح النسخة الأصلية الكاملة (90 صفحة) في تبويب جديد أو تحميلها مباشرة على جهازك.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.6rem;justify-content:center;">
+            <a href={COURSE.pdfUrl} download={COURSE.pdfFilename} class="btn btn-primary">تحميل PDF</a>
+            <a href={COURSE.pdfUrl} target="_blank" rel="noopener" class="btn">فتح في تبويب جديد</a>
+          </div>
+        </div>
+      </object>
+    </div>
+  </section>
+
+  <section class="section-block" aria-labelledby="pdf-map-heading">
+    <h2 id="pdf-map-heading">خريطة صفحات PDF الـ 90 وربطها بصفحات الموقع</h2>
+    <div class="table-wrapper" tabindex="0" role="region" aria-label="جدول ربط صفحات PDF بصفحات البوابة">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th scope="col">صفحات PDF</th>
+            <th scope="col">القسم / المحاضرة</th>
+            <th scope="col">فتح في PDF</th>
+            <th scope="col">النسخة التفاعلية على الموقع</th>
+          </tr>
+        </thead>
+        <tbody>
+          {PDF_SECTION_LINKS.map((sec) => (
+            <tr>
+              <td dir="ltr"><strong>ص {sec.pageRange}</strong></td>
+              <td>
+                <div><strong>{sec.labelAr}</strong></div>
+                <div style="font-size:0.8rem;color:var(--text-muted);" dir="ltr">{sec.labelEn}</div>
+              </td>
+              <td>
+                <a href={pdfPageUrl(sec.startPage)} target="_blank" rel="noopener" class="btn btn-sm">
+                  فتح ص {sec.startPage} ↗
+                </a>
+              </td>
+              <td>
+                <a href={sec.siteHref} class="btn btn-sm btn-primary">تصفح في البوابة ←</a>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</MainLayout>
+
+<style>
+  .pdf-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-block-start: 1.15rem;
+  }
+  .section-block {
+    margin-block-end: 2rem;
+  }
+  .section-head-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-block-end: 0.85rem;
+  }
+  .section-head-row h2 {
+    margin: 0;
+  }
+  .pdf-viewer-frame {
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    background: var(--bg-surface);
+    box-shadow: var(--shadow-md);
+  }
+  .pdf-fallback {
+    padding: 3rem 1.5rem;
+    text-align: center;
+  }
+</style>

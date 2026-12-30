@@ -1,0 +1,28 @@
+{
+  "name": "phy211-learning-portal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "test": "node --test tests/physics-portal.test.ts",
+    "extract": "node scripts/extract-course-data.mjs",
+    "validate": "node scripts/validate-content.mjs",
+    "qa": "node scripts/qa-site.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.3.0",
+    "@fontsource/cairo": "^5.2.5",
+    "@fontsource/noto-sans-arabic": "^5.2.5",
+    "astro": "^5.7.10",
+    "katex": "^0.16.21"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "typescript": "^5.8.3"
+  }
+}

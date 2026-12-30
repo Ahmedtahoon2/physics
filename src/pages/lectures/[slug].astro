@@ -1,0 +1,178 @@
+---
+import { getCollection } from 'astro:content';
+import LectureLayout from '../../layouts/LectureLayout.astro';
+import FigureCard from '../../components/diagrams/FigureCard.astro';
+import ExampleCard from '../../components/lecture/ExampleCard.astro';
+import VectorResolutionPanel from '../../components/lecture/VectorResolutionPanel.astro';
+import InteractiveQuestion from '../../components/questions/InteractiveQuestion.astro';
+import QuestionProgress from '../../components/questions/QuestionProgress.astro';
+import { parseLectureBody } from '../../lib/lecture-parser';
+import { renderInline, renderMarkdownBlocks } from '../../lib/math-markdown';
+
+export async function getStaticPaths() {
+  const lectures = await getCollection('lectures');
+  return lectures.map((entry) => ({
+    params: { slug: entry.data.slug },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const d = entry.data;
+const parsed = parseLectureBody(entry.body ?? '', d.lectureNumber, d.toc);
+---
+
+<LectureLayout
+  lectureNumber={d.lectureNumber}
+  titleAr={d.titleAr}
+  titleEn={d.titleEn}
+  overview={d.overview}
+  pdfStartPage={d.pdfStartPage}
+  pdfEndPage={d.pdfEndPage}
+  figuresCount={d.figuresCount}
+  examplesCount={d.examplesCount}
+  assignmentsCount={d.assignmentsCount}
+  toc={d.toc}
+>
+  {parsed.intro && (
+    <section class="lecture-intro" set:html={renderMarkdownBlocks(parsed.intro)} />
+  )}
+
+  {parsed.subsections.map((sub, subIdx) => {
+    if (sub.kind === 'instructor-notes') {
+      return (
+        <section class="callout callout-warning" id={sub.id}>
+          <div class="callout-title">
+            <h2 style="margin:0;font-size:1.12rem;" set:html={`⚠️ ${renderInline(sub.title)}`} />
+            <span class="badge badge-hw">ملاحظة محاضرة — Student Lecture Note</span>
+          </div>
+          <div set:html={renderMarkdownBlocks(sub.body)} />
+        </section>
+      );
+    }
+
+    if (sub.kind === 'examples') {
+      return (
+        <section class="lecture-section" id={sub.id}>
+          <h2 class="section-divider-title" set:html={renderInline(sub.title)} />
+          {sub.introBeforeExamples && (
+            <div set:html={renderMarkdownBlocks(sub.introBeforeExamples)} />
+          )}
+          {sub.examples?.map((ex) => (
+            <ExampleCard example={ex} />
+          ))}
+        </section>
+      );
+    }
+
+    if (sub.kind === 'assignments') {
+      const qList = sub.assignments || [];
+      const qIds = qList.map((q) => q.id);
+      const uniqueAssignSlugs = Array.from(new Set(qList.map((q) => q.assignmentSlug)));
+      return (
+        <section class="lecture-section" id={sub.id}>
+          <div class="assignments-sub-head">
+            <h2 class="section-divider-title" style="margin:0;border:0;" set:html={renderInline(sub.title)} />
+            <div class="assign-head-actions no-print">
+              {uniqueAssignSlugs.length === 1 && (
+                <a href={`/assignments/${uniqueAssignSlugs[0]}/?mode=exam`} class="btn btn-sm btn-gold">
+                  اختبر نفسك (وضع الامتحان)
+                </a>
+              )}
+              <a href={`/assignments/?lecture=${d.lectureNumber}`} class="btn btn-sm">
+                فتح في بنك الواجبات الشامل
+              </a>
+            </div>
+          </div>
+
+          {sub.assignmentIntroNotes && sub.assignmentIntroNotes.length > 0 && (
+            <div class="callout callout-info">
+              {sub.assignmentIntroNotes.map((n) => (
+                <p set:html={renderInline(n)} />
+              ))}
+            </div>
+          )}
+
+          {qList.length > 0 && (
+            <>
+              <QuestionProgress
+                title={`تقدم أسئلة المحاضرة ${d.lectureNumber}`}
+                questionIds={qIds}
+                compact={true}
+                resetLabel="إعادة ضبط أسئلة المحاضرة"
+              />
+              <div class="lecture-assignments-list">
+                {qList.map((q) => (
+                  <InteractiveQuestion
+                    item={q}
+                    showLectureLink={false}
+                    showAssignmentLink={true}
+                    compactAnchor={true}
+                    instanceKey={`lec-${d.lectureNumber}`}
+                  />
+                ))}
+              </div>
+            </>
+          )}
+        </section>
+      );
+    }
+
+    return (
+      <section class="lecture-section" id={sub.id}>
+        <h2 class="section-divider-title" set:html={renderInline(sub.title)} />
+        <div set:html={renderMarkdownBlocks(sub.body)} />
+        {d.lectureNumber === 1 && sub.code === '3.2' && <VectorResolutionPanel />}
+        {sub.figures.length > 0 && (
+          <div class="figure-grid">
+            {sub.figures.map((fig, figIdx) => (
+              <FigureCard figure={fig} eager={subIdx === 0 && figIdx === 0} />
+            ))}
+          </div>
+        )}
+      </section>
+    );
+  })}
+
+  <section class="callout callout-summary" id={`lec-${d.lectureNumber}-summary`}>
+    <div class="callout-title">
+      <h2 style="margin:0;font-size:1.12rem;">
+        📌 ملخص سريع لنهاية المحاضرة {d.lectureNumber} (<bdi class="en-term">{d.titleEn}</bdi>)
+      </h2>
+    </div>
+    <ul>
+      {d.summary.map((item) => (
+        <li set:html={renderInline(item)} />
+      ))}
+    </ul>
+  </section>
+</LectureLayout>
+
+<style>
+  .lecture-section {
+    margin-block-end: 2rem;
+  }
+  .section-divider-title {
+    font-size: 1.32rem;
+    padding-block-end: 0.45rem;
+    border-block-end: 2px solid var(--border-subtle);
+    margin-block-start: 1.85rem;
+    margin-block-end: 1rem;
+  }
+  .assignments-sub-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-block-end: 0.45rem;
+    border-block-end: 2px solid var(--border-subtle);
+    margin-block-start: 1.85rem;
+    margin-block-end: 1rem;
+  }
+  .assign-head-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+</style>

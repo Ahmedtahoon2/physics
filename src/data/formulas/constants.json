@@ -1,0 +1,72 @@
+[
+  {
+    "id": "const-1",
+    "name": "الشحنة الأساسية (شحنة البروتون/الإلكترون)",
+    "symbol": "$e$",
+    "symbolLatex": "e",
+    "value": "$1.60 \\times 10^{-19}$",
+    "valueLatex": "1.60 \\times 10^{-19}",
+    "unit": "$\\text{C}$",
+    "pdfPage": 3
+  },
+  {
+    "id": "const-2",
+    "name": "ثابت كولوم",
+    "symbol": "$k = \\frac{1}{4\\pi\\varepsilon_0}$",
+    "symbolLatex": "k = \\frac{1}{4\\pi\\varepsilon_0}",
+    "value": "$8.9876 \\times 10^9 \\approx 9 \\times 10^9$",
+    "valueLatex": "8.9876 \\times 10^9 \\approx 9 \\times 10^9",
+    "unit": "$\\text{N}\\cdot\\text{m}^2/\\text{C}^2$",
+    "pdfPage": 3
+  },
+  {
+    "id": "const-3",
+    "name": "سماحية الفراغ",
+    "symbol": "$\\varepsilon_0$",
+    "symbolLatex": "\\varepsilon_0",
+    "value": "$8.8542 \\times 10^{-12}$",
+    "valueLatex": "8.8542 \\times 10^{-12}",
+    "unit": "$\\text{C}^2/(\\text{N}\\cdot\\text{m}^2)$ أو $\\text{F/m}$",
+    "pdfPage": 3
+  },
+  {
+    "id": "const-4",
+    "name": "سرعة الضوء في الفراغ",
+    "symbol": "$c$",
+    "symbolLatex": "c",
+    "value": "$3.00 \\times 10^8$",
+    "valueLatex": "3.00 \\times 10^8",
+    "unit": "$\\text{m/s}$",
+    "pdfPage": 3
+  },
+  {
+    "id": "const-5",
+    "name": "ثابت بلانك",
+    "symbol": "$h$",
+    "symbolLatex": "h",
+    "value": "$6.63 \\times 10^{-34}$",
+    "valueLatex": "6.63 \\times 10^{-34}",
+    "unit": "$\\text{J}\\cdot\\text{s}$",
+    "pdfPage": 3
+  },
+  {
+    "id": "const-6",
+    "name": "كتلة الإلكترون",
+    "symbol": "$m_e$",
+    "symbolLatex": "m_e",
+    "value": "$9.11 \\times 10^{-31}$",
+    "valueLatex": "9.11 \\times 10^{-31}",
+    "unit": "$\\text{kg}$",
+    "pdfPage": 3
+  },
+  {
+    "id": "const-7",
+    "name": "كتلة البروتون",
+    "symbol": "$m_p$",
+    "symbolLatex": "m_p",
+    "value": "$1.67 \\times 10^{-27}$",
+    "valueLatex": "1.67 \\times 10^{-27}",
+    "unit": "$\\text{kg}$",
+    "pdfPage": 3
+  }
+]

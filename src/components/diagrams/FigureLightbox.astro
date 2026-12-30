@@ -1,0 +1,57 @@
+---
+---
+
+<dialog
+  id="figure-lightbox"
+  class="portal-dialog lightbox-dialog"
+  closedby="any"
+  aria-labelledby="lightbox-title"
+>
+  <div class="lightbox-head">
+    <h2 id="lightbox-title" class="lightbox-title">معاينة الشكل العلمي</h2>
+    <button type="button" class="btn btn-sm" id="lightbox-close" aria-label="إغلاق المعاينة">
+      إغلاق ✕
+    </button>
+  </div>
+  <div class="lightbox-stage">
+    <img id="lightbox-img" alt="" />
+  </div>
+  <div class="lightbox-caption" id="lightbox-caption"></div>
+</dialog>
+
+<style>
+  .lightbox-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.85rem 1.1rem;
+    border-block-end: 1px solid var(--border-subtle);
+    background: var(--bg-subtle);
+  }
+  .lightbox-title {
+    margin: 0;
+    font-size: 1rem;
+  }
+  .lightbox-stage {
+    background: #ffffff;
+    padding: 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-block-size: 65dvh;
+    overflow: auto;
+  }
+  .lightbox-stage img {
+    max-block-size: 60dvh;
+    max-inline-size: 100%;
+    object-fit: contain;
+  }
+  .lightbox-caption {
+    padding: 0.85rem 1.15rem;
+    border-block-start: 1px solid var(--border-subtle);
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    background: var(--bg-surface);
+  }
+</style>

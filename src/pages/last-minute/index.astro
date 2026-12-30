@@ -1,0 +1,184 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import Breadcrumbs from '../../components/navigation/Breadcrumbs.astro';
+import lastMinute from '../../data/last-minute.json';
+import { pdfPageUrl } from '../../data/course';
+import { renderInline } from '../../lib/math-markdown';
+---
+
+<MainLayout
+  title="مراجعة الدقائق الأخيرة وإرشادات الامتحان"
+  description="مراجعة سريعة قبل امتحان الفيزياء 2 (PHY211): الأخطاء الشائعة، قواعد الإشارات، علاقات الطور، إعدادات الآلة الحاسبة، التحويلات والبادئات العشرية، وملاحظات الامتحان."
+  wide={true}
+>
+  <Breadcrumbs items={[{ label: 'الرئيسية', href: '/' }, { label: 'مراجعة الدقائق الأخيرة' }]} />
+
+  <header class="page-banner">
+    <div class="banner-meta-row">
+      <span class="banner-pill banner-pill-gold">مراجعة ليلة الامتحان</span>
+      <a href={pdfPageUrl(lastMinute.pdfPage)} target="_blank" rel="noopener" class="banner-pill">
+        PDF ص {lastMinute.pdfPage}
+      </a>
+      <button type="button" class="banner-pill" style="cursor:pointer;" onclick="window.print()">
+        طباعة الملخص السريع
+      </button>
+    </div>
+    <h1>مراجعة الدقائق الأخيرة وإرشادات الامتحان</h1>
+    <div class="banner-en">Last-Minute Revision & Exam Guidelines — PHY211</div>
+    <p class="banner-desc">
+      خلاصة مركّزة لأهم التحذيرات، فروق الإشارات بين الكميات المتجهة والقياسية، علاقات الطور في دوائر التيار المتردد،
+      التحويلات السريعة والبادئات العشرية، وملاحظات المحاضرات حول الامتحان النظري والعملي.
+    </p>
+  </header>
+
+  <section id="sec-warnings" class="section-block" aria-labelledby="warnings-heading">
+    <h2 id="warnings-heading">15.1 أهم التحذيرات والأخطاء الشائعة في الامتحان</h2>
+    <div class="warnings-grid">
+      {lastMinute.warningsAndMistakes.map((item, idx) => (
+        <article class="card warning-card" id={item.id}>
+          <div class="warning-head">
+            <span class="q-num-badge">{String(idx + 1).padStart(2, '0')}</span>
+            <div>
+              <h3>{item.title}</h3>
+              <div class="warning-en" dir="ltr">{item.titleEn}</div>
+            </div>
+          </div>
+          <ul>
+            {item.points.map((pt) => (
+              <li set:html={renderInline(pt)} />
+            ))}
+          </ul>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section id="sec-conversions" class="section-block" aria-labelledby="conv-heading">
+    <h2 id="conv-heading">التحويلات السريعة والبادئات العشرية (Quick Conversions & SI Prefixes)</h2>
+
+    <div class="conv-grid">
+      <div class="card">
+        <h3>تحويلات الطول والمساحة</h3>
+        <div class="table-wrapper" tabindex="0" role="region" aria-label="تحويلات الطول والمساحة">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">التحويل</th>
+                <th scope="col">معامل الضرب</th>
+                <th scope="col">الكمية</th>
+              </tr>
+            </thead>
+            <tbody>
+              {lastMinute.quickConversions.lengthAndArea.map((row) => (
+                <tr>
+                  <td set:html={renderInline(row.from)} />
+                  <td set:html={renderInline(row.factor)} />
+                  <td>{row.note}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>البادئات العشرية (<bdi class="en-term">SI Prefixes</bdi>)</h3>
+        <div class="table-wrapper" tabindex="0" role="region" aria-label="جدول البادئات العشرية">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">البادئة</th>
+                <th scope="col">المعادل العربي</th>
+                <th scope="col">القيمة الأسية</th>
+              </tr>
+            </thead>
+            <tbody>
+              {lastMinute.quickConversions.siPrefixes.map((row) => (
+                <tr>
+                  <td dir="ltr" set:html={renderInline(row.prefix)} />
+                  <td>{row.ar}</td>
+                  <td set:html={renderInline(row.factor)} />
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout callout-info" style="margin-block-start:1rem;">
+      <div class="callout-title">
+        <span>تحويل السرعة الزاوية (<bdi class="en-term">Angular Velocity Conversion</bdi>)</span>
+      </div>
+      <p set:html={renderInline(lastMinute.quickConversions.angularVelocity.description)} />
+      <div class="math-center" set:html={renderInline(lastMinute.quickConversions.angularVelocity.formula)} />
+    </div>
+  </section>
+
+  <section id="sec-exam-guidelines" class="section-block" aria-labelledby="guidelines-heading">
+    <div class="callout callout-warning">
+      <div class="callout-title">
+        <h2 id="guidelines-heading" style="margin:0;font-size:1.2rem;">
+          15.2 إرشادات الامتحان النظري والعملي
+        </h2>
+        <span class="badge badge-hw">{lastMinute.examGuidelines.evidenceBadgeAr}</span>
+      </div>
+      <p style="font-size:0.88rem;color:var(--text-secondary);">
+        {lastMinute.examGuidelines.evidenceDisclaimer}
+      </p>
+      <ol class="guidelines-list">
+        {lastMinute.examGuidelines.items.map((item) => (
+          <li>
+            <strong>{item.title}:</strong>{' '}
+            <span set:html={renderInline(item.body)} />
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+</MainLayout>
+
+<style>
+  .section-block {
+    margin-block-end: 2rem;
+  }
+  .warnings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1rem;
+  }
+  .warning-card {
+    border-top: 3px solid var(--accent-teal);
+  }
+  .warning-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    margin-block-end: 0.7rem;
+  }
+  .warning-head h3 {
+    margin: 0 0 0.15rem;
+    font-size: 1.05rem;
+  }
+  .warning-en {
+    font-family: var(--font-latin);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--accent-teal);
+  }
+  .conv-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 1rem;
+  }
+  .conv-grid h3 {
+    margin-block-start: 0;
+  }
+  .math-center {
+    font-size: 1.12rem;
+    padding-block: 0.35rem;
+  }
+  .guidelines-list {
+    margin-block-end: 0;
+  }
+</style>

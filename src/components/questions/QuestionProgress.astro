@@ -1,0 +1,61 @@
+---
+interface Props {
+  title: string;
+  questionIds: string[];
+  showReset?: boolean;
+  resetLabel?: string;
+  compact?: boolean;
+}
+
+const {
+  title,
+  questionIds,
+  showReset = true,
+  resetLabel = 'إعادة ضبط التقدم',
+  compact = false,
+} = Astro.props;
+---
+
+<div
+  class:list={['iq-progress-card', { 'iq-progress-compact': compact }]}
+  data-qprogress-widget
+  data-qprogress-ids={questionIds.join(',')}
+>
+  <div class="iq-progress-top">
+    <div class="iq-progress-title-group">
+      <strong set:html={title} />
+      <span class="badge badge-official" data-qp-complete-badge hidden>✓ مكتمل</span>
+    </div>
+    <div class="iq-progress-numbers">
+      <span data-qp-answered>0 / {questionIds.length} مُجاب</span>
+      <span class="iq-progress-sep" aria-hidden="true">•</span>
+      <span data-qp-pct dir="ltr">0%</span>
+    </div>
+  </div>
+
+  <div
+    class="iq-progress-bar"
+    role="progressbar"
+    aria-label={title}
+    aria-valuemin="0"
+    aria-valuemax="100"
+    aria-valuenow="0"
+  >
+    <div class="iq-progress-fill" data-qp-fill style="width: 0%;"></div>
+  </div>
+
+  <div class="iq-progress-foot">
+    <span class="iq-progress-accuracy" data-qp-accuracy>لم تبدأ بعد</span>
+    <span class="iq-progress-local-note">يُحفظ محلياً في هذا المتصفح فقط</span>
+    {showReset && (
+      <button
+        type="button"
+        class="btn btn-sm iq-reset-btn"
+        data-open-reset-progress
+        data-reset-scope-ids={questionIds.join(',')}
+      >
+        {resetLabel}
+      </button>
+    )}
+  </div>
+</div>

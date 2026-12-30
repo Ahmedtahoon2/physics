@@ -1,0 +1,18 @@
+{
+  "name": "phy211-pdf-builder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "contacts": "node scripts/make-contact-sheets.mjs",
+    "build": "node scripts/build-pdf.mjs",
+    "qa": "node scripts/qa-pdf.mjs"
+  },
+  "dependencies": {
+    "@fontsource/cairo": "^5.2.5",
+    "@fontsource/noto-sans-arabic": "^5.2.5",
+    "katex": "^0.16.21",
+    "pdfjs-dist": "^4.10.38",
+    "playwright-core": "^1.51.1"
+  }
+}

@@ -1,0 +1,36 @@
+---
+import type { ShortAnswerConfig } from '../../data/assignments/types';
+
+interface Props {
+  questionId: string;
+  config: ShortAnswerConfig;
+  instanceKey?: string;
+}
+
+const { questionId, config, instanceKey = '' } = Astro.props;
+const inputId = instanceKey ? `sa-${questionId}-${instanceKey}` : `sa-${questionId}`;
+---
+
+<div class="iq-short-wrap">
+  <label for={inputId} class="iq-short-label">
+    اكتب إجابتك أو خطوات الحل ثم قارنها بالحل النموذجي:
+  </label>
+  <textarea
+    id={inputId}
+    class="iq-short-textarea"
+    dir="auto"
+    rows="3"
+    data-short-input
+    placeholder={config.placeholder || 'اكتب إجابتك هنا...'}
+  ></textarea>
+
+  {config.requiresSelfAssessment && (
+    <div class="iq-self-assess" data-q-self-assess hidden>
+      <span class="iq-self-assess-label">تقييم ذاتي بعد مراجعة الحل النموذجي:</span>
+      <div class="iq-self-assess-actions">
+        <button type="button" class="btn btn-sm" data-q-mark="understood">✓ فهمت الإجابة</button>
+        <button type="button" class="btn btn-sm" data-q-mark="needs-review">↻ يحتاج مراجعة</button>
+      </div>
+    </div>
+  )}
+</div>

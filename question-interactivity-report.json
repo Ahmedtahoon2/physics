@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-12-30T13:35:53.509Z",
+  "totalIndexedBankEntries": 114,
+  "fullyInteractiveBankEntries": 114,
+  "incompleteSourceEntries": 0,
+  "uniqueQuestionIds": 114,
+  "duplicateRelationshipPreserved": {
+    "primaryId": "assignment-1-q8",
+    "duplicateId": "assignment-3-q13",
+    "bothInteractive": true,
+    "conflictingProgressIds": false
+  },
+  "countsByAssignment": {
+    "Assignment 1": 10,
+    "Assignment 2 (Test Bank)": 12,
+    "Assignment 3": 30,
+    "Assignment 4": 20,
+    "Lecture 7 Homework": 2,
+    "Assignments 5–9": 40
+  },
+  "countsByQuestionType": {
+    "mcq": 111,
+    "numerical": 3
+  },
+  "countsByProvenance": {
+    "official": 62,
+    "derived": 50,
+    "hw": 2
+  },
+  "examPractice": {
+    "total": 11,
+    "fullyInteractive": 11,
+    "byType": {
+      "mcq": 9,
+      "short-answer": 1,
+      "numerical": 1
+    }
+  },
+  "builtCoverage": {
+    "builtChecked": true,
+    "bankInteractiveCards": 114,
+    "dedicatedAssignmentInteractiveCards": 114,
+    "lectureInteractiveCards": 113,
+    "examPracticeInteractiveCards": 11,
+    "lectureRoutesInteractiveCounts": {
+      "lectures/01-electric-charge-coulombs-law/index.html": 11,
+      "lectures/02-electric-field-charged-particles/index.html": 19,
+      "lectures/03-electric-flux-gauss-law/index.html": 14,
+      "lectures/04-electric-potential/index.html": 18,
+      "lectures/05-capacitance-dielectrics/index.html": 9,
+      "lectures/06-current-resistance-dc-circuits/index.html": 10,
+      "lectures/07-kirchhoffs-rules/index.html": 2,
+      "lectures/08-magnetism-faraday-law/index.html": 14,
+      "lectures/09-alternating-current/index.html": 10,
+      "lectures/10-geometric-optics/index.html": 6
+    }
+  },
+  "allChecksPassed": true
+}

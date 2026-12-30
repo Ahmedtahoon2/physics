@@ -1,0 +1,216 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import Breadcrumbs from '../../components/navigation/Breadcrumbs.astro';
+import AssignmentQuiz from '../../components/questions/AssignmentQuiz.astro';
+import priorities from '../../data/exam-practice/priorities.json';
+import practiceQuestionsRaw from '../../data/exam-practice/questions.json';
+import type { CanonicalQuestionRecord } from '../../data/assignments/types';
+import { pdfPageUrl } from '../../data/course';
+import { renderInline } from '../../lib/math-markdown';
+
+const practiceQuestions = practiceQuestionsRaw as CanonicalQuestionRecord[];
+---
+
+<MainLayout
+  title="أولويات الامتحان ونماذج الأسئلة التطبيقية التفاعلية (11 تدريباً)"
+  description="أولويات موضوعات الامتحان (عالية، متوسطة، إضافية) و11 سؤالاً تدريبياً نموذجياً تفاعلياً لمقرر الفيزياء 2 (PHY211) مع وضع الامتحان والتصحيح الفوري."
+  wide={true}
+>
+  <Breadcrumbs items={[{ label: 'الرئيسية', href: '/' }, { label: 'تدريبات وأولويات الامتحان' }]} />
+
+  <header class="page-banner">
+    <div class="banner-meta-row">
+      <span class="banner-pill banner-pill-gold">11 تدريباً تفاعلياً</span>
+      <span class="banner-pill">توصية دراسية مستنتجة — Derived Study Recommendation</span>
+      <a href={pdfPageUrl(85)} target="_blank" rel="noopener" class="banner-pill">PDF ص 85–88</a>
+    </div>
+    <h1>أولويات الامتحان ونماذج الأسئلة التطبيقية التفاعلية</h1>
+    <div class="banner-en">Exam Priority Topics &amp; Interactive Exam-Style Practice (Study / Exam / Review Modes)</div>
+    <p class="banner-desc">
+      تصنيف موضوعات المنهج حسب تكرارها في المحاضرات والواجبات، متبوعاً بـ 11 نموذجاً تطبيقياً تفاعلياً يعمل بنفس محرك الأسئلة (تصحيح فوري، وضع امتحان وحساب درجة، إعادة محاولة، ومراجعة الحلول).
+      هذه التصنيفات توصيات دراسية مساعدة ولا تمثّل ضماناً لورود أسئلة بعينها في الامتحان النهائي.
+    </p>
+  </header>
+
+  <section id="priorities" class="section-block" aria-labelledby="priorities-heading">
+    <div class="section-head-row">
+      <h2 id="priorities-heading">أولاً: تصنيف أولويات موضوعات المنهج (Exam Priority Topics)</h2>
+      <span class="badge badge-derived">توصية دراسية مستنتجة — Derived Study Recommendation</span>
+    </div>
+
+    <div class="priority-grid">
+      {priorities.map((group) => {
+        const cls =
+          group.level === 'high'
+            ? 'priority-card-high'
+            : group.level === 'medium'
+            ? 'priority-card-medium'
+            : 'priority-card-extra';
+        return (
+          <article class:list={['card', 'priority-card', cls]} id={group.id}>
+            <h3 set:html={renderInline(group.title)} />
+            <ol>
+              {group.items.map((it) => (
+                <li set:html={renderInline(it)} />
+              ))}
+            </ol>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+
+  <section id="practice-questions" class="section-block" aria-labelledby="practice-heading">
+    <div class="section-head-row">
+      <h2 id="practice-heading">ثانياً: نماذج الأسئلة التطبيقية التفاعلية للامتحان (11 سؤالاً)</h2>
+      <a href={pdfPageUrl(86)} target="_blank" rel="noopener" class="btn btn-sm">PDF ص 86–88</a>
+    </div>
+
+    <div class="callout callout-info">
+      <strong>ملاحظة أكاديمية مهمة:</strong> هذه الأسئلة الـ 11 مصاغة كنماذج تدريبية تمثّل أكثر الأنماط تكراراً في المحاضرات والواجبات (9 اختيار من متعدد + 1 عددي + 1 إجابة قصيرة بتقييم ذاتي)، ولا يعني تصنيف الأولوية ضمان ورود السؤال بعينه في الامتحان النهائي.
+    </div>
+
+    <!-- Priority & Lecture Quick Filter (works seamlessly in All-Questions view) -->
+    <div class="filter-bar no-print" aria-label="تصفية أسئلة التدريب الامتحاني">
+      <div class="priority-tabs" role="group" aria-label="تصفية حسب مستوى الأولوية">
+        <button type="button" class="btn btn-sm btn-primary" data-ep-priority="all">الكل (11)</button>
+        <button type="button" class="btn btn-sm" data-ep-priority="high">أولوية قصوى — High Priority</button>
+        <button type="button" class="btn btn-sm" data-ep-priority="medium">أولوية متوسطة — Medium Priority</button>
+        <button type="button" class="btn btn-sm" data-ep-priority="additional">تدريب إضافي — Additional</button>
+      </div>
+
+      <label for="ep-lecture-filter" class="sr-only">تصفية حسب المحاضرة</label>
+      <select id="ep-lecture-filter" class="filter-select">
+        <option value="all">جميع المحاضرات</option>
+        {[1, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => (
+          <option value={String(n)}>المحاضرة {n}</option>
+        ))}
+      </select>
+
+      <span id="ep-count" class="ep-count">عرض 11 من 11 سؤالاً</span>
+    </div>
+
+    <div id="ep-quiz-wrap">
+      <AssignmentQuiz
+        title="تدريبات الامتحان النموذجية (11 سؤالاً)"
+        questions={practiceQuestions}
+        defaultView="all"
+        showLectureLink={true}
+        showAssignmentLink={false}
+        instanceKey="ep"
+      />
+    </div>
+
+    <div id="ep-empty" class="empty-state" hidden>
+      <h3>لا توجد أسئلة تدريبية مطابقة للتصفية الحالية</h3>
+    </div>
+  </section>
+</MainLayout>
+
+<script>
+  const wrap = document.getElementById('ep-quiz-wrap');
+  const priorityBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-ep-priority]'));
+  const lecFilter = document.getElementById('ep-lecture-filter') as HTMLSelectElement | null;
+  const countEl = document.getElementById('ep-count');
+  const emptyEl = document.getElementById('ep-empty');
+
+  const priorityMap: Record<string, string> = {
+    'exam-practice-1': 'high',
+    'exam-practice-2': 'high',
+    'exam-practice-3': 'high',
+    'exam-practice-4': 'high',
+    'exam-practice-5': 'high',
+    'exam-practice-6': 'high',
+    'exam-practice-7': 'high',
+    'exam-practice-8': 'high',
+    'exam-practice-9': 'medium',
+    'exam-practice-10': 'medium',
+    'exam-practice-11': 'additional',
+  };
+
+  let currentPriority = 'all';
+
+  function applyEpFilters() {
+    if (!wrap) return;
+    const cards = Array.from(wrap.querySelectorAll<HTMLElement>('[data-interactive-question]'));
+    const lec = lecFilter?.value || 'all';
+    const allViewBtn = wrap.querySelector<HTMLButtonElement>('[data-quiz-view-btn="all"]');
+    if ((currentPriority !== 'all' || lec !== 'all') && allViewBtn && !allViewBtn.classList.contains('btn-primary')) {
+      allViewBtn.click();
+    }
+
+    let shown = 0;
+    for (const c of cards) {
+      const qid = c.dataset.qid || '';
+      const pKey = priorityMap[qid] || 'additional';
+      const matchP = currentPriority === 'all' || pKey === currentPriority;
+      const matchL = lec === 'all' || c.dataset.lecture === lec;
+      const vis = matchP && matchL;
+      c.hidden = !vis;
+      if (vis) shown++;
+    }
+    if (countEl) countEl.textContent = `عرض ${shown} من ${cards.length} سؤالاً`;
+    if (emptyEl) emptyEl.hidden = shown > 0;
+  }
+
+  priorityBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      currentPriority = btn.dataset.epPriority || 'all';
+      priorityBtns.forEach((b) => b.classList.remove('btn-primary'));
+      btn.classList.add('btn-primary');
+      applyEpFilters();
+    });
+  });
+
+  lecFilter?.addEventListener('change', applyEpFilters);
+</script>
+
+<style>
+  .section-block {
+    margin-block-end: 2.25rem;
+  }
+  .section-head-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-block-end: 1rem;
+  }
+  .section-head-row h2 {
+    margin: 0;
+  }
+  .priority-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .priority-card {
+    border-inline-start-width: 5px;
+  }
+  .priority-card h3 {
+    margin-block-start: 0;
+    margin-block-end: 0.65rem;
+  }
+  .priority-card-high {
+    border-inline-start-color: #dc2626;
+  }
+  .priority-card-medium {
+    border-inline-start-color: #d97706;
+  }
+  .priority-card-extra {
+    border-inline-start-color: #0284c7;
+  }
+  .priority-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .ep-count {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: var(--accent-teal);
+    margin-inline-start: auto;
+  }
+</style>

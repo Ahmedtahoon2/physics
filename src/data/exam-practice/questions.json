@@ -1,0 +1,646 @@
+[
+  {
+    "id": "exam-practice-1",
+    "legacyId": "ep-1",
+    "assignmentSlug": "exam-practice",
+    "assignment": "Exam Practice",
+    "assignmentSort": 100,
+    "questionNumber": "Practice 1",
+    "questionSort": 1,
+    "lecture": 1,
+    "lectureSlug": "01-electric-charge-coulombs-law",
+    "questionText": "Two charges $Q_1$ and $-Q_2$ attract each other with a force $F$ at separation $r$. If the distance is cut to one-fourth ($r/4$) and each charge magnitude is doubled, what is the new force?",
+    "options": [
+      "a. $16F$  •  b. $64F$  •  c. $48F$  •  d. $F/16$"
+    ],
+    "answer": "b. 64F",
+    "explanation": "من قانون كولوم $F = k\\frac{|Q_1 Q_2|}{r^2}$، عند مضاعفة كل شحنة وتقليص المسافة إلى الربع: $F' = \\frac{(2)(2)}{(1/4)^2} F = 4 \\times 16 F = 64F$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "pdfPage": 86,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "missingSourceReason": null,
+    "priority": "High Priority",
+    "priorityAr": "أولوية قصوى",
+    "priorityKey": "high",
+    "rationale": "تكرار مسائل النسب في قانون كولوم (تغيير الشحنات والمسافة معاً) في 5 أسئلة بالواجب الأول.",
+    "sourceAttribution": "مستوحى من الواجب الأول (Q6) والمحاضرة 1",
+    "practiceNumber": 1,
+    "source": "مستوحى من الواجب الأول (Q6) والمحاضرة 1",
+    "question": "Two charges $Q_1$ and $-Q_2$ attract each other with a force $F$ at separation $r$. If the distance is cut to one-fourth ($r/4$) and each charge magnitude is doubled, what is the new force?",
+    "solution": "من قانون كولوم $F = k\\frac{|Q_1 Q_2|}{r^2}$، عند مضاعفة كل شحنة وتقليص المسافة إلى الربع: $F' = \\frac{(2)(2)}{(1/4)^2} F = 4 \\times 16 F = 64F$.",
+    "statusOriginal": "حل مستنتج ومشروح — Derived",
+    "questionType": "mcq",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$16F$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$64F$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$48F$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$F/16$"
+      }
+    ],
+    "correctChoiceKey": "B"
+  },
+  {
+    "id": "exam-practice-2",
+    "legacyId": "ep-2",
+    "assignmentSlug": "exam-practice",
+    "assignment": "Exam Practice",
+    "assignmentSort": 100,
+    "questionNumber": "Practice 2",
+    "questionSort": 2,
+    "lecture": 3,
+    "lectureSlug": "03-electric-flux-gauss-law",
+    "questionText": "A closed spherical surface of radius $10\\,\\text{cm}$ encloses a point charge $q = 2.0\\,\\mu\\text{C}$ plus 8 electric dipoles. What is the net electric flux $\\Phi_E$ through the sphere?",
+    "options": [
+      "A) $0$  •  B) $1.8 \\times 10^4\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$  •  C) $2.3 \\times 10^5\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$  •  D) Depends on radius $10\\,\\text{cm}$"
+    ],
+    "answer": "C) 2.3 × 10⁵ N·m²/C",
+    "explanation": "محصلة شحنة كل ثنائي قطب تساوي صفراً ($+q - q = 0$)، ونصف القطر معطى تمويه لا يدخل في قانون جاوس: $\\Phi_E = \\frac{q_{\\text{in}}}{\\varepsilon_0} = \\frac{2.0 \\times 10^{-6}}{8.854 \\times 10^{-12}} \\approx 2.26 \\times 10^5 \\approx 2.3 \\times 10^5\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "pdfPage": 86,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "missingSourceReason": null,
+    "priority": "High Priority",
+    "priorityAr": "أولوية قصوى",
+    "priorityKey": "high",
+    "rationale": "أشار المحاضر صراحة في المحاضرة الثالثة إلى تكرار خدعة نصف القطر وخدعة ثنائيات القطب داخل سطح مغلق.",
+    "sourceAttribution": "مستوحى من تنبيهات المحاضر (المحاضرة 3) والواجب الثاني (Q9, Q11)",
+    "practiceNumber": 2,
+    "source": "مستوحى من تنبيهات المحاضر (المحاضرة 3) والواجب الثاني (Q9, Q11)",
+    "question": "A closed spherical surface of radius $10\\,\\text{cm}$ encloses a point charge $q = 2.0\\,\\mu\\text{C}$ plus 8 electric dipoles. What is the net electric flux $\\Phi_E$ through the sphere?",
+    "solution": "محصلة شحنة كل ثنائي قطب تساوي صفراً ($+q - q = 0$)، ونصف القطر معطى تمويه لا يدخل في قانون جاوس: $\\Phi_E = \\frac{q_{\\text{in}}}{\\varepsilon_0} = \\frac{2.0 \\times 10^{-6}}{8.854 \\times 10^{-12}} \\approx 2.26 \\times 10^5 \\approx 2.3 \\times 10^5\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$.",
+    "statusOriginal": "مفتاح إجابة رسمي (A2 Q9/Q11) + تنبيه محاضر",
+    "questionType": "mcq",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$1.8 \\times 10^4\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$2.3 \\times 10^5\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "Depends on radius $10\\,\\text{cm}$"
+      }
+    ],
+    "correctChoiceKey": "C"
+  },
+  {
+    "id": "exam-practice-3",
+    "legacyId": "ep-3",
+    "assignmentSlug": "exam-practice",
+    "assignment": "Exam Practice",
+    "assignmentSort": 100,
+    "questionNumber": "Practice 3",
+    "questionSort": 3,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "Three point charges $q_1 = 2.0\\,\\mu\\text{C}$, $q_2 = 2.0\\,\\mu\\text{C}$, and $q_3 = -1.0\\,\\mu\\text{C}$ are placed at the vertices of an equilateral triangle of side $30\\,\\text{cm}$. What is the total electric potential energy $U$ of the system?",
+    "options": [
+      "A) $0.24\\,\\text{J}$  •  B) $0.12\\,\\text{J}$  •  C) $0$  •  D) $-0.12\\,\\text{J}$  •  E) $-0.24\\,\\text{J}$"
+    ],
+    "answer": "C) 0",
+    "explanation": "طاقة الوضع كمية قياسية تُجمع جبرياً بالإشارات لكل زوج شحنات: $U = \\frac{k}{a}(q_1 q_2 + q_1 q_3 + q_2 q_3) = \\frac{k}{0.30}[(2)(2) + (2)(-1) + (2)(-1)]\\times 10^{-12} = 0$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "pdfPage": 86,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "missingSourceReason": null,
+    "priority": "High Priority",
+    "priorityAr": "أولوية قصوى",
+    "priorityKey": "high",
+    "rationale": "تكررت مسألة البطارية بين لوحين (4 مرات حسب ملاحظة المحاضر) ومسألة طاقة الوضع لثلاث شحنات.",
+    "sourceAttribution": "مستوحى من مثال (1) بالمحاضرة 4 والواجب الرابع (Q5, Q8)",
+    "practiceNumber": 3,
+    "source": "مستوحى من مثال (1) بالمحاضرة 4 والواجب الرابع (Q5, Q8)",
+    "question": "Three point charges $q_1 = 2.0\\,\\mu\\text{C}$, $q_2 = 2.0\\,\\mu\\text{C}$, and $q_3 = -1.0\\,\\mu\\text{C}$ are placed at the vertices of an equilateral triangle of side $30\\,\\text{cm}$. What is the total electric potential energy $U$ of the system?",
+    "solution": "طاقة الوضع كمية قياسية تُجمع جبرياً بالإشارات لكل زوج شحنات: $U = \\frac{k}{a}(q_1 q_2 + q_1 q_3 + q_2 q_3) = \\frac{k}{0.30}[(2)(2) + (2)(-1) + (2)(-1)]\\times 10^{-12} = 0$.",
+    "statusOriginal": "مفتاح إجابة رسمي — Official Key (A4 Q5)",
+    "questionType": "mcq",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$0.24\\,\\text{J}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$0.12\\,\\text{J}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$0$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$-0.12\\,\\text{J}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$-0.24\\,\\text{J}$"
+      }
+    ],
+    "correctChoiceKey": "C"
+  },
+  {
+    "id": "exam-practice-4",
+    "legacyId": "ep-4",
+    "assignmentSlug": "exam-practice",
+    "assignment": "Exam Practice",
+    "assignmentSort": 100,
+    "questionNumber": "Practice 4",
+    "questionSort": 4,
+    "lecture": 5,
+    "lectureSlug": "05-capacitance-dielectrics",
+    "questionText": "If the plate area of a parallel-plate capacitor is tripled and the separation is halved while keeping air between the plates, by what factor does its capacitance change?",
+    "options": [
+      "A) Triples  •  B) Doubles  •  C) Increases by a factor of 6  •  D) Increases 1.5 times  •  E) Decreases to 2/3"
+    ],
+    "answer": "C) Increases by a factor of 6",
+    "explanation": "من $C = \\frac{\\varepsilon_0 A}{d}$، نجد $C' = \\frac{\\varepsilon_0 (3A)}{d/2} = 6\\left(\\frac{\\varepsilon_0 A}{d}\\right) = 6C$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "pdfPage": 86,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "missingSourceReason": null,
+    "priority": "High Priority",
+    "priorityAr": "أولوية قصوى",
+    "priorityKey": "high",
+    "rationale": "تركيز متكرر على تغيّر السعة $C = \\kappa\\varepsilon_0 A/d$ والطاقة $U = \\frac{1}{2}C(\\Delta V)^2$ وتأثير العوازل.",
+    "sourceAttribution": "مستوحى من الواجب الرابع (Q16, Q18) وتنبيهات المحاضرة 5",
+    "practiceNumber": 4,
+    "source": "مستوحى من الواجب الرابع (Q16, Q18) وتنبيهات المحاضرة 5",
+    "question": "If the plate area of a parallel-plate capacitor is tripled and the separation is halved while keeping air between the plates, by what factor does its capacitance change?",
+    "solution": "من $C = \\frac{\\varepsilon_0 A}{d}$، نجد $C' = \\frac{\\varepsilon_0 (3A)}{d/2} = 6\\left(\\frac{\\varepsilon_0 A}{d}\\right) = 6C$.",
+    "statusOriginal": "مفتاح إجابة رسمي — Official Key (A4 Q16)",
+    "questionType": "mcq",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "Triples"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "Doubles"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "Increases by a factor of 6"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "Increases 1.5 times"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "Decreases to 2/3"
+      }
+    ],
+    "correctChoiceKey": "C"
+  },
+  {
+    "id": "exam-practice-5",
+    "legacyId": "ep-5",
+    "assignmentSlug": "exam-practice",
+    "assignment": "Exam Practice",
+    "assignmentSort": 100,
+    "questionNumber": "Practice 5",
+    "questionSort": 5,
+    "lecture": 7,
+    "lectureSlug": "07-kirchhoffs-rules",
+    "questionText": "In a single-loop DC circuit, two batteries ($\\mathcal{E}_1 = 6.0\\,\\text{V}$ and $\\mathcal{E}_2 = 12\\,\\text{V}$ opposing each other) are connected in series with $R_1 = 8.0\\,\\Omega$ and $R_2 = 10\\,\\Omega$. What is the magnitude and direction of the current?",
+    "options": [
+      "مسألة تطبيقية قصيرة (Short-Answer / Multi-Step)"
+    ],
+    "answer": "$0.33\\,\\text{A}$ (عكس الاتجاه المفترض)",
+    "explanation": "بتطبيق قاعدة المسار المغلق $\\sum \\Delta V = 0$ مع اتجاه عقارب الساعة: $\\mathcal{E}_1 - IR_1 - \\mathcal{E}_2 - IR_2 = 0 \\implies I = \\frac{6.0 - 12}{8.0 + 10} = -0.33\\,\\text{A}$. الإشارة السالبة تعني أن التيار $0.33\\,\\text{A}$ عكس الاتجاه المفترض.",
+    "status": "hw",
+    "statusLabelAr": "مثال محاضرة محلول",
+    "statusLabelEn": "Lecture Example",
+    "pdfPage": 87,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "missingSourceReason": null,
+    "priority": "High Priority",
+    "priorityAr": "أولوية قصوى",
+    "priorityKey": "high",
+    "rationale": "شدد المحاضر في المحاضرة السابعة على إتقان مسائل قواعد كيرشوف وإشارات البطاريات والمقاومات.",
+    "sourceAttribution": "مستوحى من مثال (1) وواجب المحاضرة 7 (كيرشوف)",
+    "practiceNumber": 5,
+    "source": "مستوحى من مثال (1) وواجب المحاضرة 7 (كيرشوف)",
+    "question": "In a single-loop DC circuit, two batteries ($\\mathcal{E}_1 = 6.0\\,\\text{V}$ and $\\mathcal{E}_2 = 12\\,\\text{V}$ opposing each other) are connected in series with $R_1 = 8.0\\,\\Omega$ and $R_2 = 10\\,\\Omega$. What is the magnitude and direction of the current?",
+    "solution": "بتطبيق قاعدة المسار المغلق $\\sum \\Delta V = 0$ مع اتجاه عقارب الساعة: $\\mathcal{E}_1 - IR_1 - \\mathcal{E}_2 - IR_2 = 0 \\implies I = \\frac{6.0 - 12}{8.0 + 10} = -0.33\\,\\text{A}$. الإشارة السالبة تعني أن التيار $0.33\\,\\text{A}$ عكس الاتجاه المفترض.",
+    "statusOriginal": "مثال محاضرة محلول — Lecture 7 Ex. 1",
+    "questionType": "short-answer",
+    "choices": [],
+    "shortAnswer": {
+      "placeholder": "اكتب خطوات تطبيق قاعدة المسار المغلق مع مقدار التيار واتجاهه (مثال: I = -0.33 A، أي 0.33 A عكس الاتجاه المفترض)...",
+      "requiresSelfAssessment": true,
+      "modelAnswer": "$0.33\\,\\text{A}$ (عكس الاتجاه المفترض)"
+    }
+  },
+  {
+    "id": "exam-practice-6",
+    "legacyId": "ep-6",
+    "assignmentSlug": "exam-practice",
+    "assignment": "Exam Practice",
+    "assignmentSort": 100,
+    "questionNumber": "Practice 6",
+    "questionSort": 6,
+    "lecture": 8,
+    "lectureSlug": "08-magnetism-faraday-law",
+    "questionText": "An electron moves at $2.5 \\times 10^6\\,\\text{m/s}$ perpendicular to a uniform $3.5\\,\\text{mT}$ magnetic field. What is the radius of its circular path?",
+    "options": [
+      "A) $3.9\\,\\text{cm}$  •  B) $2.0\\,\\text{mm}$  •  C) $5.1\\,\\text{cm}$  •  D) $4.1\\,\\text{mm}$  •  E) $1.6\\,\\text{cm}$"
+    ],
+    "answer": "D) 4.1 mm",
+    "explanation": "نستخدم مقدار الشحنة $|q| = e = 1.60 \\times 10^{-19}\\,\\text{C}$: $r = \\frac{m_e v}{|q|B} = \\frac{(9.11 \\times 10^{-31})(2.5 \\times 10^6)}{(1.60 \\times 10^{-19})(3.5 \\times 10^{-3})} \\approx 4.07 \\times 10^{-3}\\,\\text{m} \\approx 4.1\\,\\text{mm}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "pdfPage": 87,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "missingSourceReason": null,
+    "priority": "High Priority",
+    "priorityAr": "أولوية قصوى",
+    "priorityKey": "high",
+    "rationale": "مسائل نصف قطر المسار الدائري $r = mv/(|q|B)$ والمولد المتردد وقانون فاراداي متكررة في المحاضرة والواجبات.",
+    "sourceAttribution": "مستوحى من الواجبات 5–9 (Q14, Q19, Q21) والمحاضرة 8",
+    "practiceNumber": 6,
+    "source": "مستوحى من الواجبات 5–9 (Q14, Q19, Q21) والمحاضرة 8",
+    "question": "An electron moves at $2.5 \\times 10^6\\,\\text{m/s}$ perpendicular to a uniform $3.5\\,\\text{mT}$ magnetic field. What is the radius of its circular path?",
+    "solution": "نستخدم مقدار الشحنة $|q| = e = 1.60 \\times 10^{-19}\\,\\text{C}$: $r = \\frac{m_e v}{|q|B} = \\frac{(9.11 \\times 10^{-31})(2.5 \\times 10^6)}{(1.60 \\times 10^{-19})(3.5 \\times 10^{-3})} \\approx 4.07 \\times 10^{-3}\\,\\text{m} \\approx 4.1\\,\\text{mm}$.",
+    "statusOriginal": "حل مستنتج ومشروح — Derived (A5–9 Q14)",
+    "questionType": "mcq",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$3.9\\,\\text{cm}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$2.0\\,\\text{mm}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$5.1\\,\\text{cm}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$4.1\\,\\text{mm}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$1.6\\,\\text{cm}$"
+      }
+    ],
+    "correctChoiceKey": "D"
+  },
+  {
+    "id": "exam-practice-7",
+    "legacyId": "ep-7",
+    "assignmentSlug": "exam-practice",
+    "assignment": "Exam Practice",
+    "assignmentSort": 100,
+    "questionNumber": "Practice 7",
+    "questionSort": 7,
+    "lecture": 9,
+    "lectureSlug": "09-alternating-current",
+    "questionText": "A series RLC AC circuit has $R = 40\\,\\Omega$, $X_L = 25\\,\\Omega$, and $X_C = 55\\,\\Omega$. Find (a) the impedance $Z$ and (b) the phase angle $\\phi$.",
+    "options": [
+      "(a) $50\\,\\Omega, 12\\,\\Omega, 10\\,\\Omega, 70\\,\\Omega, 95\\,\\Omega$  |  (b) $37^\\circ, -37^\\circ, 66^\\circ, 53^\\circ, -53^\\circ$"
+    ],
+    "answer": "Z = 50 Ω , φ = −37°",
+    "explanation": "$Z = \\sqrt{R^2 + (X_L - X_C)^2} = \\sqrt{40^2 + (25 - 55)^2} = \\sqrt{1600 + 900} = 50\\,\\Omega$؛ وزاوية الطور $\\phi = \\tan^{-1}\\left(\\frac{25 - 55}{40}\\right) = \\tan^{-1}(-0.75) \\approx -37^\\circ$ (الجهد يتأخر لأن $X_C > X_L$).",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "pdfPage": 87,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "missingSourceReason": null,
+    "priority": "High Priority",
+    "priorityAr": "أولوية قصوى",
+    "priorityKey": "high",
+    "rationale": "حساب المعاوقة $Z$ وزاوية الطور $\\phi$ في دائرة RLC على التوالي يمثل جوهر المحاضرة التاسعة.",
+    "sourceAttribution": "مستوحى من الواجبات 5–9 (Q33, Q34) ومثال (4) بالمحاضرة 9",
+    "practiceNumber": 7,
+    "source": "مستوحى من الواجبات 5–9 (Q33, Q34) ومثال (4) بالمحاضرة 9",
+    "question": "A series RLC AC circuit has $R = 40\\,\\Omega$, $X_L = 25\\,\\Omega$, and $X_C = 55\\,\\Omega$. Find (a) the impedance $Z$ and (b) the phase angle $\\phi$.",
+    "solution": "$Z = \\sqrt{R^2 + (X_L - X_C)^2} = \\sqrt{40^2 + (25 - 55)^2} = \\sqrt{1600 + 900} = 50\\,\\Omega$؛ وزاوية الطور $\\phi = \\tan^{-1}\\left(\\frac{25 - 55}{40}\\right) = \\tan^{-1}(-0.75) \\approx -37^\\circ$ (الجهد يتأخر لأن $X_C > X_L$).",
+    "statusOriginal": "حل مستنتج ومشروح — Derived (A5–9 Q33–Q34)",
+    "questionType": "numerical",
+    "choices": [],
+    "numericalFields": [
+      {
+        "id": "impedance-z",
+        "label": "(a) المعاوقة $Z$",
+        "unit": "Ω",
+        "expected": 50,
+        "relativeTolerance": 0.02,
+        "absoluteTolerance": 0.5,
+        "precisionNote": "$Z = \\sqrt{40^2 + (25-55)^2} = 50\\,\\Omega$."
+      },
+      {
+        "id": "phase-phi",
+        "label": "(b) زاوية الطور $\\phi$",
+        "unit": "°",
+        "expected": -37,
+        "relativeTolerance": 0.03,
+        "absoluteTolerance": 0.8,
+        "precisionNote": "$\\phi = \\tan^{-1}((25-55)/40) \\approx -36.87^\\circ \\approx -37^\\circ$ (الإشارة السالبة أساسية لأن $X_C > X_L$)."
+      }
+    ]
+  },
+  {
+    "id": "exam-practice-8",
+    "legacyId": "ep-8",
+    "assignmentSlug": "exam-practice",
+    "assignment": "Exam Practice",
+    "assignmentSort": 100,
+    "questionNumber": "Practice 8",
+    "questionSort": 8,
+    "lecture": 10,
+    "lectureSlug": "10-geometric-optics",
+    "questionText": "A diverging mirror has a focal length $f = -20\\,\\text{cm}$. An object is placed $10\\,\\text{cm}$ in front of the mirror. Where does the image form?",
+    "options": [
+      "A) $6.7\\,\\text{cm}$ behind the mirror  •  B) $20\\,\\text{cm}$ in front  •  C) $6.7\\,\\text{cm}$ in front  •  D) $20\\,\\text{cm}$ behind  •  E) No image"
+    ],
+    "answer": "A) 6.7 cm behind the mirror",
+    "explanation": "من معادلة المرايا $\\frac{1}{x_i} = \\frac{1}{f} - \\frac{1}{x_o} = \\frac{1}{-20} - \\frac{1}{10} = -\\frac{3}{20} \\implies x_i = -6.7\\,\\text{cm}$. الإشارة السالبة في المرايا تعني صورة تقديرية خلف المرآة.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "pdfPage": 87,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "missingSourceReason": null,
+    "priority": "High Priority",
+    "priorityAr": "أولوية قصوى",
+    "priorityKey": "high",
+    "rationale": "الزاوية الحرجة ومعادلة المرايا والعدسات مع قاعدة الإشارات أساسية في كل اختبار بصريات.",
+    "sourceAttribution": "مستوحى من الواجبات 5–9 (Q37, Q39) والمحاضرة 10",
+    "practiceNumber": 8,
+    "source": "مستوحى من الواجبات 5–9 (Q37, Q39) والمحاضرة 10",
+    "question": "A diverging mirror has a focal length $f = -20\\,\\text{cm}$. An object is placed $10\\,\\text{cm}$ in front of the mirror. Where does the image form?",
+    "solution": "من معادلة المرايا $\\frac{1}{x_i} = \\frac{1}{f} - \\frac{1}{x_o} = \\frac{1}{-20} - \\frac{1}{10} = -\\frac{3}{20} \\implies x_i = -6.7\\,\\text{cm}$. الإشارة السالبة في المرايا تعني صورة تقديرية خلف المرآة.",
+    "statusOriginal": "حل مستنتج ومشروح — Derived (A5–9 Q39)",
+    "questionType": "mcq",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$6.7\\,\\text{cm}$ behind the mirror"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$20\\,\\text{cm}$ in front"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$6.7\\,\\text{cm}$ in front"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$20\\,\\text{cm}$ behind"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "No image"
+      }
+    ],
+    "correctChoiceKey": "A"
+  },
+  {
+    "id": "exam-practice-9",
+    "legacyId": "ep-9",
+    "assignmentSlug": "exam-practice",
+    "assignment": "Exam Practice",
+    "assignmentSort": 100,
+    "questionNumber": "Practice 9",
+    "questionSort": 9,
+    "lecture": 6,
+    "lectureSlug": "06-current-resistance-dc-circuits",
+    "questionText": "A $12.0\\,\\text{V}$ battery is connected across a $4.00\\text{-}\\Omega$ resistor. If the current is $2.80\\,\\text{A}$, what is the internal resistance $r$ of the battery?",
+    "options": [
+      "A) $0.200\\,\\Omega$  •  B) $0.800\\,\\Omega$  •  C) $0.286\\,\\Omega$  •  D) $3.71\\,\\Omega$  •  E) $4.29\\,\\Omega$"
+    ],
+    "answer": "C) 0.286 Ω",
+    "explanation": "من $\\mathcal{E} = I(R + r)$ نجد $r = \\frac{\\mathcal{E}}{I} - R = \\frac{12.0}{2.80} - 4.00 = 4.286 - 4.00 = 0.286\\,\\Omega$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "pdfPage": 88,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "missingSourceReason": null,
+    "priority": "Medium Priority",
+    "priorityAr": "أولوية متوسطة",
+    "priorityKey": "medium",
+    "rationale": "تطبيق مباشر لقانون المقاومة الهندسية والمقاومة الداخلية للبطارية.",
+    "sourceAttribution": "مستوحى من الواجبات 5–9 (Q5, Q6) والمحاضرة 6",
+    "practiceNumber": 9,
+    "source": "مستوحى من الواجبات 5–9 (Q5, Q6) والمحاضرة 6",
+    "question": "A $12.0\\,\\text{V}$ battery is connected across a $4.00\\text{-}\\Omega$ resistor. If the current is $2.80\\,\\text{A}$, what is the internal resistance $r$ of the battery?",
+    "solution": "من $\\mathcal{E} = I(R + r)$ نجد $r = \\frac{\\mathcal{E}}{I} - R = \\frac{12.0}{2.80} - 4.00 = 4.286 - 4.00 = 0.286\\,\\Omega$.",
+    "statusOriginal": "حل مستنتج ومشروح — Derived (A5–9 Q6)",
+    "questionType": "mcq",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$0.200\\,\\Omega$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$0.800\\,\\Omega$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$0.286\\,\\Omega$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$3.71\\,\\Omega$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$4.29\\,\\Omega$"
+      }
+    ],
+    "correctChoiceKey": "C"
+  },
+  {
+    "id": "exam-practice-10",
+    "legacyId": "ep-10",
+    "assignmentSlug": "exam-practice",
+    "assignment": "Exam Practice",
+    "assignmentSort": 100,
+    "questionNumber": "Practice 10",
+    "questionSort": 10,
+    "lecture": 9,
+    "lectureSlug": "09-alternating-current",
+    "questionText": "An AC voltage is given by $v(t) = (120\\,\\text{V})\\sin(60t)$. What are the rms voltage $\\Delta V_{\\text{rms}}$ and frequency $f$?",
+    "options": [
+      "A) $85\\,\\text{V},\\, 9.5\\,\\text{Hz}$  •  B) $120\\,\\text{V},\\, 60\\,\\text{Hz}$  •  C) $170\\,\\text{V},\\, 9.5\\,\\text{Hz}$  •  D) $240\\,\\text{V},\\, 30\\,\\text{Hz}$"
+    ],
+    "answer": "A) 85 V, 9.5 Hz",
+    "explanation": "$\\Delta V_{\\text{rms}} = \\frac{120}{\\sqrt{2}} \\approx 85\\,\\text{V}$، ومن $\\omega = 2\\pi f = 60\\,\\text{rad/s}$ نجد $f = \\frac{60}{2\\pi} \\approx 9.5\\,\\text{Hz}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "pdfPage": 88,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "missingSourceReason": null,
+    "priority": "Medium Priority",
+    "priorityAr": "أولوية متوسطة",
+    "priorityKey": "medium",
+    "rationale": "اختبار شائع للتحويل بين الراديان والدرجات واستخراج القيم الفعالة والتردد من معادلة الموجة.",
+    "sourceAttribution": "مستوحى من الواجبات 5–9 (Q26, Q27)",
+    "practiceNumber": 10,
+    "source": "مستوحى من الواجبات 5–9 (Q26, Q27)",
+    "question": "An AC voltage is given by $v(t) = (120\\,\\text{V})\\sin(60t)$. What are the rms voltage $\\Delta V_{\\text{rms}}$ and frequency $f$?",
+    "solution": "$\\Delta V_{\\text{rms}} = \\frac{120}{\\sqrt{2}} \\approx 85\\,\\text{V}$، ومن $\\omega = 2\\pi f = 60\\,\\text{rad/s}$ نجد $f = \\frac{60}{2\\pi} \\approx 9.5\\,\\text{Hz}$.",
+    "statusOriginal": "حل مستنتج ومشروح — Derived (A5–9 Q27)",
+    "questionType": "mcq",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$85\\,\\text{V},\\, 9.5\\,\\text{Hz}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$120\\,\\text{V},\\, 60\\,\\text{Hz}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$170\\,\\text{V},\\, 9.5\\,\\text{Hz}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$240\\,\\text{V},\\, 30\\,\\text{Hz}$"
+      }
+    ],
+    "correctChoiceKey": "A"
+  },
+  {
+    "id": "exam-practice-11",
+    "legacyId": "ep-11",
+    "assignmentSlug": "exam-practice",
+    "assignment": "Exam Practice",
+    "assignmentSort": 100,
+    "questionNumber": "Practice 11",
+    "questionSort": 11,
+    "lecture": 10,
+    "lectureSlug": "10-geometric-optics",
+    "questionText": "An object is placed $60\\,\\text{cm}$ in front of a mirror and forms an upright image $1/4$ the size of the object. What is the focal length $f$ of the mirror?",
+    "options": [
+      "A) $-75\\,\\text{cm}$  •  B) $-20\\,\\text{cm}$  •  C) $-45\\,\\text{cm}$  •  D) $-12\\,\\text{cm}$"
+    ],
+    "answer": "B) −20 cm",
+    "explanation": "الصورة معتدلة إذن $M = +\\frac{1}{4} = -\\frac{x_i}{x_o} \\implies x_i = -\\frac{60}{4} = -15\\,\\text{cm}$. وبالتعويض: $\\frac{1}{f} = \\frac{1}{60} + \\frac{1}{-15} = -\\frac{3}{60} = -\\frac{1}{20} \\implies f = -20\\,\\text{cm}$ (مرآة محدبة).",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "pdfPage": 88,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "missingSourceReason": null,
+    "priority": "Additional Practice",
+    "priorityAr": "تدريب إضافي",
+    "priorityKey": "additional",
+    "rationale": "يدمج علاقة التكبير $M = -x_i/x_o$ مع معادلة المرآة لتحديد نوع المرآة وبعدها البؤري.",
+    "sourceAttribution": "مستوحى من الواجبات 5–9 (Q40) والمحاضرة 10",
+    "practiceNumber": 11,
+    "source": "مستوحى من الواجبات 5–9 (Q40) والمحاضرة 10",
+    "question": "An object is placed $60\\,\\text{cm}$ in front of a mirror and forms an upright image $1/4$ the size of the object. What is the focal length $f$ of the mirror?",
+    "solution": "الصورة معتدلة إذن $M = +\\frac{1}{4} = -\\frac{x_i}{x_o} \\implies x_i = -\\frac{60}{4} = -15\\,\\text{cm}$. وبالتعويض: $\\frac{1}{f} = \\frac{1}{60} + \\frac{1}{-15} = -\\frac{3}{60} = -\\frac{1}{20} \\implies f = -20\\,\\text{cm}$ (مرآة محدبة).",
+    "statusOriginal": "حل مستنتج ومشروح — Derived (A5–9 Q40)",
+    "questionType": "mcq",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$-75\\,\\text{cm}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$-20\\,\\text{cm}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$-45\\,\\text{cm}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$-12\\,\\text{cm}$"
+      }
+    ],
+    "correctChoiceKey": "B"
+  }
+]

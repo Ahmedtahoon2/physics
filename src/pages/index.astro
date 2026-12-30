@@ -1,0 +1,390 @@
+---
+import { getCollection } from 'astro:content';
+import MainLayout from '../layouts/MainLayout.astro';
+import { COURSE } from '../data/course';
+
+const lectures = (await getCollection('lectures')).sort(
+  (a, b) => a.data.lectureNumber - b.data.lectureNumber
+);
+
+const statCards = [
+  { value: String(COURSE.stats.lectures), label: 'محاضرات كاملة', sub: 'Lectures 1–10' },
+  { value: String(COURSE.stats.assignmentBankEntries), label: 'سؤالاً مفهرساً في البنك', sub: 'Assignment Bank Entries' },
+  { value: String(COURSE.stats.examPracticeQuestions), label: 'تدريبات امتحانية نموذجية', sub: 'Exam-Style Practice' },
+  { value: String(COURSE.stats.embeddedFigures), label: 'شكلاً تعليمياً مدمجاً', sub: 'Embedded PDF Figures' },
+  { value: String(COURSE.stats.pdfPages), label: 'صفحة في الكتاب الأصلي', sub: 'Original Revision PDF' },
+];
+
+const quickEntries = [
+  {
+    href: '/formula-sheet/',
+    badge: 'PDF ص 3–4',
+    title: 'ورقة القوانين والثوابت الشاملة',
+    en: 'Comprehensive Formula Sheet',
+    desc: 'الثوابت الفيزيائية الـ 7 وجميع القوانين الـ 42 مصنفة في 10 محاور مع الرموز والوحدات وشروط الاستخدام ونسخ LaTeX.',
+  },
+  {
+    href: '/assignments/',
+    badge: '114 بنداً • PDF ص 81–84',
+    title: 'بنك أسئلة الواجبات المرجعي',
+    en: 'Traceable Assignment Question Bank',
+    desc: 'تصفية وبحث عبر جميع الواجبات والمحاضرات مع تمييز واضح بين المفتاح الرسمي والحل المستنتج وواجب المحاضرة 7.',
+  },
+  {
+    href: '/exam-practice/',
+    badge: '11 تدريباً • PDF ص 85–88',
+    title: 'أولويات وتدريبات الامتحان',
+    en: 'Exam Priorities & Practice',
+    desc: 'تصنيف أولويات موضوعات المنهج و11 سؤالاً تطبيقياً نموذجياً مع إظهار/إخفاء الحل ومبررات الأولوية.',
+  },
+  {
+    href: '/last-minute/',
+    badge: 'PDF ص 89',
+    title: 'مراجعة الدقائق الأخيرة',
+    en: 'Last-Minute Revision',
+    desc: 'أهم الأخطاء الشائعة، قواعد الإشارات، علاقات الطور، وضع الآلة الحاسبة، التحويلات السريعة وإرشادات الامتحان.',
+  },
+  {
+    href: '/academic-audit/',
+    badge: 'PDF ص 90',
+    title: 'التدقيق الأكاديمي وسجل المراجعة',
+    en: 'Academic Validation & Audit',
+    descHtml:
+      'توثيق التدقيق الرياضي، حسم مسألة سرعة الانجراف (<bdi dir="ltr">2.23×10⁻⁴ m/s</bdi>)، حالة الأصول، وملاحظة الملف المفقود <bdi dir="ltr">115.jpg</bdi>.',
+  },
+  {
+    href: '/pdf/',
+    badge: '90 صفحة A4',
+    title: 'كتاب المراجعة الأصلي (PDF)',
+    en: 'Original 90-Page Revision PDF',
+    desc: 'تحميل وتصفح النسخة الكاملة الأصلية غير المعدّلة مع روابط انتقال مباشر إلى كل فصل وصفحة.',
+  },
+];
+---
+
+<MainLayout
+  title="PHY211 Learning Portal — بوابة الفيزياء 2 التعليمية"
+  description={COURSE.descriptionAr}
+  wide={true}
+>
+  <section class="page-banner home-hero">
+    <div class="banner-meta-row">
+      <span class="banner-pill banner-pill-gold" dir="ltr">PHY211 • PHYSICS II</span>
+      <span class="banner-pill">الطبعة التفاعلية لكتاب المراجعة النهائية (90 صفحة)</span>
+    </div>
+
+    <h1>بوابة الفيزياء 2 التعليمية (PHY211)</h1>
+    <div class="banner-en">Physics II (PHY211) Learning Portal — Comprehensive Final Revision</div>
+    <p class="banner-desc">
+      منصة دراسية منظّمة وقابلة للبحث تحوّل كامل كتاب المراجعة النهائية لمقرر الفيزياء 2 إلى تجربة تفاعلية
+      سريعة تحافظ بأمانة تامة على الشرح العربي، المصطلحات العلمية الإنجليزية، المعادلات الرياضية، الرسومات
+      الأصلية الـ 115، الأمثلة المحلولة، وبنك أسئلة الواجبات المفهرس.
+    </p>
+
+    <div class="hero-actions">
+      <a href="/lectures/" class="btn btn-gold">ابدأ تصفح المحاضرات العشر</a>
+      <a href="/formula-sheet/" class="btn">ورقة القوانين الشاملة</a>
+      <a href="/assignments/" class="btn">بنك الواجبات (114 سؤالاً)</a>
+      <a href={COURSE.pdfUrl} download={COURSE.pdfFilename} class="btn">
+        تحميل كتاب PDF الأصلي (90 صفحة)
+      </a>
+    </div>
+
+    <form id="home-quick-search-form" class="hero-search" role="search" aria-label="بحث سريع في المنهج">
+      <label for="home-quick-search-input" class="sr-only">ابحث في المحاضرات والقوانين والأسئلة</label>
+      <input
+        id="home-quick-search-input"
+        type="search"
+        class="hero-search-input"
+        placeholder="ابحث: كولوم، جاوس، RLC..."
+      />
+      <button type="submit" class="btn btn-gold">بحث</button>
+    </form>
+
+    <div class="hero-chips" aria-label="موضوعات بحث سريعة">
+      <span>جرّب البحث عن:</span>
+      <button type="button" class="hero-chip" data-open-search-query="قانون جاوس">قانون جاوس</button>
+      <button type="button" class="hero-chip" data-open-search-query="Kirchhoff">Kirchhoff</button>
+      <button type="button" class="hero-chip" data-open-search-query="RLC">RLC</button>
+      <button type="button" class="hero-chip" data-open-search-query="سرعة الانجراف">سرعة الانجراف</button>
+      <button type="button" class="hero-chip" data-open-search-query="الزاوية الحرجة">الزاوية الحرجة</button>
+    </div>
+  </section>
+
+  <section class="stats-section" aria-label="إحصائيات المقرر">
+    <div class="stats-grid">
+      {statCards.map((s) => (
+        <div class="stat-card">
+          <div class="stat-value" dir="ltr">{s.value}</div>
+          <div class="stat-label">{s.label}</div>
+          <div class="stat-sub" dir="ltr">{s.sub}</div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="section-block" aria-labelledby="quick-access-heading">
+    <div class="section-head">
+      <h2 id="quick-access-heading">أدوات المراجعة والوصول السريع</h2>
+      <a href="/pdf/" class="btn btn-sm">فتح عارض PDF المرجعي</a>
+    </div>
+    <div class="entries-grid">
+      {quickEntries.map((item) => (
+        <a href={item.href} class="entry-card">
+          <div class="entry-top">
+            <span class="badge badge-neutral">{item.badge}</span>
+          </div>
+          <h3>{item.title}</h3>
+          <div class="entry-en" dir="ltr">{item.en}</div>
+          {'descHtml' in item && item.descHtml ? (
+            <p set:html={item.descHtml} />
+          ) : (
+            <p>{item.desc}</p>
+          )}
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="section-block" aria-labelledby="lectures-grid-heading">
+    <div class="section-head">
+      <h2 id="lectures-grid-heading">المحاضرات العشر الكاملة (Lectures 1–10)</h2>
+      <a href="/lectures/" class="btn btn-sm">عرض فهرس المحاضرات الكامل</a>
+    </div>
+
+    <div class="lectures-grid">
+      {lectures.map(({ data }) => (
+        <a
+          href={`/lectures/${data.slug}/`}
+          class="lecture-card"
+          data-progress-nav-lecture={data.lectureNumber}
+        >
+          <div class="lecture-card-top">
+            <span class="q-num-badge">المحاضرة {String(data.lectureNumber).padStart(2, '0')}</span>
+            <span class="badge badge-neutral">PDF ص {data.pdfStartPage}–{data.pdfEndPage}</span>
+          </div>
+          <h3>{data.titleAr}</h3>
+          <div class="lecture-card-en" dir="ltr">{data.titleEn}</div>
+          <p>{data.overview}</p>
+          <div class="lecture-card-meta">
+            <span>{data.figuresCount} أشكال</span>
+            <span>•</span>
+            <span>{data.examplesCount} أمثلة</span>
+            <span>•</span>
+            <span>{data.assignmentsCount} أسئلة</span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+</MainLayout>
+
+<style>
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-block-start: 1.25rem;
+  }
+  .hero-search {
+    display: flex;
+    gap: 0.5rem;
+    margin-block-start: 1.2rem;
+    max-inline-size: 680px;
+  }
+  .hero-search-input {
+    flex: 1;
+    min-inline-size: 0;
+    padding: 0.65rem 0.9rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    background: var(--bg-surface);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+  }
+  @media (max-width: 640px) {
+    .hero-actions .btn {
+      flex: 1 1 100%;
+    }
+  }
+  .hero-chips {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin-block-start: 0.75rem;
+    font-size: 0.82rem;
+    color: #cbd5e1;
+  }
+  .hero-chip {
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    background: rgba(255, 255, 255, 0.1);
+    color: #f8fafc;
+    border-radius: var(--radius-full);
+    padding: 0.16rem 0.65rem;
+    font-family: var(--font-heading);
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .hero-chip:hover {
+    background: rgba(255, 255, 255, 0.2);
+  }
+
+  .stats-section {
+    margin-block-end: 2rem;
+  }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 0.85rem;
+  }
+  .stat-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 1rem;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+  }
+  .stat-value {
+    font-family: var(--font-heading);
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: var(--accent-primary);
+    line-height: 1.15;
+  }
+  .stat-label {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--text-heading);
+    margin-block-start: 0.25rem;
+  }
+  .stat-sub {
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    margin-block-start: 0.15rem;
+  }
+
+  .section-block {
+    margin-block-end: 2.25rem;
+  }
+  .section-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-block-end: 1rem;
+  }
+  .section-head h2 {
+    margin: 0;
+  }
+
+  .entries-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+  }
+  .entry-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 1.1rem 1.2rem;
+    text-decoration: none;
+    color: var(--text-primary);
+    box-shadow: var(--shadow-sm);
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .entry-card:hover {
+    border-color: var(--accent-teal);
+    transform: translateY(-2px);
+    color: var(--text-primary);
+  }
+  .entry-top {
+    margin-block-end: 0.55rem;
+  }
+  .entry-card h3 {
+    margin: 0 0 0.2rem;
+    font-size: 1.06rem;
+  }
+  .entry-en {
+    font-family: var(--font-latin);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--accent-teal);
+    margin-block-end: 0.55rem;
+  }
+  .entry-card p {
+    margin: 0;
+    font-size: 0.89rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  .lectures-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+  }
+  .lecture-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 1.15rem 1.2rem;
+    text-decoration: none;
+    color: var(--text-primary);
+    box-shadow: var(--shadow-sm);
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .lecture-card:hover {
+    border-color: var(--accent-teal);
+    transform: translateY(-2px);
+    color: var(--text-primary);
+  }
+  .lecture-card[data-completed="true"] {
+    border-inline-start: 4px solid #10b981;
+  }
+  .lecture-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-block-end: 0.6rem;
+  }
+  .lecture-card h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1.08rem;
+  }
+  .lecture-card-en {
+    font-family: var(--font-latin);
+    font-size: 0.83rem;
+    font-weight: 600;
+    color: var(--accent-teal);
+    margin-block-end: 0.55rem;
+  }
+  .lecture-card p {
+    margin: 0 0 0.85rem;
+    font-size: 0.89rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    flex: 1;
+  }
+  .lecture-card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    padding-block-start: 0.65rem;
+    border-block-start: 1px solid var(--border-subtle);
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-muted);
+  }
+</style>

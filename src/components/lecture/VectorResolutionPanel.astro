@@ -1,0 +1,521 @@
+---
+import { renderMath } from '../../lib/math-markdown';
+---
+
+<section class="vector-panel" id="vector-components-visual" aria-labelledby="vector-panel-heading">
+  <div class="vector-panel-header">
+    <div>
+      <span class="badge badge-official">المرجع الرياضي المعتمد — Lecture 1 Vector Convention</span>
+      <h3 id="vector-panel-heading">
+        تحليل القوى إلى مركبات والتمييز الدقيق بين الزاويتين <Fragment set:html={renderMath('\\theta')} /> و <Fragment set:html={renderMath('\\Phi')} />
+      </h3>
+    </div>
+  </div>
+
+  <!-- Explicit θ vs Φ Comparison (stacked equations so mobile 390px NEVER clips) -->
+  <div class="theta-phi-grid">
+    <div class="tp-card tp-theta">
+      <div class="tp-badge" dir="ltr">θ — Individual Force Angle</div>
+      <h4>زاوية تحليل القوة الفردية (<Fragment set:html={renderMath('\\theta')} />)</h4>
+      <p>
+        تُستخدم الزاوية <Fragment set:html={renderMath('\\theta')} /> (المقاسة من المحور السيني الموجب <Fragment set:html={renderMath('+x')} />) لتحليل كل قوة فردية <Fragment set:html={renderMath('\\vec{F}')} /> إلى مركبتيها الأفقية والرأسية:
+      </p>
+      <div class="tp-formulas">
+        <Fragment set:html={renderMath('F_x = F\\cos\\theta', true)} />
+        <Fragment set:html={renderMath('F_y = F\\sin\\theta', true)} />
+      </div>
+    </div>
+
+    <div class="tp-card tp-phi">
+      <div class="tp-badge" dir="ltr">Φ — Resultant Direction Angle</div>
+      <h4>زاوية اتجاه المحصلة الكلية (<Fragment set:html={renderMath('\\Phi')} />)</h4>
+      <p>
+        تُمثّل الزاوية <Fragment set:html={renderMath('\\Phi')} /> اتجاه المتجه <strong>المحصل</strong> بعد جمع المركبات <Fragment set:html={renderMath('F_x')} /> و <Fragment set:html={renderMath('F_y')} />، وتُحدد مع مراعاة الربع الصحيح:
+      </p>
+      <div class="tp-formulas">
+        <Fragment set:html={renderMath('F = \\sqrt{F_x^2 + F_y^2}', true)} />
+        <Fragment set:html={renderMath('\\Phi = \\tan^{-1}\\!\\left(\\frac{F_y}{F_x}\\right) \\equiv \\operatorname{atan2}(F_y, F_x)', true)} />
+      </div>
+    </div>
+  </div>
+
+  <!-- Publication-Quality Side-by-Side SVG Vector Diagrams (strict LTR isolation so signs NEVER flip!) -->
+  <div class="vector-svg-grid">
+    <figure class="vector-figure">
+      <div class="vector-svg-stage" dir="ltr">
+        <svg
+          viewBox="0 0 360 240"
+          class="vector-svg"
+          direction="ltr"
+          role="img"
+          aria-label="رسم تحليل القوة الفردية F بزاوية θ مع محور +x إلى المركبتين Fx = F cos θ و Fy = F sin θ"
+        >
+          <defs>
+            <marker id="vec-arrow-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor" />
+            </marker>
+            <marker id="vec-arrow-f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4e89" />
+            </marker>
+            <marker id="vec-arrow-comp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e" />
+            </marker>
+          </defs>
+          <!-- Axes -->
+          <line x1="48" y1="195" x2="322" y2="195" stroke="currentColor" stroke-width="2" marker-end="url(#vec-arrow-axis)" opacity="0.7" />
+          <line x1="48" y1="195" x2="48" y2="26" stroke="currentColor" stroke-width="2" marker-end="url(#vec-arrow-axis)" opacity="0.7" />
+          <text x="328" y="200" font-size="14" font-weight="700" fill="currentColor" direction="ltr" unicode-bidi="bidi-override">+x</text>
+          <text x="38" y="18" font-size="14" font-weight="700" fill="currentColor" direction="ltr" unicode-bidi="bidi-override">+y</text>
+
+          <!-- Dashed projection lines -->
+          <line x1="252" y1="68" x2="252" y2="195" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" />
+          <line x1="48" y1="68" x2="252" y2="68" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" />
+          <!-- Right angle marker -->
+          <polyline points="238,195 238,181 252,181" fill="none" stroke="#64748b" stroke-width="1.4" />
+
+          <!-- Components -->
+          <line x1="48" y1="195" x2="247" y2="195" stroke="#0f766e" stroke-width="3" marker-end="url(#vec-arrow-comp)" />
+          <line x1="48" y1="195" x2="48" y2="73" stroke="#0f766e" stroke-width="3" marker-end="url(#vec-arrow-comp)" />
+
+          <!-- Force Vector F -->
+          <line x1="48" y1="195" x2="247" y2="71" stroke="#1d4e89" stroke-width="3.4" marker-end="url(#vec-arrow-f)" />
+
+          <!-- Angle theta arc -->
+          <path d="M 102 195 A 54 54 0 0 0 94 167" fill="none" stroke="#d97706" stroke-width="2.4" />
+          <text x="112" y="183" font-size="16" font-weight="800" fill="#b45309" font-style="italic">θ</text>
+
+          <!-- Labels -->
+          <text x="142" y="116" font-size="16" font-weight="800" fill="#1d4e89">F</text>
+          <text x="108" y="218" font-size="13.5" font-weight="700" fill="#0f766e" direction="ltr" unicode-bidi="bidi-override">Fx = F cos θ</text>
+          <text x="260" y="136" font-size="13.5" font-weight="700" fill="#0f766e" direction="ltr" unicode-bidi="bidi-override">Fy = F sin θ</text>
+          <text x="12" y="136" font-size="13" font-weight="700" fill="#0f766e" direction="ltr">Fy</text>
+        </svg>
+      </div>
+      <figcaption>
+        <strong>(أ) تحليل القوة الفردية:</strong> الزاوية <Fragment set:html={renderMath('\\theta')} /> مقاسة من محور <Fragment set:html={renderMath('+x')} /> لتحديد <Fragment set:html={renderMath('F_x = F\\cos\\theta')} /> و <Fragment set:html={renderMath('F_y = F\\sin\\theta')} />.
+      </figcaption>
+    </figure>
+
+    <figure class="vector-figure">
+      <div class="vector-svg-stage" dir="ltr">
+        <svg
+          viewBox="0 0 360 240"
+          class="vector-svg"
+          direction="ltr"
+          role="img"
+          aria-label="رسم اتجاه المحصلة F بزاوية Φ عبر الأرباع الأربعة باستخدام atan2(Fy, Fx)"
+        >
+          <defs>
+            <marker id="vec-arrow-res" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309" />
+            </marker>
+          </defs>
+          <!-- Four-quadrant axes -->
+          <line x1="30" y1="125" x2="330" y2="125" stroke="currentColor" stroke-width="1.8" marker-end="url(#vec-arrow-axis)" opacity="0.65" />
+          <line x1="180" y1="216" x2="180" y2="24" stroke="currentColor" stroke-width="1.8" marker-end="url(#vec-arrow-axis)" opacity="0.65" />
+          <text x="334" y="129" font-size="12.5" font-weight="700" fill="currentColor" direction="ltr" unicode-bidi="bidi-override">+x</text>
+          <text x="6" y="129" font-size="12.5" font-weight="700" fill="currentColor" direction="ltr" unicode-bidi="bidi-override">−x</text>
+          <text x="187" y="22" font-size="12.5" font-weight="700" fill="currentColor" direction="ltr" unicode-bidi="bidi-override">+y</text>
+          <text x="187" y="228" font-size="12.5" font-weight="700" fill="currentColor" direction="ltr" unicode-bidi="bidi-override">−y</text>
+
+          <!-- Quadrant labels (explicitly bidi-isolated LTR) -->
+          <text x="262" y="42" font-size="11.5" font-weight="700" fill="#0f766e" direction="ltr" unicode-bidi="bidi-override">Q1 (+, +)</text>
+          <text x="38" y="42" font-size="11.5" font-weight="700" fill="#b45309" direction="ltr" unicode-bidi="bidi-override">Q2 (−, +)</text>
+          <text x="38" y="208" font-size="11.5" font-weight="700" fill="#b45309" direction="ltr" unicode-bidi="bidi-override">Q3 (−, −)</text>
+          <text x="262" y="208" font-size="11.5" font-weight="700" fill="#0f766e" direction="ltr" unicode-bidi="bidi-override">Q4 (+, −)</text>
+
+          <!-- Example resultant vector in Q2 to visually demonstrate quadrant awareness -->
+          <line x1="180" y1="125" x2="96" y2="63" stroke="#b45309" stroke-width="3.2" marker-end="url(#vec-arrow-res)" />
+          <line x1="92" y1="60" x2="92" y2="125" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4 3" />
+          <line x1="92" y1="60" x2="180" y2="60" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4 3" />
+
+          <!-- Phi arc from +x counter-clockwise to Q2 vector -->
+          <path d="M 224 125 A 44 44 0 0 0 145 99" fill="none" stroke="#1d4e89" stroke-width="2.4" />
+          <text x="218" y="86" font-size="16" font-weight="800" fill="#1d4e89">Φ</text>
+
+          <text x="102" y="52" font-size="13" font-weight="800" fill="#b45309" direction="ltr">F_net</text>
+          <text x="102" y="143" font-size="11.5" font-weight="700" fill="#64748b" direction="ltr" unicode-bidi="bidi-override">Fx &lt; 0</text>
+          <text x="38" y="96" font-size="11.5" font-weight="700" fill="#64748b" direction="ltr" unicode-bidi="bidi-override">Fy &gt; 0</text>
+        </svg>
+      </div>
+      <figcaption>
+        <strong>(ب) اتجاه المحصلة الكلية:</strong> الزاوية <Fragment set:html={renderMath('\\Phi = \\operatorname{atan2}(F_y, F_x)')} /> تُقاس من <Fragment set:html={renderMath('+x')} /> مع مراعاة إشارتي <Fragment set:html={renderMath('(F_x, F_y)')} /> لتحديد الربع الصحيح.
+      </figcaption>
+    </figure>
+  </div>
+
+  <!-- Quadrant Sign & Correction Table -->
+  <div class="table-wrapper" tabindex="0" role="region" aria-label="جدول تحديد الربع وتصحيح زاوية المحصلة Φ">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">الربع / المحور</th>
+          <th scope="col">إشارة <Fragment set:html={renderMath('F_x')} /></th>
+          <th scope="col">إشارة <Fragment set:html={renderMath('F_y')} /></th>
+          <th scope="col">التصحيح مع <Fragment set:html={renderMath('\\tan^{-1}(F_y/F_x)')} /></th>
+          <th scope="col">ناتج <Fragment set:html={renderMath('\\Phi = \\operatorname{atan2}(F_y, F_x)')} /></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>الربع الأول (<bdi dir="ltr">Q1</bdi>)</strong></td>
+          <td dir="ltr">+</td>
+          <td dir="ltr">+</td>
+          <td>بدون تصحيح</td>
+          <td><bdi dir="ltr">0° &lt; Φ &lt; 90°</bdi></td>
+        </tr>
+        <tr>
+          <td><strong>الربع الثاني (<bdi dir="ltr">Q2</bdi>)</strong></td>
+          <td dir="ltr">−</td>
+          <td dir="ltr">+</td>
+          <td>أضف <Fragment set:html={renderMath('180^\\circ')} /> لناتج الآلة الحاسبة السالب</td>
+          <td><bdi dir="ltr">90° &lt; Φ &lt; 180°</bdi></td>
+        </tr>
+        <tr>
+          <td><strong>الربع الثالث (<bdi dir="ltr">Q3</bdi>)</strong></td>
+          <td dir="ltr">−</td>
+          <td dir="ltr">−</td>
+          <td>أضف <Fragment set:html={renderMath('180^\\circ')} /> (أو اطرح <Fragment set:html={renderMath('180^\\circ')} />)</td>
+          <td><bdi dir="ltr">−180° &lt; Φ &lt; −90°</bdi> (أو <bdi dir="ltr">180°–270°</bdi>)</td>
+        </tr>
+        <tr>
+          <td><strong>الربع الرابع (<bdi dir="ltr">Q4</bdi>)</strong></td>
+          <td dir="ltr">+</td>
+          <td dir="ltr">−</td>
+          <td>مباشر بالسالب (أو أضف <Fragment set:html={renderMath('360^\\circ')} />)</td>
+          <td><bdi dir="ltr">−90° &lt; Φ &lt; 0°</bdi> (أو <bdi dir="ltr">270°–360°</bdi>)</td>
+        </tr>
+        <tr>
+          <td><strong>على المحاور</strong></td>
+          <td dir="ltr">0 / ±</td>
+          <td dir="ltr">± / 0</td>
+          <td>عند <Fragment set:html={renderMath('F_x = 0')} /> لا تُستخدم <Fragment set:html={renderMath('\\tan^{-1}')} /></td>
+          <td><bdi dir="ltr">0°, +90°, 180°, −90° (270°)</bdi></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Interactive Vector & Quadrant Explorer (Vanilla TS, Zero Dependencies) -->
+  <div class="vec-calc-box no-print" data-vector-explorer>
+    <div class="vec-calc-head">
+      <strong>مختبر تحليل المتجهات وتحديد الربع التفاعلي (<bdi dir="ltr">Interactive Vector &amp; Quadrant Explorer</bdi>)</strong>
+      <div class="vec-presets" role="group" aria-label="أمثلة جاهزة للأرباع الأربعة والمحاور">
+        <button type="button" class="btn btn-sm" data-vec-preset="3,4"><bdi dir="ltr">Q1 (+3, +4)</bdi></button>
+        <button type="button" class="btn btn-sm" data-vec-preset="-3,4"><bdi dir="ltr">Q2 (−3, +4)</bdi></button>
+        <button type="button" class="btn btn-sm" data-vec-preset="-3,-4"><bdi dir="ltr">Q3 (−3, −4)</bdi></button>
+        <button type="button" class="btn btn-sm" data-vec-preset="3,-4"><bdi dir="ltr">Q4 (+3, −4)</bdi></button>
+        <button type="button" class="btn btn-sm" data-vec-preset="0,-5">محور <bdi dir="ltr">−y (0, −5)</bdi></button>
+      </div>
+    </div>
+
+    <div class="vec-calc-grid">
+      <!-- Mode A: Resolve F, theta -> Fx, Fy -->
+      <div class="vec-subcard">
+        <h5>1) تحليل قوة فردية باستخدام <Fragment set:html={renderMath('\\theta')} /></h5>
+        <div class="vec-inputs-row">
+          <label>
+            <span>المقدار <bdi dir="ltr">F (N)</bdi></span>
+            <input type="number" step="any" value="10" data-vec-f class="vec-num-input" />
+          </label>
+          <label>
+            <span>الزاوية <bdi dir="ltr">θ (°)</bdi></span>
+            <input type="number" step="any" value="30" data-vec-theta class="vec-num-input" />
+          </label>
+        </div>
+        <div class="vec-output" data-vec-comp-out aria-live="polite" dir="ltr">
+          Fx = 10·cos(30°) = 8.66 N | Fy = 10·sin(30°) = 5 N
+        </div>
+      </div>
+
+      <!-- Mode B: Resultant Fx, Fy -> F, Phi (atan2) -->
+      <div class="vec-subcard">
+        <h5>2) حساب المحصلة والزاوية <Fragment set:html={renderMath('\\Phi = \\operatorname{atan2}(F_y, F_x)')} /></h5>
+        <div class="vec-inputs-row">
+          <label>
+            <span>المركبة الأفقية <bdi dir="ltr">Fx (N)</bdi></span>
+            <input type="number" step="any" value="-3" data-vec-fx class="vec-num-input" />
+          </label>
+          <label>
+            <span>المركبة الرأسية <bdi dir="ltr">Fy (N)</bdi></span>
+            <input type="number" step="any" value="4" data-vec-fy class="vec-num-input" />
+          </label>
+        </div>
+        <div class="vec-output" data-vec-res-out aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { resolveForceComponents, computeResultantForce } from '../../lib/vector-math';
+
+  document.querySelectorAll<HTMLElement>('[data-vector-explorer]').forEach((root) => {
+    const fInput = root.querySelector<HTMLInputElement>('[data-vec-f]');
+    const thetaInput = root.querySelector<HTMLInputElement>('[data-vec-theta]');
+    const compOut = root.querySelector<HTMLElement>('[data-vec-comp-out]');
+
+    const fxInput = root.querySelector<HTMLInputElement>('[data-vec-fx]');
+    const fyInput = root.querySelector<HTMLInputElement>('[data-vec-fy]');
+    const resOut = root.querySelector<HTMLElement>('[data-vec-res-out]');
+
+    function fmt(n: number): string {
+      const rounded = Math.round(n * 100) / 100;
+      return Object.is(rounded, -0) ? '0' : String(rounded);
+    }
+
+    function updateComponents() {
+      if (!fInput || !thetaInput || !compOut) return;
+      const F = Number(fInput.value);
+      const theta = Number(thetaInput.value);
+      if (!Number.isFinite(F) || !Number.isFinite(theta)) {
+        compOut.textContent = 'أدخل قيماً عددية صحيحة لـ F و θ.';
+        return;
+      }
+      const res = resolveForceComponents(F, theta);
+      compOut.textContent = `Fx = ${fmt(F)}·cos(${fmt(theta)}°) = ${fmt(res.fx)} N  |  Fy = ${fmt(F)}·sin(${fmt(theta)}°) = ${fmt(res.fy)} N`;
+    }
+
+    function updateResultant() {
+      if (!fxInput || !fyInput || !resOut) return;
+      const fx = Number(fxInput.value);
+      const fy = Number(fyInput.value);
+      if (!Number.isFinite(fx) || !Number.isFinite(fy)) {
+        resOut.textContent = 'أدخل قيماً عددية صحيحة لـ Fx و Fy.';
+        return;
+      }
+      const res = computeResultantForce(fx, fy);
+      if (res.isZeroVector) {
+        resOut.innerHTML = `<div dir="ltr"><strong>F = 0 N</strong></div><div class="vec-note">${res.correctionNoteAr}</div>`;
+        return;
+      }
+      const rawStr = res.atanRawDeg !== null ? `${fmt(res.atanRawDeg)}°` : 'غير معرّف (Fx = 0)';
+      const normExtra =
+        res.phiDeg !== null && res.phiNormalizedDeg !== null && res.phiDeg < 0
+          ? ` <span>(أو <bdi dir="ltr">${fmt(res.phiNormalizedDeg)}°</bdi>)</span>`
+          : '';
+      resOut.innerHTML = `
+        <div class="vec-res-line" dir="ltr">
+          <strong>F = ${fmt(res.magnitude)} N</strong> &nbsp;|&nbsp;
+          <strong>Φ = atan2(Fy, Fx) = ${fmt(res.phiDeg!)}°</strong>${normExtra}
+        </div>
+        <div class="vec-res-meta">
+          <span><strong>الموقع:</strong> <bdi>${res.quadrantLabelAr}</bdi></span>
+          <span>• <strong>ناتج <bdi dir="ltr">tan⁻¹(Fy/Fx)</bdi> الخام:</strong> <bdi dir="ltr">${rawStr}</bdi></span>
+        </div>
+        <div class="vec-note">${res.correctionNoteAr}</div>
+      `;
+    }
+
+    fInput?.addEventListener('input', updateComponents);
+    thetaInput?.addEventListener('input', updateComponents);
+    fxInput?.addEventListener('input', updateResultant);
+    fyInput?.addEventListener('input', updateResultant);
+
+    root.querySelectorAll<HTMLButtonElement>('[data-vec-preset]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const [xStr, yStr] = (btn.dataset.vecPreset || '3,4').split(',');
+        if (fxInput && fyInput) {
+          fxInput.value = xStr;
+          fyInput.value = yStr;
+          updateResultant();
+        }
+      });
+    });
+
+    updateComponents();
+    updateResultant();
+  });
+</script>
+
+<style>
+  .vector-panel {
+    background: var(--bg-surface);
+    border: 1.5px solid var(--accent-soft-border);
+    border-radius: var(--radius-lg);
+    padding: 1.15rem 1.25rem;
+    margin-block: 1.25rem 1.6rem;
+    box-shadow: var(--shadow-sm);
+    scroll-margin-top: calc(var(--topbar-height) + 1rem);
+  }
+  .vector-panel-header h3 {
+    margin: 0.45rem 0 0.85rem;
+    font-size: 1.1rem;
+  }
+  .theta-phi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 0.9rem;
+    margin-block-end: 1rem;
+  }
+  .tp-card {
+    border-radius: var(--radius-md);
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-subtle);
+    min-inline-size: 0;
+  }
+  .tp-theta {
+    border-inline-start: 4px solid var(--accent-teal);
+  }
+  .tp-phi {
+    border-inline-start: 4px solid var(--gold-500);
+  }
+  .tp-badge {
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: var(--accent-teal);
+    margin-block-end: 0.25rem;
+  }
+  .tp-phi .tp-badge {
+    color: var(--accent-gold);
+  }
+  .tp-card h4 {
+    margin: 0 0 0.35rem;
+    font-size: 0.98rem;
+  }
+  .tp-card p {
+    margin: 0 0 0.55rem;
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+  }
+  .tp-formulas {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+  .tp-formulas :global(.math-block) {
+    margin: 0;
+    padding: 0.42rem 0.6rem;
+    overflow-x: auto;
+    font-size: 0.96rem;
+  }
+  .vector-svg-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 0.9rem;
+    margin-block-end: 1rem;
+  }
+  .vector-figure {
+    margin: 0;
+    background: var(--bg-page);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .vector-svg-stage {
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+  .vector-svg {
+    width: 100%;
+    height: auto;
+    max-block-size: 215px;
+    color: var(--text-heading);
+    direction: ltr;
+  }
+  .vector-figure figcaption {
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+  .vec-calc-box {
+    background: var(--bg-subtle);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-md);
+    padding: 0.95rem 1rem;
+    margin-block-start: 0.85rem;
+  }
+  .vec-calc-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+    margin-block-end: 0.85rem;
+  }
+  .vec-presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .vec-calc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 0.9rem;
+  }
+  .vec-subcard {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 0.8rem 0.9rem;
+  }
+  .vec-subcard h5 {
+    margin: 0 0 0.6rem;
+    font-size: 0.92rem;
+    color: var(--text-heading);
+  }
+  .vec-inputs-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+    margin-block-end: 0.65rem;
+  }
+  .vec-inputs-row label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+  }
+  .vec-num-input {
+    width: 100%;
+    min-inline-size: 0;
+    padding: 0.45rem 0.65rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    background: var(--bg-page);
+    color: var(--text-primary);
+    font-family: var(--font-mono);
+    font-size: 0.92rem;
+    direction: ltr;
+  }
+  .vec-output {
+    background: var(--bg-math);
+    border: 1px solid var(--border-subtle);
+    border-inline-start: 3px solid var(--accent-teal);
+    border-radius: var(--radius-sm);
+    padding: 0.6rem 0.75rem;
+    font-size: 0.86rem;
+    line-height: 1.6;
+  }
+  .vec-res-line {
+    font-family: var(--font-latin);
+    margin-block-end: 0.3rem;
+  }
+  .vec-res-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+  }
+  .vec-note {
+    margin-block-start: 0.3rem;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+  }
+  @media (max-width: 480px) {
+    .vector-panel {
+      padding: 0.9rem 0.85rem;
+    }
+    .tp-formulas :global(.math-block) {
+      font-size: 0.86rem;
+    }
+  }
+</style>

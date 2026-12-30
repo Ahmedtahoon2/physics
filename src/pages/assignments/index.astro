@@ -1,0 +1,424 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import Breadcrumbs from '../../components/navigation/Breadcrumbs.astro';
+import InteractiveQuestion from '../../components/questions/InteractiveQuestion.astro';
+import QuestionProgress from '../../components/questions/QuestionProgress.astro';
+import QuestionFilters from '../../components/questions/QuestionFilters.astro';
+import {
+  ALL_ASSIGNMENT_QUESTIONS,
+  ASSIGNMENT_SETS,
+  getQuestionsByAssignmentSlug,
+} from '../../data/assignments/index';
+import { pdfPageUrl } from '../../data/course';
+import { renderMath } from '../../lib/math-markdown';
+
+const questions = ALL_ASSIGNMENT_QUESTIONS;
+const allIds = questions.map((q) => q.id);
+
+const counts = {
+  total: questions.length,
+  official: questions.filter((q) => q.status === 'official').length,
+  derived: questions.filter((q) => q.status === 'derived').length,
+  hw: questions.filter((q) => q.status === 'hw').length,
+  mcq: questions.filter((q) => q.questionType === 'mcq').length,
+  numerical: questions.filter((q) => q.questionType === 'numerical').length,
+};
+
+const assignmentGroups = ASSIGNMENT_SETS.map((s) => s.name);
+---
+
+<MainLayout
+  title="بنك أسئلة الواجبات التفاعلي المفهرس (114 سؤالاً)"
+  description="بنك أسئلة الواجبات التفاعلي الكامل لمقرر الفيزياء 2 (PHY211): جميع البنود الـ 114 بتصحيح فوري، وضع مذاكرة ووضع امتحان، تتبع تقدم محلي، بحث وتصفية شاملة."
+  wide={true}
+>
+  <Breadcrumbs items={[{ label: 'الرئيسية', href: '/' }, { label: 'بنك أسئلة الواجبات التفاعلي' }]} />
+
+  <header class="page-banner">
+    <div class="banner-meta-row">
+      <span class="banner-pill banner-pill-gold">{counts.total} سؤالاً تفاعلياً</span>
+      <span class="banner-pill">{counts.official} مفتاح رسمي</span>
+      <span class="banner-pill">{counts.derived} حل مستنتج</span>
+      <span class="banner-pill">{counts.hw} واجب محاضرة 7</span>
+      <a href={pdfPageUrl(81)} target="_blank" rel="noopener" class="banner-pill">PDF ص 81–84</a>
+    </div>
+    <h1>بنك أسئلة الواجبات التفاعلي المفهرس</h1>
+    <div class="banner-en">Interactive Assignment Question Bank — All {counts.total} Canonical Entries</div>
+    <p class="banner-desc">
+      أجب مباشرة عن جميع أسئلة الواجبات الـ {counts.total} ({counts.mcq} اختيار من متعدد + {counts.numerical} مسائل عددية)، احصل على تصحيح فوري وشرح تفصيلي، أو افتح أي واجب في وضع الامتحان الكامل مع حساب الدرجة وإعادة محاولة الأخطاء.
+    </p>
+  </header>
+
+  <!-- Global Local Progress Summary -->
+  <QuestionProgress
+    title={`تقدمك الإجمالي في بنك الواجبات (${counts.total} بنداً)`}
+    questionIds={allIds}
+    resetLabel="إعادة ضبط تقدم البنك"
+  />
+
+  <!-- Dedicated Interactive Assignment Practice Sets -->
+  <section class="assign-sets-section" aria-labelledby="assign-sets-heading">
+    <div class="section-head-row">
+      <h2 id="assign-sets-heading">تدريب تفاعلي مخصص لكل واجب (Study / Exam / Review Modes)</h2>
+      <span class="badge badge-neutral">6 مجموعات مصدرية معتمدة</span>
+    </div>
+
+    <div class="assign-sets-grid">
+      {ASSIGNMENT_SETS.map((set) => {
+        const setIds = getQuestionsByAssignmentSlug(set.slug).map((q) => q.id);
+        const badgeCls =
+          set.status === 'official'
+            ? 'badge-official'
+            : set.status === 'hw'
+            ? 'badge-hw'
+            : 'badge-derived';
+        return (
+          <article
+            class="card assign-set-card"
+            data-qprogress-widget
+            data-qprogress-ids={setIds.join(',')}
+          >
+            <div class="assign-set-top">
+              <span class="q-num-badge" dir="ltr">{set.name}</span>
+              <span class:list={['badge', badgeCls]}>{set.statusLabelEn}</span>
+            </div>
+            <h3>{set.titleAr}</h3>
+            <p class="assign-set-desc">{set.descriptionAr}</p>
+            <div class="iq-progress-bar" role="progressbar" aria-label={set.name} aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div class="iq-progress-fill" data-qp-fill style="width: 0%;"></div>
+            </div>
+            <div class="assign-set-stats">
+              <span data-qp-answered>0 / {set.questionCount} مُجاب</span>
+              <span data-qp-accuracy>لم تبدأ بعد</span>
+            </div>
+            <div class="assign-set-actions no-print">
+              <a href={`/assignments/${set.slug}/`} class="btn btn-sm btn-primary">
+                وضع المذاكرة
+              </a>
+              <a href={`/assignments/${set.slug}/?mode=exam`} class="btn btn-sm btn-gold">
+                وضع الامتحان
+              </a>
+              <a href={`/assignments/${set.slug}/?mode=review`} class="btn btn-sm">
+                المراجعة
+              </a>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+
+  <!-- Methodological Notes -->
+  <section class="callout callout-info" aria-label="ملاحظات منهجية حول مصدر الواجبات">
+    <div class="callout-title">ملاحظات منهجية حول مصدر الواجبات ومفاتيح الإجابة</div>
+    <ul>
+      <li>
+        <strong>حزمة <bdi class="en-term">Assignments 5–9 (Q1–Q40)</bdi>:</strong> وردت في المصدر كحزمة مجمّعة واحدة دون أرقام واجبات فردية موثوقة، لذا أُبقيت بتسميتها الأصلية دون اختلاق نسب فردي.
+      </li>
+      <li>
+        <strong>واجب المحاضرة السابعة (<bdi class="en-term">Lecture 7 Homework: HW1, HW2</bdi>):</strong> مسألتان تطبيقيتان محلولتان بعدة حقول عددية ورسومات الدوائر الأصلية، مصنفتان بشارة <span class="badge badge-hw">واجب محاضرة</span>.
+      </li>
+      <li>
+        <strong>توثيق التكرار:</strong> البندان <strong dir="ltr"><bdi>Assignment 1 Q8</bdi></strong> (<code class="inline-code">assignment-1-q8</code>) و <strong dir="ltr"><bdi>Assignment 3 Q13</bdi></strong> (<code class="inline-code">assignment-3-q13</code>) مكرران (وحدة سماحية الفراغ <Fragment set:html={renderMath('\\varepsilon_0', false)} />)، ومحفوظان كلاهما ضمن الإجمالي (114 بنداً) بمعرّفين مستقلين دون تعارض في التقدم.
+      </li>
+      <li>
+        <strong>التزامن بين الصفحات:</strong> جميع الأسئلة تستخدم نفس السجل الموحد والمعرّفات الثابتة؛ إجابتك عن أي سؤال هنا تنعكس فوراً في صفحة المحاضرة وصفحة الواجب والعكس (محلياً على هذا المتصفح).
+      </li>
+    </ul>
+  </section>
+
+  <!-- Collapsible Quick Index Table linking directly to interactive questions -->
+  <details class="card index-table-details no-print">
+    <summary class="index-table-summary">
+      <span>📋 جدول الفهرس السريع لجميع البنود الـ {counts.total} (اضغط للفتح والانتقال المباشر)</span>
+      <span class="badge badge-neutral">114 صفاً مرتبطاً</span>
+    </summary>
+    <div class="table-wrapper" tabindex="0" role="region" aria-label="فهرس جميع أسئلة الواجبات الـ 114" style="margin-block-end:0;">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th scope="col">المعرّف والواجب</th>
+            <th scope="col">السؤال</th>
+            <th scope="col">المحاضرة</th>
+            <th scope="col">النوع</th>
+            <th scope="col">حالة المصدر</th>
+            <th scope="col">حالة الحل</th>
+            <th scope="col">فتح</th>
+          </tr>
+        </thead>
+        <tbody>
+          {questions.map((q) => (
+            <tr>
+              <td dir="ltr"><strong>{q.assignment}</strong></td>
+              <td dir="ltr">{q.questionNumber}</td>
+              <td><a href={`/lectures/${q.lectureSlug}/`}>م {q.lecture}</a></td>
+              <td>{q.questionType === 'mcq' ? 'MCQ' : 'Numerical'}</td>
+              <td>
+                <span class:list={['badge', q.status === 'official' ? 'badge-official' : q.status === 'hw' ? 'badge-hw' : 'badge-derived']}>
+                  {q.statusLabelEn}
+                </span>
+              </td>
+              <td>
+                <span class="idx-status" data-index-status-qid={q.id}>○ لم يُجب</span>
+              </td>
+              <td>
+                <a href={`#${q.id}`} class="btn btn-sm">حل السؤال</a>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <!-- Full Filter Bar -->
+  <QuestionFilters assignmentGroups={assignmentGroups} totalCount={counts.total} />
+
+  <div class="bank-meta-strip">
+    <span id="bank-result-count">عرض {counts.total} من أصل {counts.total} بنداً تفاعلياً</span>
+  </div>
+
+  <!-- All 114 Interactive Question Cards -->
+  <section id="bank-list" class="bank-list" aria-label="قائمة أسئلة بنك الواجبات التفاعلية">
+    {questions.map((q) => (
+      <div
+        class="bank-item-wrap"
+        id={q.id}
+        data-bank-item
+        data-qid={q.id}
+        data-legacy-id={q.legacyId || undefined}
+        data-assignment={q.assignment}
+        data-lecture={String(q.lecture)}
+        data-status={q.status}
+        data-qtype={q.questionType}
+        data-progress-state="unanswered"
+        data-asort={String(q.assignmentSort)}
+        data-qsort={String(q.questionSort)}
+        data-search={`${q.id} ${q.assignment} ${q.questionNumber} ${q.questionText} ${q.options.join(' ')} ${q.answer} ${q.explanation} ${q.statusLabelAr} ${q.statusLabelEn} المحاضرة ${q.lecture}`.toLowerCase()}
+      >
+        <InteractiveQuestion
+          item={q}
+          showLectureLink={true}
+          showAssignmentLink={true}
+          compactAnchor={false}
+          instanceKey="bank"
+        />
+      </div>
+    ))}
+  </section>
+
+  <div id="bank-empty" class="empty-state" hidden>
+    <h3>لا توجد أسئلة مطابقة لمعايير التصفية الحالية</h3>
+    <p>جرّب توسيع الفلاتر أو الضغط على زر إعادة التصفية.</p>
+  </div>
+</MainLayout>
+
+<script>
+  const searchEl = document.getElementById('bank-search') as HTMLInputElement | null;
+  const assignEl = document.getElementById('bank-assignment') as HTMLSelectElement | null;
+  const lecEl = document.getElementById('bank-lecture') as HTMLSelectElement | null;
+  const statusEl = document.getElementById('bank-status') as HTMLSelectElement | null;
+  const typeEl = document.getElementById('bank-type') as HTMLSelectElement | null;
+  const progEl = document.getElementById('bank-progress-filter') as HTMLSelectElement | null;
+  const sortEl = document.getElementById('bank-sort') as HTMLSelectElement | null;
+  const countEl = document.getElementById('bank-result-count');
+  const listEl = document.getElementById('bank-list');
+  const emptyEl = document.getElementById('bank-empty');
+  const resetBtn = document.getElementById('bank-reset-filters');
+
+  function normAr(s: string) {
+    return s
+      .toLowerCase()
+      .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
+      .replace(/[أإآٱ]/g, 'ا')
+      .replace(/ى/g, 'ي')
+      .replace(/ة/g, 'ه')
+      .trim();
+  }
+
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('lecture') && lecEl) lecEl.value = params.get('lecture')!;
+  if (params.get('assignment') && assignEl) assignEl.value = params.get('assignment')!;
+  if (params.get('status') && statusEl) statusEl.value = params.get('status')!;
+  if (params.get('type') && typeEl) typeEl.value = params.get('type')!;
+  if (params.get('progress') && progEl) progEl.value = params.get('progress')!;
+  if (params.get('q') && searchEl) searchEl.value = params.get('q')!;
+
+  const items = Array.from(document.querySelectorAll<HTMLElement>('[data-bank-item]'));
+  const totalCount = items.length;
+
+  function applyBankFilters() {
+    const q = normAr(searchEl?.value || '');
+    const assign = assignEl?.value || 'all';
+    const lec = lecEl?.value || 'all';
+    const status = statusEl?.value || 'all';
+    const qtype = typeEl?.value || 'all';
+    const prog = progEl?.value || 'all';
+    const sortBy = sortEl?.value || 'assignment';
+
+    const sorted = [...items].sort((a, b) => {
+      const aLec = Number(a.dataset.lecture || 0);
+      const bLec = Number(b.dataset.lecture || 0);
+      const aAssign = Number(a.dataset.asort || 0);
+      const bAssign = Number(b.dataset.asort || 0);
+      const aQ = Number(a.dataset.qsort || 0);
+      const bQ = Number(b.dataset.qsort || 0);
+      if (sortBy === 'lecture') return aLec - bLec || aAssign - bAssign || aQ - bQ;
+      if (sortBy === 'qnum') return aQ - bQ || aAssign - bAssign;
+      return aAssign - bAssign || aQ - bQ;
+    });
+
+    if (listEl) {
+      for (const node of sorted) listEl.appendChild(node);
+    }
+
+    let visible = 0;
+    for (const el of sorted) {
+      const pState = el.dataset.progressState || 'unanswered';
+      const matchAssign = assign === 'all' || el.dataset.assignment === assign;
+      const matchLec = lec === 'all' || el.dataset.lecture === lec;
+      const matchStatus = status === 'all' || el.dataset.status === status;
+      const matchType = qtype === 'all' || el.dataset.qtype === qtype;
+      const matchProg =
+        prog === 'all' ||
+        (prog === 'unanswered' && pState === 'unanswered') ||
+        (prog === 'answered' && pState !== 'unanswered') ||
+        (prog === 'correct' && pState === 'correct') ||
+        (prog === 'incorrect' && pState === 'incorrect');
+      const matchQ = !q || normAr(el.dataset.search || '').includes(q);
+      const show = matchAssign && matchLec && matchStatus && matchType && matchProg && matchQ;
+      el.hidden = !show;
+      if (show) visible++;
+    }
+
+    if (countEl) countEl.textContent = `عرض ${visible} من أصل ${totalCount} بنداً تفاعلياً`;
+    if (emptyEl) emptyEl.hidden = visible > 0;
+  }
+
+  searchEl?.addEventListener('input', applyBankFilters);
+  assignEl?.addEventListener('change', applyBankFilters);
+  lecEl?.addEventListener('change', applyBankFilters);
+  statusEl?.addEventListener('change', applyBankFilters);
+  typeEl?.addEventListener('change', applyBankFilters);
+  progEl?.addEventListener('change', applyBankFilters);
+  sortEl?.addEventListener('change', applyBankFilters);
+  window.addEventListener('phy211:progress-updated', () => {
+    setTimeout(applyBankFilters, 0);
+  });
+
+  resetBtn?.addEventListener('click', () => {
+    if (searchEl) searchEl.value = '';
+    if (assignEl) assignEl.value = 'all';
+    if (lecEl) lecEl.value = 'all';
+    if (statusEl) statusEl.value = 'all';
+    if (typeEl) typeEl.value = 'all';
+    if (progEl) progEl.value = 'all';
+    if (sortEl) sortEl.value = 'assignment';
+    applyBankFilters();
+  });
+
+  setTimeout(applyBankFilters, 0);
+</script>
+
+<style>
+  .assign-sets-section {
+    margin-block-end: 1.5rem;
+  }
+  .section-head-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-block-end: 0.85rem;
+  }
+  .section-head-row h2 {
+    margin: 0;
+    font-size: 1.2rem;
+  }
+  .assign-sets-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 0.9rem;
+  }
+  .assign-set-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+  .assign-set-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.45rem;
+  }
+  .assign-set-card h3 {
+    margin: 0.15rem 0 0;
+    font-size: 0.98rem;
+  }
+  .assign-set-desc {
+    margin: 0;
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+    flex: 1;
+  }
+  .assign-set-stats {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.79rem;
+    color: var(--text-muted);
+    font-family: var(--font-heading);
+    font-weight: 700;
+  }
+  .assign-set-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-block-start: 0.25rem;
+  }
+  .index-table-details {
+    margin-block-end: 1.25rem;
+    padding: 0.8rem 1rem;
+  }
+  .index-table-summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    cursor: pointer;
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 0.94rem;
+    color: var(--text-heading);
+  }
+  .idx-status {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.8rem;
+  }
+  .idx-status[data-state="correct"] {
+    color: var(--status-official-text);
+  }
+  .idx-status[data-state="incorrect"] {
+    color: var(--priority-high-text);
+  }
+  .bank-meta-strip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-block-end: 0.85rem;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--accent-teal);
+  }
+  .bank-item-wrap {
+    scroll-margin-top: calc(var(--topbar-height) + 1rem);
+  }
+  .bank-item-wrap:target :global(.question-card) {
+    border-color: var(--gold-400);
+    box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.25);
+  }
+</style>

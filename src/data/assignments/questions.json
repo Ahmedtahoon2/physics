@@ -1,0 +1,5861 @@
+[
+  {
+    "id": "assignment-1-q1",
+    "assignment": "Assignment 1",
+    "assignmentSort": 10,
+    "questionNumber": "Q1",
+    "questionSort": 1,
+    "lecture": 1,
+    "lectureSlug": "01-electric-charge-coulombs-law",
+    "questionText": "A plastic rod is rubbed with a piece of animal fur. The plastic rod acquires a negative charge during this process. Which of the following is true about the charge on the piece of fur?",
+    "options": [
+      "a. It acquires a positive charge but greater in magnitude than the rod",
+      "b. It acquires a positive charge but less in magnitude than the rod",
+      "c. It acquires a positive charge with the same magnitude as the rod",
+      "d. Does not acquire any charge"
+    ],
+    "answer": "c. It acquires a positive charge with the same magnitude as the rod",
+    "explanation": "**الشرح والحل:** حسب مبدأ حفظ الشحنة، انتقال الإلكترونات من الفراء إلى الساق البلاستيكية يترك على الفراء شحنة موجبة **مساوية تماماً في المقدار** للشحنة السالبة التي اكتسبتها الساق.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 9,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment1-q1",
+    "assignmentSlug": "assignment-1",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "It acquires a positive charge but greater in magnitude than the rod"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "It acquires a positive charge but less in magnitude than the rod"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "It acquires a positive charge with the same magnitude as the rod"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "Does not acquire any charge"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-1-q2",
+    "assignment": "Assignment 1",
+    "assignmentSort": 10,
+    "questionNumber": "Q2",
+    "questionSort": 2,
+    "lecture": 1,
+    "lectureSlug": "01-electric-charge-coulombs-law",
+    "questionText": "Two positive charges with magnitudes $4Q$ and $Q$ are separated by a distance $r$. Which of the following statements is true?",
+    "options": [
+      "a. The charge with a greater magnitude exerts a larger force on the small charge",
+      "b. The charge with a greater magnitude exerts a smaller force on the small charge",
+      "c. The forces on each charge are the same in magnitude and opposite in direction",
+      "d. The forces on each charge are the same in magnitude and pointing in the same direction"
+    ],
+    "answer": "c. The forces on each charge are the same in magnitude and opposite in direction",
+    "explanation": "**الشرح والحل:** طبقاً للصيغة المتجهة لقانون كولوم ($\\vec{F}_{21} = -\\vec{F}_{12}$)، القوتان متساويتان في المقدار ($k\\frac{4Q^2}{r^2}$) ومتعاكستان في الاتجاه.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 9,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment1-q2",
+    "assignmentSlug": "assignment-1",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "The charge with a greater magnitude exerts a larger force on the small charge"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "The charge with a greater magnitude exerts a smaller force on the small charge"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "The forces on each charge are the same in magnitude and opposite in direction"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "The forces on each charge are the same in magnitude and pointing in the same direction"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-1-q3",
+    "assignment": "Assignment 1",
+    "assignmentSort": 10,
+    "questionNumber": "Q3",
+    "questionSort": 3,
+    "lecture": 1,
+    "lectureSlug": "01-electric-charge-coulombs-law",
+    "questionText": "Two positive charges $Q_1$ and $Q_2$ are separated by a distance $r$. The charges repel each other with a force $F$. If the magnitude of each charge is doubled and the distance stays unchanged what is the new force between the charges?",
+    "options": [
+      "a. $F$  b. $2F$  c. $4F$  d. $F/4$"
+    ],
+    "answer": "c. 4 F",
+    "explanation": "**الشرح والحل:** $F' = k\\frac{(2Q_1)(2Q_2)}{r^2} = 4\\left(k\\frac{Q_1 Q_2}{r^2}\\right) = 4F$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 9,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment1-q3",
+    "assignmentSlug": "assignment-1",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$F$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$2F$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$4F$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$F/4$"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-1-q4",
+    "assignment": "Assignment 1",
+    "assignmentSort": 10,
+    "questionNumber": "Q4",
+    "questionSort": 4,
+    "lecture": 1,
+    "lectureSlug": "01-electric-charge-coulombs-law",
+    "questionText": "Two positive charges $Q_1$ and $Q_2$ are separated by a distance $r$. The charges repel each other with a force $F$. If the distance between the charges is cut to one-fourth what is the new force acting on each charge?",
+    "options": [
+      "a. $16F$  b. $2F$  c. $4F$  d. $F/4$"
+    ],
+    "answer": "a. 16 F",
+    "explanation": "**الشرح والحل:** القوة تتناسب عكسياً مع مربع المسافة: $F' = \\frac{F}{(1/4)^2} = 16F$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 9,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment1-q4",
+    "assignmentSlug": "assignment-1",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$16F$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$2F$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$4F$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$F/4$"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-1-q5",
+    "assignment": "Assignment 1",
+    "assignmentSort": 10,
+    "questionNumber": "Q5",
+    "questionSort": 5,
+    "lecture": 1,
+    "lectureSlug": "01-electric-charge-coulombs-law",
+    "questionText": "Two charges $Q_1$ and $-Q_2$ are separated by a distance $r$. The charges attract each other with a force $F$. What is the new force between the charges if the distance is tripled?",
+    "options": [
+      "a. $3F$  b. $9F$  c. $F/6$  d. $F/9$"
+    ],
+    "answer": "d. F / 9",
+    "explanation": "**الشرح والحل:** عند مضاعفة المسافة $3$ مرات: $F' = \\frac{F}{3^2} = \\frac{F}{9}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 10,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment1-q5",
+    "assignmentSlug": "assignment-1",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$3F$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$9F$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$F/6$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$F/9$"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-1-q6",
+    "assignment": "Assignment 1",
+    "assignmentSort": 10,
+    "questionNumber": "Q6",
+    "questionSort": 6,
+    "lecture": 1,
+    "lectureSlug": "01-electric-charge-coulombs-law",
+    "questionText": "Two charges $Q_1$ and $-Q_2$ are separated by a distance $r$. The charges attract each other with a force $F$. What is the new force between the charges if the distance is cut to one-fourth and the magnitude of each charge is doubled?",
+    "options": [
+      "a. $16F$  b. $64F$  c. $48F$  d. $F/16$"
+    ],
+    "answer": "b. 64 F",
+    "explanation": "**الشرح والحل:** $F' = \\frac{(2)(2)}{(1/4)^2} F = 4 \\times 16 F = 64F$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 10,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment1-q6",
+    "assignmentSlug": "assignment-1",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$16F$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$64F$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$48F$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$F/16$"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-1-q7",
+    "assignment": "Assignment 1",
+    "assignmentSort": 10,
+    "questionNumber": "Q7",
+    "questionSort": 7,
+    "lecture": 1,
+    "lectureSlug": "01-electric-charge-coulombs-law",
+    "questionText": "A positively charged sphere with a charge of $+8Q$ is separated from a negatively charged sphere $-2Q$ by a distance $r$. The spheres briefly touch each other and move to the original distance $r$. What is the new charge on each sphere after they move to the distance $r$?",
+    "options": [
+      "a. $Q$  b. $2Q$  c. $3Q$  d. $Q/4$"
+    ],
+    "answer": "c. 3 Q",
+    "explanation": "**الشرح والحل:** عند تلامس كرتين متماثلتين تتوزع الشحنة الكلية بالتساوي حسب مبدأ حفظ الشحنة:\n$$q_{\\text{new}} = \\frac{+8Q + (-2Q)}{2} = \\frac{6Q}{2} = 3Q$$",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 10,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment1-q7",
+    "assignmentSlug": "assignment-1",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$Q$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$2Q$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$3Q$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$Q/4$"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-1-q8",
+    "assignment": "Assignment 1",
+    "assignmentSort": 10,
+    "questionNumber": "Q8",
+    "questionSort": 8,
+    "lecture": 1,
+    "lectureSlug": "01-electric-charge-coulombs-law",
+    "questionText": "SI unit of permittivity of free space is",
+    "options": [
+      "a. $\\text{C}^2\\,\\text{N}^{-2}\\,\\text{m}^{-1}$  b. $\\text{C}^2\\,\\text{N}^{-1}\\,\\text{m}^{-2}$  c. $\\text{C}^2\\,\\text{N}\\,\\text{m}^2$  d. $\\text{C}\\,\\text{N}^{-1}\\,\\text{m}^{-2}$"
+    ],
+    "answer": "b. C² N⁻¹ m⁻²",
+    "explanation": "**الشرح والحل:** من قانون كولوم $\\varepsilon_0 = \\frac{q_1 q_2}{4\\pi F r^2}$ فتكون وحدتها $\\frac{\\text{C}^2}{\\text{N}\\cdot\\text{m}^2} = \\text{C}^2\\,\\text{N}^{-1}\\,\\text{m}^{-2}$. (مكرر أيضاً في الواجب الثالث السؤال 13).",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 10,
+    "duplicateOf": "assignment-3-q13",
+    "sourceNote": "ملاحظة المصدر: هذا السؤال مكرر حرفياً مع Assignment 3 Q13 (وحدة سماحية الفراغ ε₀).",
+    "legacyId": "q-assignment1-q8",
+    "assignmentSlug": "assignment-1",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$\\text{C}^2\\,\\text{N}^{-2}\\,\\text{m}^{-1}$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$\\text{C}^2\\,\\text{N}^{-1}\\,\\text{m}^{-2}$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$\\text{C}^2\\,\\text{N}\\,\\text{m}^2$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$\\text{C}\\,\\text{N}^{-1}\\,\\text{m}^{-2}$"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-1-q9",
+    "assignment": "Assignment 1",
+    "assignmentSort": 10,
+    "questionNumber": "Q9",
+    "questionSort": 9,
+    "lecture": 1,
+    "lectureSlug": "01-electric-charge-coulombs-law",
+    "questionText": "Where an electric charge experiences a force, there is an …...",
+    "options": [
+      "a. Electric Field  b. Magnetic Field  c. Electric current  d. Conventional current"
+    ],
+    "answer": "a. Electric Field",
+    "explanation": "**الشرح والحل:** المنطقة المحيطة بالشحنة والتي تظهر فيها قوة كهربية على أي شحنة اختبار تُسمى المجال الكهربي (Electric Field).",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 10,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment1-q9",
+    "assignmentSlug": "assignment-1",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "Electric Field"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "Magnetic Field"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "Electric current"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "Conventional current"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-1-q10",
+    "assignment": "Assignment 1",
+    "assignmentSort": 10,
+    "questionNumber": "Q10",
+    "questionSort": 10,
+    "lecture": 1,
+    "lectureSlug": "01-electric-charge-coulombs-law",
+    "questionText": "The force between two charges is $120\\,\\text{N}$. If the distance between the charges is doubled, the force will be",
+    "options": [
+      "a. $60\\,\\text{N}$  b. $30\\,\\text{N}$  c. $40\\,\\text{N}$  d. $15\\,\\text{N}$"
+    ],
+    "answer": "b. 30 N",
+    "explanation": "**الشرح والحل:** $F' = \\frac{120}{2^2} = \\frac{120}{4} = 30\\,\\text{N}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 10,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment1-q10",
+    "assignmentSlug": "assignment-1",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$60\\,\\text{N}$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$30\\,\\text{N}$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$40\\,\\text{N}$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$15\\,\\text{N}$"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-2-testbank-q1",
+    "assignment": "Assignment 2 (Test Bank)",
+    "assignmentSort": 20,
+    "questionNumber": "Q1",
+    "questionSort": 1,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "What is the magnitude of the electric field $30.0\\,\\text{cm}$ from a point charge of $0.35\\,\\mu\\text{C}$?",
+    "options": [
+      "A) $1.2 \\times 10^{-2}\\,\\text{N/C}$  B) $9.5 \\times 10^4\\,\\text{N/C}$  C) $9.5 \\times 10^{-4}\\,\\text{N/C}$  D) $3.5 \\times 10^4\\,\\text{N/C}$  E) $1.1 \\times 10^4\\,\\text{N/C}$"
+    ],
+    "answer": "D) 3.5 × 10⁴ N/C",
+    "explanation": "**الشرح والحل:** $E = k\\frac{q}{r^2} = \\frac{(8.99 \\times 10^9)(0.35 \\times 10^{-6})}{(0.30)^2} \\approx 3.5 \\times 10^4\\,\\text{N/C}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 16,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment2t-q1",
+    "assignmentSlug": "assignment-2-testbank",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$1.2 \\times 10^{-2}\\,\\text{N/C}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$9.5 \\times 10^4\\,\\text{N/C}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$9.5 \\times 10^{-4}\\,\\text{N/C}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$3.5 \\times 10^4\\,\\text{N/C}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$1.1 \\times 10^4\\,\\text{N/C}$"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-2-testbank-q2",
+    "assignment": "Assignment 2 (Test Bank)",
+    "assignmentSort": 20,
+    "questionNumber": "Q2",
+    "questionSort": 2,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "The electric field has a magnitude of $3.00\\,\\text{N/C}$ at a distance of $60.0\\,\\text{cm}$ from a point charge. What is the charge?",
+    "options": [
+      "A) $3.00\\,\\text{nC}$  B) $1.40\\,\\text{nC}$  C) $120\\,\\text{pC}$  D) $12.0\\,\\mu\\text{C}$  E) $36.0\\,\\text{mC}$"
+    ],
+    "answer": "C) 120 pC",
+    "explanation": "**الشرح والحل:** $q = \\frac{E r^2}{k} = \\frac{3.00 \\times (0.60)^2}{8.99 \\times 10^9} = 1.20 \\times 10^{-10}\\,\\text{C} = 120\\,\\text{pC}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 16,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment2t-q2",
+    "assignmentSlug": "assignment-2-testbank",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$3.00\\,\\text{nC}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$1.40\\,\\text{nC}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$120\\,\\text{pC}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$12.0\\,\\mu\\text{C}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$36.0\\,\\text{mC}$"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-2-testbank-q3",
+    "assignment": "Assignment 2 (Test Bank)",
+    "assignmentSort": 20,
+    "questionNumber": "Q3",
+    "questionSort": 3,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "A $3.7\\,\\text{pC}$ charge experiences a force of $8.1 \\times 10^{-7}\\,\\text{N}$ in an electric field. What is the magnitude of the electric field?",
+    "options": [
+      "A) $1.2 \\times 10^{-3}\\,\\text{N/C}$  B) $3.00 \\times 10^5\\,\\text{N/C}$  C) $12\\,\\text{N/C}$  D) $4.3 \\times 10^{-6}\\,\\text{N/C}$  E) $2.2 \\times 10^5\\,\\text{N/C}$"
+    ],
+    "answer": "E) 2.2 × 10⁵ N/C",
+    "explanation": "**الشرح والحل:** $E = \\frac{F}{q} = \\frac{8.1 \\times 10^{-7}}{3.7 \\times 10^{-12}} \\approx 2.2 \\times 10^5\\,\\text{N/C}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 17,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment2t-q3",
+    "assignmentSlug": "assignment-2-testbank",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$1.2 \\times 10^{-3}\\,\\text{N/C}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$3.00 \\times 10^5\\,\\text{N/C}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$12\\,\\text{N/C}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$4.3 \\times 10^{-6}\\,\\text{N/C}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$2.2 \\times 10^5\\,\\text{N/C}$"
+      }
+    ],
+    "correctChoiceKey": "E",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-2-testbank-q4",
+    "assignment": "Assignment 2 (Test Bank)",
+    "assignmentSort": 20,
+    "questionNumber": "Q4",
+    "questionSort": 4,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "In a diagram of electric field lines, what is represented by lines that are drawn closer together?",
+    "options": [
+      "A) a more positive field  B) a more negative field  C) nothing (artistic license)  D) a stronger field  E) a weaker field"
+    ],
+    "answer": "D) a stronger field",
+    "explanation": "**الشرح والحل:** تقارب خطوط المجال يدل على زيادة كثافتها، أي مجال أقوى.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 17,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment2t-q4",
+    "assignmentSlug": "assignment-2-testbank",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "a more positive field"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "a more negative field"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "nothing (artistic license)"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "a stronger field"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "a weaker field"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-2-testbank-q5",
+    "assignment": "Assignment 2 (Test Bank)",
+    "assignmentSort": 20,
+    "questionNumber": "Q5",
+    "questionSort": 5,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "In a diagram of electric field lines, $q_1$ has $9$ lines going into it and $q_2$ has $27$ lines going out of it. If one of the charges is $-40\\,\\text{mC}$, which of the following could be the other one?",
+    "options": [
+      "A) $18.0\\,\\text{mC}$  B) $120\\,\\text{mC}$  c) $-120\\,\\text{mC}$  D) $-18.0\\,\\text{mC}$  E) none of these choices are correct"
+    ],
+    "answer": "B) 120 mC",
+    "explanation": "**الشرح والحل:** الخطوط داخلة إلى $q_1$ إذن $q_1$ سالبة ($-40\\,\\text{mC}$)، والخطوط خارجة من $q_2$ إذن $q_2$ موجبة. وبما أن عدد خطوط $q_2$ ثلاثة أضعاف $q_1$ ($27 / 9 = 3$)، فإن $q_2 = +3 \\times 40 = +120\\,\\text{mC}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 17,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment2t-q5",
+    "assignmentSlug": "assignment-2-testbank",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$18.0\\,\\text{mC}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$120\\,\\text{mC}$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$-120\\,\\text{mC}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$-18.0\\,\\text{mC}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "none of these choices are correct"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-2-testbank-q6",
+    "assignment": "Assignment 2 (Test Bank)",
+    "assignmentSort": 20,
+    "questionNumber": "Q6",
+    "questionSort": 6,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "A proton is moving in an electric field. The direction of the acceleration of the proton is",
+    "options": [
+      "A) in the direction the proton is moving.  B) perpendicular to the direction the proton is moving.  C) in the direction of the electric field.  D) opposite the direction of the electric field.  E) opposite the direction the proton is moving."
+    ],
+    "answer": "C) in the direction of the electric field.",
+    "explanation": "**الشرح والحل:** البروتون موجب الشحنة، لذا تتجه قوته وعجلته في نفس اتجاه المجال الكهربي.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 17,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment2t-q6",
+    "assignmentSlug": "assignment-2-testbank",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "in the direction the proton is moving."
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "perpendicular to the direction the proton is moving."
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "in the direction of the electric field."
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "opposite the direction of the electric field."
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "opposite the direction the proton is moving."
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-2-testbank-q7",
+    "assignment": "Assignment 2 (Test Bank)",
+    "assignmentSort": 20,
+    "questionNumber": "Q7",
+    "questionSort": 7,
+    "lecture": 3,
+    "lectureSlug": "03-electric-flux-gauss-law",
+    "questionText": "A long wire with uniform linear charge density $1.35\\,\\text{nC/m}$ is surrounded by a concentric cylindrical surface of length $1.60\\,\\text{m}$ and radius $23.6\\,\\text{cm}$. What is the magnitude of the electric field at the curved surface of the cylinder?",
+    "options": [
+      "A) $51.5\\,\\text{N/C}$  B) $103\\,\\text{N/C}$  C) $0.0$  D) $436\\,\\text{N/C}$  E) $135\\,\\text{N/C}$"
+    ],
+    "answer": "B) 103 N/C",
+    "explanation": "**الشرح والحل:** $E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r} = \\frac{2 k \\lambda}{r} = \\frac{2 (8.99 \\times 10^9)(1.35 \\times 10^{-9})}{0.236} \\approx 103\\,\\text{N/C}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 25,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment2t-q7",
+    "assignmentSlug": "assignment-2-testbank",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$51.5\\,\\text{N/C}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$103\\,\\text{N/C}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$0.0$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$436\\,\\text{N/C}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$135\\,\\text{N/C}$"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-2-testbank-q8",
+    "assignment": "Assignment 2 (Test Bank)",
+    "assignmentSort": 20,
+    "questionNumber": "Q8",
+    "questionSort": 8,
+    "lecture": 3,
+    "lectureSlug": "03-electric-flux-gauss-law",
+    "questionText": "A conducting sphere of radius $10.0\\,\\text{cm}$ holds a net charge of $4.4\\,\\mu\\text{C}$. What is the surface charge density?",
+    "options": [
+      "A) $1.1 \\times 10^{-5}\\,\\text{C/m}^2$  B) $5.6 \\times 10^{-3}\\,\\text{C/m}^2$  C) $3.5 \\times 10^{-5}\\,\\text{C/m}^2$  D) $0.0$  E) $2.2 \\times 10^{-4}\\,\\text{C/m}^2$"
+    ],
+    "answer": "C) 3.5 × 10⁻⁵ C/m²",
+    "explanation": "**الشرح والحل:** مساحة سطح الكرة $A = 4\\pi r^2 = 4\\pi (0.100)^2 = 0.1257\\,\\text{m}^2$.\n$$\\sigma = \\frac{Q}{A} = \\frac{4.4 \\times 10^{-6}}{0.1257} \\approx 3.5 \\times 10^{-5}\\,\\text{C/m}^2$$",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 26,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment2t-q8",
+    "assignmentSlug": "assignment-2-testbank",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$1.1 \\times 10^{-5}\\,\\text{C/m}^2$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$5.6 \\times 10^{-3}\\,\\text{C/m}^2$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$3.5 \\times 10^{-5}\\,\\text{C/m}^2$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$0.0$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$2.2 \\times 10^{-4}\\,\\text{C/m}^2$"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-2-testbank-q9",
+    "assignment": "Assignment 2 (Test Bank)",
+    "assignmentSort": 20,
+    "questionNumber": "Q9",
+    "questionSort": 9,
+    "lecture": 3,
+    "lectureSlug": "03-electric-flux-gauss-law",
+    "questionText": "What is the total electric flux through a closed surface containing a $2.0\\,\\mu\\text{C}$ charge?",
+    "options": [
+      "A) $0$  B) $1.8 \\times 10^4\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$  C) $2.3 \\times 10^5\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$  D) $1.4 \\times 10^5\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$  E) $4.5 \\times 10^3\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$"
+    ],
+    "answer": "C) 2.3 × 10⁵ N·m²/C",
+    "explanation": "**الشرح والحل:** $\\Phi_E = \\frac{q_{\\text{in}}}{\\varepsilon_0} = \\frac{2.0 \\times 10^{-6}}{8.854 \\times 10^{-12}} \\approx 2.26 \\times 10^5 \\approx 2.3 \\times 10^5\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 26,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment2t-q9",
+    "assignmentSlug": "assignment-2-testbank",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$0$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$1.8 \\times 10^4\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$2.3 \\times 10^5\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$1.4 \\times 10^5\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$4.5 \\times 10^3\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-2-testbank-q10",
+    "assignment": "Assignment 2 (Test Bank)",
+    "assignmentSort": 20,
+    "questionNumber": "Q10",
+    "questionSort": 10,
+    "lecture": 3,
+    "lectureSlug": "03-electric-flux-gauss-law",
+    "questionText": "We find from Gauss's law that the flux through a closed surface",
+    "options": [
+      "A) is zero.  B) is less the larger the closed surface.  C) is proportional to the net charge enclosed.  D) is proportional to the square root of the charge enclosed.  E) is inversely proportional to the net charge enclosed."
+    ],
+    "answer": "C) is proportional to the net charge enclosed.",
+    "explanation": "**الشرح والحل:** من قانون جاوس $\\Phi_E = \\frac{q_{\\text{in}}}{\\varepsilon_0}$، إذن الفيض يتناسب طردياً مع صافي الشحنة المحصورة.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 26,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment2t-q10",
+    "assignmentSlug": "assignment-2-testbank",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "is zero."
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "is less the larger the closed surface."
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "is proportional to the net charge enclosed."
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "is proportional to the square root of the charge enclosed."
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "is inversely proportional to the net charge enclosed."
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-2-testbank-q11",
+    "assignment": "Assignment 2 (Test Bank)",
+    "assignmentSort": 20,
+    "questionNumber": "Q11",
+    "questionSort": 11,
+    "lecture": 3,
+    "lectureSlug": "03-electric-flux-gauss-law",
+    "questionText": "An electric dipole is surrounded by a closed surface with the surface nearer to the negative end of the dipole than the positive end. The flux through the surface is",
+    "options": [
+      "A) inversely proportional to the positive charge.  B) negative.  C) proportional to the negative charge.  D) positive.  E) zero."
+    ],
+    "answer": "E) zero.",
+    "explanation": "**الشرح والحل:** ثنائي القطب يتكون من شحنتين متساويتين ومتعاكستين ($+q$ و$-q$)، لذا صافي الشحنة المحصورة $q_{\\text{in}} = +q - q = 0$، ومن ثم فإن الفيض الكلي يساوي صفراً بغض النظر عن موضع السطح.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 26,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment2t-q11",
+    "assignmentSlug": "assignment-2-testbank",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "inversely proportional to the positive charge."
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "negative."
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "proportional to the negative charge."
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "positive."
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "zero."
+      }
+    ],
+    "correctChoiceKey": "E",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-2-testbank-q12",
+    "assignment": "Assignment 2 (Test Bank)",
+    "assignmentSort": 20,
+    "questionNumber": "Q12",
+    "questionSort": 12,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "The symbols $\\rho$, $\\lambda$, and $\\sigma$ are used to represent, respectively, the charge density per unit",
+    "options": [
+      "A) area, length, and volume.  B) length, volume, and area.  C) volume, length, and area.  D) volume, area, and length.  E) area, volume, and length."
+    ],
+    "answer": "C) volume, length, and area.",
+    "explanation": "**الشرح والحل:** $\\rho$ حجمية (volume)، $\\lambda$ طولية (length)، $\\sigma$ سطحية (area).",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 17,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment2t-q12",
+    "assignmentSlug": "assignment-2-testbank",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "area, length, and volume."
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "length, volume, and area."
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "volume, length, and area."
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "volume, area, and length."
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "area, volume, and length."
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q1",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q1",
+    "questionSort": 1,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "Which one of the following is the unit of electric field?",
+    "options": [
+      "a. Coulomb  b. Newton  c. Volt  d. N/C"
+    ],
+    "answer": "d. N/C (من $E = F/q$).",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 17,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q1",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "Coulomb"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "Newton"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "Volt"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "N/C"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q2",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q2",
+    "questionSort": 2,
+    "lecture": 1,
+    "lectureSlug": "01-electric-charge-coulombs-law",
+    "questionText": "Three charges $+3q$, $+q$, and $Q$ are placed on a straight line with equal separation. In order to make the net force on $q$ to be zero, the value of $Q$ will be:",
+    "options": [
+      "a. $+3q$  b. $+2q$  c. $-3q$  d. $-4q$"
+    ],
+    "answer": "a. +3q",
+    "explanation": "**الشرح والحل:** الشحنة $+q$ في المنتصف على مسافة متساوية $d$ من $+3q$ ومن $Q$. لكي تتلاشى المحصلة عليها يجب أن تكون القوة من $Q$ مساوية ومعاكسة للقوة من $+3q$، أي يجب أن تكونا من نفس الإشارة (كلاهما تنافر أو كلاهما تجاذب)، وبما أن المسافتين متساويتان فإن $Q = +3q$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 11,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q2",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$+3q$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$+2q$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$-3q$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$-4q$"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q3",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q3",
+    "questionSort": 3,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "The conventional direction of electric field is…….",
+    "options": [
+      "a. Positive to negative  b. Negative to positive  c. No specific direction  d. Direction cannot be determined"
+    ],
+    "answer": "a. Positive to negative.",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 18,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q3",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "Positive to negative"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "Negative to positive"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "No specific direction"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "Direction cannot be determined"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q4",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q4",
+    "questionSort": 4,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "Electric field originates at ………",
+    "options": [
+      "a. Positive charge  b. Negative charge  c. Neither positive nor negative  d. Both positive and negative"
+    ],
+    "answer": "a. Positive charge.",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 18,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q4",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "Positive charge"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "Negative charge"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "Neither positive nor negative"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "Both positive and negative"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q5",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q5",
+    "questionSort": 5,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "Electric field terminates at ……",
+    "options": [
+      "a. Positive charge  b. Negative charge  c. Neither positive nor negative  d. Both positive and negative"
+    ],
+    "answer": "b. Negative charge.",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 18,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q5",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "Positive charge"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "Negative charge"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "Neither positive nor negative"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "Both positive and negative"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q6",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q6",
+    "questionSort": 6,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "Which among the following statements is true with regard to electric field lines?",
+    "options": [
+      "a. Electric field lines always intersect  b. Electric field lines may or may not intersect  c. Electric field lines can be seen  d. Electric field lines never intersect"
+    ],
+    "answer": "d. Electric field lines never intersect.",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 18,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q6",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "Electric field lines always intersect"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "Electric field lines may or may not intersect"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "Electric field lines can be seen"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "Electric field lines never intersect"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q7",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q7",
+    "questionSort": 7,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "In uniform fields, all points have ………. field strength.",
+    "options": [
+      "a. Zero  b. Same  c. Infinity  d. Different"
+    ],
+    "answer": "b. Same.",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 18,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q7",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "Zero"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "Same"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "Infinity"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "Different"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q8",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q8",
+    "questionSort": 8,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "Which, among the following is the correct expression for an electric field?",
+    "options": [
+      "a. $E=F/C$  b. $E=F*C$  c. $E=F/Q$  d. $E=F*Q$"
+    ],
+    "answer": "c. E=F/Q.",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 18,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q8",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$E=F/C$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$E=F*C$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$E=F/Q$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$E=F*Q$"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q9",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q9",
+    "questionSort": 9,
+    "lecture": 3,
+    "lectureSlug": "03-electric-flux-gauss-law",
+    "questionText": "Which of the following statements is not true about Gauss’s law?",
+    "options": [
+      "a. Gauss’s law is true for any closed surface.",
+      "b. The term $q$ on the right side of Gauss’s law includes the sum of all charges enclosed by the surface.",
+      "c. Gauss’s law is not much useful in calculating electrostatic field when the system has some symmetry.",
+      "d. Gauss’s law is based on the inverse square dependence on distance contained in the coulomb’s law."
+    ],
+    "answer": "c. Gauss’s law is not much useful in calculating electrostatic field when the system has some symmetry.",
+    "explanation": "**الشرح والحل:** العبارة الخاطئة هي (c) لأن قانون جاوس في الحقيقة **مفيد جداً** عند وجود تماثل (Symmetry).",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 26,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q9",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "Gauss’s law is true for any closed surface."
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "The term $q$ on the right side of Gauss’s law includes the sum of all charges enclosed by the surface."
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "Gauss’s law is not much useful in calculating electrostatic field when the system has some symmetry."
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "Gauss’s law is based on the inverse square dependence on distance contained in the coulomb’s law."
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q10",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q10",
+    "questionSort": 10,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "Electric field lines provide information about ……………",
+    "options": [
+      "a. field strength  b. direction  c. nature of charge  d. all of these"
+    ],
+    "answer": "d. all of these.",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 18,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q10",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "field strength"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "direction"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "nature of charge"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "all of these"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q11",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q11",
+    "questionSort": 11,
+    "lecture": 3,
+    "lectureSlug": "03-electric-flux-gauss-law",
+    "questionText": "The SI unit of electric flux is …….",
+    "options": [
+      "a. $\\text{N C}^{-1}\\text{ m}^{-2}$  b. $\\text{N C m}^{-2}$  c. $\\text{N C}^{-2}\\text{ m}^2$  d. $\\text{N C}^{-1}\\text{ m}^2$"
+    ],
+    "answer": "d. N C⁻¹ m²",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 27,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q11",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$\\text{N C}^{-1}\\text{ m}^{-2}$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$\\text{N C m}^{-2}$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$\\text{N C}^{-2}\\text{ m}^2$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$\\text{N C}^{-1}\\text{ m}^2$"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q12",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q12",
+    "questionSort": 12,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "Consider a region inside which, there are various types of charges, but the total charge is zero. At points outside the region",
+    "options": [
+      "a. the electric field is necessarily zero.",
+      "b. the electric field is due to the dipole moment of the charge distribution only.",
+      "c. the dominant electric field is inversely proportional to $r^3$, (distance from origin).",
+      "d. the work done to move a charged particle along a closed path, away from the region will not be zero."
+    ],
+    "answer": "c. the dominant electric field is inversely proportional to r³, (distance from origin).",
+    "explanation": "**الشرح والحل:** عندما تكون الشحنة الكلية صفراً (مثل ثنائي القطب الكهربي)، يتلاشى حد الشحنة المفردة ($1/r^2$) ويسود المجال الناتج عن عزم ثنائي القطب الذي يتناسب عكسياً مع مكعب المسافة ($E \\propto 1/r^3$).",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 19,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q12",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "the electric field is necessarily zero."
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "the electric field is due to the dipole moment of the charge distribution only."
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "the dominant electric field is inversely proportional to $r^3$, (distance from origin)."
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "the work done to move a charged particle along a closed path, away from the region will not be zero."
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q13",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q13",
+    "questionSort": 13,
+    "lecture": 1,
+    "lectureSlug": "01-electric-charge-coulombs-law",
+    "questionText": "SI unit of permittivity of free space is",
+    "options": [
+      "a. $\\text{C}^2\\,\\text{N}^{-2}\\,\\text{m}^{-1}$  b. $\\text{C}^2\\,\\text{N}^{-1}\\,\\text{m}^{-2}$  c. $\\text{C}^2\\,\\text{N}\\,\\text{m}^2$  d. $\\text{C}\\,\\text{N}^{-1}\\,\\text{m}^{-2}$"
+    ],
+    "answer": "C² N⁻¹ m⁻² (مكرر مع A1 Q8)",
+    "explanation": "**الشرح والحل:** من قانون كولوم $\\varepsilon_0 = \\frac{q_1 q_2}{4\\pi F r^2}$ فتكون وحدتها $\\frac{\\text{C}^2}{\\text{N}\\cdot\\text{m}^2} = \\text{C}^2\\,\\text{N}^{-1}\\,\\text{m}^{-2}$. (مكرر أيضاً في الواجب الثالث السؤال 13).\n*(ملاحظة المصدر: هذا البند مكرر مع Assignment 1 Q8 ومرتبط بالحل المفصل في المحاضرة 1.)*",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 10,
+    "duplicateOf": "assignment-1-q8",
+    "sourceNote": "ملاحظة المصدر: Assignment 3 Q13 مكرر حرفياً مع Assignment 1 Q8 (كلا البندين محفوظان في بنك الأسئلة).",
+    "legacyId": "q-assignment3-q13",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$\\text{C}^2\\,\\text{N}^{-2}\\,\\text{m}^{-1}$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$\\text{C}^2\\,\\text{N}^{-1}\\,\\text{m}^{-2}$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$\\text{C}^2\\,\\text{N}\\,\\text{m}^2$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$\\text{C}\\,\\text{N}^{-1}\\,\\text{m}^{-2}$"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q14",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q14",
+    "questionSort": 14,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "A point charge $Q$ is far from all other charges. At a distance of $2\\,\\text{m}$ from $Q$, the electric field is $20\\,\\text{N/C}$. What is the force a charge of $5\\,\\text{Coulombs}$ feels?",
+    "options": [
+      "a. $4\\,\\text{N}$  b. $100\\,\\text{N}$  c. $40\\,\\text{N}$  d. $10\\,\\text{N}$"
+    ],
+    "answer": "b. 100 N",
+    "explanation": "**الشرح والحل:** $F = q E = 5 \\times 20 = 100\\,\\text{N}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 19,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q14",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$4\\,\\text{N}$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$100\\,\\text{N}$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$40\\,\\text{N}$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$10\\,\\text{N}$"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q15",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q15",
+    "questionSort": 15,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "An electrostatic force of $2 \\times 10^2$ newtons is exerted on a charge of $4\\,\\text{coulomb}$ at point $P$ in an electric field. The magnitude of the electric field intensity at $P$ is",
+    "options": [
+      "a. $8 \\times 10^2\\,\\text{N/C}$  b. $5\\,\\text{N/C}$  c. $2 \\times 10^{-2}\\,\\text{N/C}$  d. $50\\,\\text{N/C}$"
+    ],
+    "answer": "d. 50 N/C",
+    "explanation": "**الشرح والحل:** $E = \\frac{F}{q} = \\frac{200}{4} = 50\\,\\text{N/C}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 19,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q15",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$8 \\times 10^2\\,\\text{N/C}$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$5\\,\\text{N/C}$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$2 \\times 10^{-2}\\,\\text{N/C}$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$50\\,\\text{N/C}$"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q16",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q16",
+    "questionSort": 16,
+    "lecture": 2,
+    "lectureSlug": "02-electric-field-charged-particles",
+    "questionText": "$Q_A$ and $Q_B$ are two charges creating an electric field. Based on the electric field lines (lines leaving $Q_A$ and entering $Q_B$), we can conclude",
+    "options": [
+      "a. $Q_A$ and $Q_B$ are both positive  b. $Q_A$ and $Q_B$ are both negative  c. $Q_A$ is positive and $Q_B$ is negative  d. $Q_A$ is negative and $Q_B$ is positive"
+    ],
+    "answer": "c. QA is positive and QB is negative",
+    "explanation": "**الشرح والحل:** تخرج الخطوط من $Q_A$ فهي موجبة، وتدخل إلى $Q_B$ فهي سالبة.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 19,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q16",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$Q_A$ and $Q_B$ are both positive"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$Q_A$ and $Q_B$ are both negative"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$Q_A$ is positive and $Q_B$ is negative"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$Q_A$ is negative and $Q_B$ is positive"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q17",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q17",
+    "questionSort": 17,
+    "lecture": 3,
+    "lectureSlug": "03-electric-flux-gauss-law",
+    "questionText": "Gauss Law states that the total electric flux out of a closed surface is equal to the charge enclosed divided by the permittivity.",
+    "options": [
+      "a. True  b. False  c. Can be true or false  d. Can not say"
+    ],
+    "answer": "a. True",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 27,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q17",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "True"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "False"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "Can be true or false"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "Can not say"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q18",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q18",
+    "questionSort": 18,
+    "lecture": 3,
+    "lectureSlug": "03-electric-flux-gauss-law",
+    "questionText": "In Gauss law formula, Q stands for?",
+    "options": [
+      "a. The electric constant  b. Total charge within the given surface  c. Magnetic field  d. None of these"
+    ],
+    "answer": "b. Total charge within the given surface",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 27,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q18",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "The electric constant"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "Total charge within the given surface"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "Magnetic field"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "None of these"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q19",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q19",
+    "questionSort": 19,
+    "lecture": 3,
+    "lectureSlug": "03-electric-flux-gauss-law",
+    "questionText": "If there are no charges enclosed by a surface, then the net electric flux?",
+    "options": [
+      "a. $1$  b. $-1$  c. $0$  d. infinite"
+    ],
+    "answer": "c. 0",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 27,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q19",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$-1$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$0$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "infinite"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q20",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q20",
+    "questionSort": 20,
+    "lecture": 3,
+    "lectureSlug": "03-electric-flux-gauss-law",
+    "questionText": "The Gaussian surface for a line charge will be……",
+    "options": [
+      "a. Sphere  b. Cube  c. Cylinder  d. Rectangle"
+    ],
+    "answer": "c. Cylinder",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 27,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q20",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "Sphere"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "Cube"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "Cylinder"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "Rectangle"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q21",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q21",
+    "questionSort": 21,
+    "lecture": 3,
+    "lectureSlug": "03-electric-flux-gauss-law",
+    "questionText": "In Gauss Theorem, Number of electric field lines entering the surface is ……….. the field lines leaving the surface (when no net charge is enclosed / in a uniform field).",
+    "options": [
+      "a. Greater than  b. Less than  c. Equal to  d. None of these"
+    ],
+    "answer": "c. Equal to",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 27,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q21",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "Greater than"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "Less than"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "Equal to"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "None of these"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q22",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q22",
+    "questionSort": 22,
+    "lecture": 3,
+    "lectureSlug": "03-electric-flux-gauss-law",
+    "questionText": "A uniformly charged conducting sphere of $4.4\\,\\text{m}$ diameter has a surface charge density of $60\\,\\mu\\text{C m}^{-2}$. The charge on the sphere is",
+    "options": [
+      "a. $7.3 \\times 10^{-3}\\,\\text{C}$  b. $3.7 \\times 10^{-6}\\,\\text{C}$  c. $7.3 \\times 10^{-6}\\,\\text{C}$  d. $3.7 \\times 10^{-3}\\,\\text{C}$"
+    ],
+    "answer": "d. 3.7 × 10⁻³ C",
+    "explanation": "**الشرح والحل:** نصف القطر $r = 4.4 / 2 = 2.2\\,\\text{m}$، المساحة $A = 4\\pi (2.2)^2 = 60.82\\,\\text{m}^2$. الشحنة $Q = \\sigma A = (60 \\times 10^{-6})(60.82) = 3.65 \\times 10^{-3} \\approx 3.7 \\times 10^{-3}\\,\\text{C}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 27,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q22",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$7.3 \\times 10^{-3}\\,\\text{C}$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$3.7 \\times 10^{-6}\\,\\text{C}$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$7.3 \\times 10^{-6}\\,\\text{C}$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$3.7 \\times 10^{-3}\\,\\text{C}$"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q23",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q23",
+    "questionSort": 23,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "A point charge $2\\,\\text{nC}$ is located at origin. What is the potential at $(1,0,0)$?",
+    "options": [
+      "a. $12\\,\\text{V}$  b. $14\\,\\text{V}$  c. $16\\,\\text{V}$  d. $18\\,\\text{V}$"
+    ],
+    "answer": "d. 18 V",
+    "explanation": "**الشرح والحل:** $r = 1\\,\\text{m}$، $V = \\frac{k q}{r} = \\frac{(9 \\times 10^9)(2 \\times 10^{-9})}{1} = 18\\,\\text{V}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 33,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q23",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$12\\,\\text{V}$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$14\\,\\text{V}$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$16\\,\\text{V}$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$18\\,\\text{V}$"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q24",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q24",
+    "questionSort": 24,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "How much work is done in moving a charge of $2\\,\\text{C}$ across two points having a potential difference of $5\\,\\text{V}$?",
+    "options": [
+      "a. $0.4\\,\\text{J}$  b. $2.5\\,\\text{J}$  c. $10\\,\\text{J}$  d. $20\\,\\text{J}$"
+    ],
+    "answer": "c. 10 J",
+    "explanation": "**الشرح والحل:** $W = q \\Delta V = 2 \\times 5 = 10\\,\\text{J}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 34,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q24",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$0.4\\,\\text{J}$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$2.5\\,\\text{J}$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$10\\,\\text{J}$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$20\\,\\text{J}$"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q25",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q25",
+    "questionSort": 25,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "$1\\,\\text{volt}$ is equivalent to ……",
+    "options": [
+      "a. Newton/sec  b. Newton/Coulomb  c. Joule/Coulomb  d. Joule/sec"
+    ],
+    "answer": "c. Joule/Coulomb",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 34,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q25",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "Newton/sec"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "Newton/Coulomb"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "Joule/Coulomb"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "Joule/sec"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q26",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q26",
+    "questionSort": 26,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "If the charge is placed at infinity, its potential is",
+    "options": [
+      "a. zero  b. infinite  c. $1$  d. $-1$"
+    ],
+    "answer": "a. zero",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 34,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q26",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "zero"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "infinite"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$-1$"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q27",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q27",
+    "questionSort": 27,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "If we move a positive charge to a positive plate, then potential energy of charge is…….",
+    "options": [
+      "a. decreased  b. increased  c. remains constant  d. dissipated"
+    ],
+    "answer": "b. increased",
+    "explanation": "**الشرح والحل:** التحرك نحو اللوح الموجب يعني التحرك عكس المجال إلى جهد أعلى، مما يزيد طاقة الوضع للشحنة الموجبة.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 34,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q27",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "decreased"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "increased"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "remains constant"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "dissipated"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q28",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q28",
+    "questionSort": 28,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "Two isolated metallic spheres, one with a radius $R$ and another with a radius $3R$, each carries a charge $Q$ uniformly distributed over the entire surface. Which sphere stores more electric energy ($U$)?",
+    "options": [
+      "a. the smaller sphere  b. the larger sphere  c. both have the same energy  d. needs more information"
+    ],
+    "answer": "a. the smaller sphere",
+    "explanation": "**الشرح والحل:** طاقة الكرة المشحونة $U = \\frac{k Q^2}{2r}$ (أو $U = \\frac{Q^2}{2C}$ حيث $C = \\frac{r}{k}$). بثبات $Q$، تتناسب الطاقة عكسياً مع نصف القطر، فتخزن الكرة الأصغر طاقة أكبر.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 34,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q28",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "the smaller sphere"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "the larger sphere"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "both have the same energy"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "needs more information"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q29",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q29",
+    "questionSort": 29,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "The energy a charge-field system gains or loses when a charge of magnitude $e$ is moved through a potential difference of $1\\,\\text{volt}$.",
+    "options": [
+      "a. Potential energy  b. Kinetic energy  c. Electron-volt  d. Electrical power"
+    ],
+    "answer": "c. Electron-volt",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 34,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q29",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "Potential energy"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "Kinetic energy"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "Electron-volt"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "Electrical power"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-3-q30",
+    "assignment": "Assignment 3",
+    "assignmentSort": 30,
+    "questionNumber": "Q30",
+    "questionSort": 30,
+    "lecture": 3,
+    "lectureSlug": "03-electric-flux-gauss-law",
+    "questionText": "Gauss’s Law can be represented as ….",
+    "options": [
+      "a. $\\oint \\vec{E}\\cdot d\\vec{A} = \\frac{q_{\\text{in}}}{\\varepsilon_0}$  b. $\\oint \\vec{E}\\cdot d\\vec{A} = \\frac{\\varepsilon_0}{q_{\\text{in}}}$  c. $\\oint \\phi\\cdot d\\vec{A} = \\frac{q_{\\text{in}}}{\\varepsilon_0}$  d. $\\oint \\phi\\cdot d\\vec{A} = \\frac{\\varepsilon_0}{q_{\\text{in}}}$"
+    ],
+    "answer": "a. $\\oint \\vec{E}\\cdot d\\vec{A} = q_{\\text{in}} / \\varepsilon_0$",
+    "explanation": "",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 28,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment3-q30",
+    "assignmentSlug": "assignment-3",
+    "choices": [
+      {
+        "key": "A",
+        "label": "a",
+        "text": "$\\oint \\vec{E}\\cdot d\\vec{A} = \\frac{q_{\\text{in}}}{\\varepsilon_0}$"
+      },
+      {
+        "key": "B",
+        "label": "b",
+        "text": "$\\oint \\vec{E}\\cdot d\\vec{A} = \\frac{\\varepsilon_0}{q_{\\text{in}}}$"
+      },
+      {
+        "key": "C",
+        "label": "c",
+        "text": "$\\oint \\phi\\cdot d\\vec{A} = \\frac{q_{\\text{in}}}{\\varepsilon_0}$"
+      },
+      {
+        "key": "D",
+        "label": "d",
+        "text": "$\\oint \\phi\\cdot d\\vec{A} = \\frac{\\varepsilon_0}{q_{\\text{in}}}$"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q1",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q1",
+    "questionSort": 1,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "Doubling both charges changes the potential energy for a pair of point charges by a factor of:",
+    "options": [
+      "($2$, $4$, $1/2$, $1/4$, $1$)"
+    ],
+    "answer": "4.",
+    "explanation": "**الحل:** $U = k\\frac{q_1 q_2}{r} \\implies U' = k\\frac{(2q_1)(2q_2)}{r} = 4U$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 35,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q1",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$2$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$4$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$1/2$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$1/4$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$1$"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q2",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q2",
+    "questionSort": 2,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "Tripling the separation between charges changes the potential energy of a pair of point charges by a factor of:",
+    "options": [
+      "($3$, $9$, $1/3$, $1/9$, $1$)"
+    ],
+    "answer": "1/3.",
+    "explanation": "**الحل:** $U$ يتناسب عكسياً مع $r$، إذن يتغير بمعامل $1/3$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 35,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q2",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$3$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$9$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$1/3$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$1/9$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$1$"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q3",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q3",
+    "questionSort": 3,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "The potential energy of a $3.5\\,\\text{pC}$ charge separated by $6.2\\,\\text{cm}$ from a $1.6\\,\\mu\\text{C}$ charge is:",
+    "options": [
+      "($1.3\\times 10^{-7}\\,\\text{J}$, $8.1\\times 10^{-7}\\,\\text{J}$, $1.2\\times 10^{-5}\\,\\text{J}$, $8.1\\times 10^{-5}\\,\\text{J}$, $1.0\\times 10^{-5}\\,\\text{J}$)"
+    ],
+    "answer": "8.1 × 10⁻⁷ J.",
+    "explanation": "**الحل:** $U = \\frac{(8.99 \\times 10^9)(3.5 \\times 10^{-12})(1.6 \\times 10^{-6})}{0.062} \\approx 8.1 \\times 10^{-7}\\,\\text{J}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 35,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q3",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$1.3\\times 10^{-7}\\,\\text{J}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$8.1\\times 10^{-7}\\,\\text{J}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$1.2\\times 10^{-5}\\,\\text{J}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$8.1\\times 10^{-5}\\,\\text{J}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$1.0\\times 10^{-5}\\,\\text{J}$"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q4",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q4",
+    "questionSort": 4,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "The SI unit for electric potential energy is equivalent to:",
+    "options": [
+      "($\\text{N}\\cdot\\text{m}^2$, $\\text{V}\\cdot\\text{C}$, $\\text{N/m}$, $\\text{C}\\cdot\\text{m}^2$, none)"
+    ],
+    "answer": "V·C.",
+    "explanation": "**الحل:** $U = q V$ فالوحدة هي $\\text{V}\\cdot\\text{C}$ (تكافئ الجول).",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 35,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q4",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$\\text{N}\\cdot\\text{m}^2$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$\\text{V}\\cdot\\text{C}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$\\text{N/m}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$\\text{C}\\cdot\\text{m}^2$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "none"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q5",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q5",
+    "questionSort": 5,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "Three point charges, $q_1 = 2.0\\,\\mu\\text{C}$, $q_2 = 2.0\\,\\mu\\text{C}$, and $q_3 = -1.0\\,\\mu\\text{C}$, are located at the vertices of an equilateral triangle of side length $30\\,\\text{cm}$. What is the potential energy of this arrangement?",
+    "options": [
+      "($0.24\\,\\text{J}$, $0.12\\,\\text{J}$, $-0.24\\,\\text{J}$, $-0.12\\,\\text{J}$, $0$)"
+    ],
+    "answer": "0",
+    "explanation": "**الحل:** $q_1 q_2 + q_1 q_3 + q_2 q_3 = (2)(2) + (2)(-1) + (2)(-1) = 4 - 2 - 2 = 0 \\implies U = 0$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 35,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q5",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$0.24\\,\\text{J}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$0.12\\,\\text{J}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$-0.24\\,\\text{J}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$-0.12\\,\\text{J}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$0$"
+      }
+    ],
+    "correctChoiceKey": "E",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q6",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q6",
+    "questionSort": 6,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "Three point charges, $q_1$, $q_2$, and $q_3$, are located at the vertices of an equilateral triangle. If $q_1 = q_2$, what value must $q_3$ have so that the total potential energy of the arrangement is zero?",
+    "options": [
+      "($q_1$, $0.5q_1$, $-0.5q_1$, $(q_1+q_2)/2$, no value)"
+    ],
+    "answer": "$-0.5\\,q_1$",
+    "explanation": "**الحل:** $q_1^2 + 2 q_1 q_3 = 0 \\implies q_3 = -0.5 q_1$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 35,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q6",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$q_1$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$0.5q_1$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$-0.5q_1$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$(q_1+q_2)/2$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "no value"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q7",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q7",
+    "questionSort": 7,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "The unit of electric potential, the volt, is equal to a:",
+    "options": [
+      "($\\text{C}\\cdot\\text{N}$, $\\text{C}^2\\cdot\\text{N/s}$, $\\text{J}^2/\\text{C}$, $\\text{J/C}$, $\\text{J/C}^2$)"
+    ],
+    "answer": "J/C.",
+    "explanation": "**الحل:** $V = U/q \\implies \\text{J/C}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 36,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q7",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$\\text{C}\\cdot\\text{N}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$\\text{C}^2\\cdot\\text{N/s}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$\\text{J}^2/\\text{C}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$\\text{J/C}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$\\text{J/C}^2$"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q8",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q8",
+    "questionSort": 8,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "A $2.5\\text{-mC}$ charge is on the y-axis at $y = 3.0\\,\\text{m}$, and a $6.3\\text{-mC}$ charge is on the x-axis at $x = 3.0\\,\\text{m}$. What is the direction of the electric potential at the origin?",
+    "options": [
+      "($22.0^\\circ$, $168^\\circ$, $292^\\circ$, $332^\\circ$, potential has no direction)"
+    ],
+    "answer": "potential has no direction",
+    "explanation": "**الحل:** الجهد كمية قياسية (Scalar) وليس له اتجاه.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 36,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q8",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$22.0^\\circ$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$168^\\circ$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$292^\\circ$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$332^\\circ$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "potential has no direction"
+      }
+    ],
+    "correctChoiceKey": "E",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q9",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q9",
+    "questionSort": 9,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "A $3.6\\,\\mu\\text{C}$ charge is moved from a position where its electric potential energy is $7.2\\,\\text{mJ}$ to a position where its potential energy is $1.8\\,\\text{mJ}$. What is the potential at the first position?",
+    "options": [
+      "($1500\\,\\text{V}$, $2000\\,\\text{V}$, $-2000\\,\\text{V}$, $3500\\,\\text{V}$, $-1500\\,\\text{V}$)"
+    ],
+    "answer": "2000 V",
+    "explanation": "**الحل:** $V_1 = \\frac{U_1}{q} = \\frac{7.2 \\times 10^{-3}}{3.6 \\times 10^{-6}} = 2000\\,\\text{V}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 36,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q9",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$1500\\,\\text{V}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$2000\\,\\text{V}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$-2000\\,\\text{V}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$3500\\,\\text{V}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$-1500\\,\\text{V}$"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q10",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q10",
+    "questionSort": 10,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "What is the potential at a distance of $0.0529\\,\\text{nm}$ from a proton?",
+    "options": [
+      "($13.6\\,\\text{V}$, $-13.6\\,\\text{V}$, $27.2\\,\\text{V}$, $-27.2\\,\\text{V}$, $9.11\\,\\text{pC}$)"
+    ],
+    "answer": "27.2 V",
+    "explanation": "**الحل:** $V = \\frac{(8.99 \\times 10^9)(1.60 \\times 10^{-19})}{0.0529 \\times 10^{-9}} \\approx 27.2\\,\\text{V}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 36,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q10",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$13.6\\,\\text{V}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$-13.6\\,\\text{V}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$27.2\\,\\text{V}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$-27.2\\,\\text{V}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$9.11\\,\\text{pC}$"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q11",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q11",
+    "questionSort": 11,
+    "lecture": 4,
+    "lectureSlug": "04-electric-potential",
+    "questionText": "How much charge is on a conducting sphere of diameter $20\\,\\mu\\text{m}$ if its surface potential is $50\\,\\text{mV}$?",
+    "options": [
+      "($50 \\times 10^{-19}\\,\\text{C}$, $56 \\times 10^{-18}\\,\\text{C}$, $14 \\times 10^{-17}\\,\\text{C}$, $32 \\times 10^{-16}\\,\\text{C}$, $1.6 \\times 10^{-19}\\,\\text{C}$)"
+    ],
+    "answer": "56 × 10⁻¹⁸ C",
+    "explanation": "**الحل:** $r = 10\\,\\mu\\text{m} = 10 \\times 10^{-6}\\,\\text{m}$، $q = \\frac{V r}{k} = \\frac{(50 \\times 10^{-3})(10 \\times 10^{-6})}{8.99 \\times 10^9} \\approx 5.56 \\times 10^{-17}\\,\\text{C} = 56 \\times 10^{-18}\\,\\text{C}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 36,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q11",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$50 \\times 10^{-19}\\,\\text{C}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$56 \\times 10^{-18}\\,\\text{C}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$14 \\times 10^{-17}\\,\\text{C}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$32 \\times 10^{-16}\\,\\text{C}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$1.6 \\times 10^{-19}\\,\\text{C}$"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q12",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q12",
+    "questionSort": 12,
+    "lecture": 5,
+    "lectureSlug": "05-capacitance-dielectrics",
+    "questionText": "An air-filled parallel plate capacitor has plates of area $100\\,\\text{cm}^2$ and separation $0.25\\,\\text{mm}$. What is its capacitance?",
+    "options": [
+      "($40\\,\\text{nF}$, $0.35\\,\\text{nF}$, $4.4\\,\\mu\\text{F}$, $88\\,\\text{pF}$, $88\\,\\mu\\text{F}$)"
+    ],
+    "answer": "0.35 nF",
+    "explanation": "**الحل:** $C = \\frac{(8.854 \\times 10^{-12})(100 \\times 10^{-4})}{0.25 \\times 10^{-3}} = 3.54 \\times 10^{-10}\\,\\text{F} \\approx 0.35\\,\\text{nF}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 41,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q12",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$40\\,\\text{nF}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$0.35\\,\\text{nF}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$4.4\\,\\mu\\text{F}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$88\\,\\text{pF}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$88\\,\\mu\\text{F}$"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q13",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q13",
+    "questionSort": 13,
+    "lecture": 5,
+    "lectureSlug": "05-capacitance-dielectrics",
+    "questionText": "A parallel plate capacitor has a paper dielectric having dielectric strength $8.0\\,\\text{kV/mm}$ and dielectric constant $3.0$. The plate area is $3000\\,\\text{cm}^2$ and the plate separation is $0.50\\,\\text{mm}$. What is the capacitance?",
+    "options": [
+      "($16\\,\\text{nF}$, $4.2\\,\\text{nF}$, $5.3\\,\\text{nF}$, $1.6\\,\\text{nF}$, $4.2\\,\\text{pF}$)"
+    ],
+    "answer": "16 nF",
+    "explanation": "**الحل:** $C = \\frac{\\kappa \\varepsilon_0 A}{d} = \\frac{3.0 \\times (8.854 \\times 10^{-12}) \\times 0.30}{0.50 \\times 10^{-3}} \\approx 1.59 \\times 10^{-8}\\,\\text{F} \\approx 16\\,\\text{nF}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 42,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q13",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$16\\,\\text{nF}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$4.2\\,\\text{nF}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$5.3\\,\\text{nF}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$1.6\\,\\text{nF}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$4.2\\,\\text{pF}$"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q14",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q14",
+    "questionSort": 14,
+    "lecture": 5,
+    "lectureSlug": "05-capacitance-dielectrics",
+    "questionText": "The unit $\\text{F}$, the farad, is equal to which of the following?",
+    "options": [
+      "($\\text{V/m}$, $\\text{V/C}$, $\\text{V}^2/\\text{C}$, $\\text{C/V}$, $\\text{C/V}^2$)"
+    ],
+    "answer": "C/V",
+    "explanation": "**الحل:** من $C = Q/\\Delta V \\implies 1\\,\\text{F} = 1\\,\\text{C/V}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 42,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q14",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$\\text{V/m}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$\\text{V/C}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$\\text{V}^2/\\text{C}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$\\text{C/V}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$\\text{C/V}^2$"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q15",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q15",
+    "questionSort": 15,
+    "lecture": 5,
+    "lectureSlug": "05-capacitance-dielectrics",
+    "questionText": "A parallel plate capacitor has a paper dielectric having dielectric strength $8.00\\,\\text{kV/mm}$ and dielectric constant $3.00$. The plate area is $3000\\,\\text{cm}^2$ and the plate separation is $0.500\\,\\text{mm}$. If $10.0\\,\\text{V}$ are applied to this capacitor, what is the charge on the capacitor?",
+    "options": [
+      "($50.0\\,\\mu\\text{C}$, $42.0\\,\\text{nC}$, $159\\,\\text{nC}$, $16.0\\,\\text{nC}$, $42.0\\,\\mu\\text{C}$)"
+    ],
+    "answer": "159 nC",
+    "explanation": "**الحل:** من السؤال 13، $C = 15.94\\,\\text{nF}$، إذن $Q = C \\Delta V = (15.94\\,\\text{nF})(10.0\\,\\text{V}) \\approx 159\\,\\text{nC}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 42,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q15",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$50.0\\,\\mu\\text{C}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$42.0\\,\\text{nC}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$159\\,\\text{nC}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$16.0\\,\\text{nC}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$42.0\\,\\mu\\text{C}$"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q16",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q16",
+    "questionSort": 16,
+    "lecture": 5,
+    "lectureSlug": "05-capacitance-dielectrics",
+    "questionText": "If the area of the plates of a parallel plate capacitor is tripled and the plate separation is halved, by what factor does the capacitance change?",
+    "options": [
+      "(triples, doubles, increases by a factor of 6, increases 1.5 times, decreases to 2/3)"
+    ],
+    "answer": "It increases by a factor of 6.",
+    "explanation": "**الحل:** $C' = \\frac{\\varepsilon_0 (3A)}{d/2} = 6 C$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 42,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q16",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "triples"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "doubles"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "increases by a factor of 6"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "increases 1.5 times"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "decreases to 2/3"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q17",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q17",
+    "questionSort": 17,
+    "lecture": 5,
+    "lectureSlug": "05-capacitance-dielectrics",
+    "questionText": "If the plate area, plate separation, and dielectric constant all are doubled for a parallel plate capacitor, what happens to the capacitance?",
+    "options": [
+      "(stays same, doubles, quadruples, halves, quarters)"
+    ],
+    "answer": "It doubles.",
+    "explanation": "**الحل:** $C' = \\frac{(2\\kappa)\\varepsilon_0 (2A)}{2d} = 2 C$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 42,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q17",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "stays same"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "doubles"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "quadruples"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "halves"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "quarters"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q18",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q18",
+    "questionSort": 18,
+    "lecture": 5,
+    "lectureSlug": "05-capacitance-dielectrics",
+    "questionText": "If the potential difference across the plates of a capacitor is doubled, what happens to the energy stored?",
+    "options": [
+      "(stays same, doubles, quadruples, halves, increases by 1.414)"
+    ],
+    "answer": "It quadruples.",
+    "explanation": "**الحل:** $U = \\frac{1}{2}C(\\Delta V)^2 \\implies U' = \\frac{1}{2}C(2\\Delta V)^2 = 4 U$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 42,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q18",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "stays same"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "doubles"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "quadruples"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "halves"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "increases by 1.414"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q19",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q19",
+    "questionSort": 19,
+    "lecture": 5,
+    "lectureSlug": "05-capacitance-dielectrics",
+    "questionText": "A $22\\,\\mu\\text{F}$ capacitor is charged to $100\\,\\text{V}$. What is the energy stored in the capacitor?",
+    "options": [
+      "($0.22\\,\\text{J}$, $0.11\\,\\text{J}$, $22\\,\\text{J}$, $11\\,\\text{J}$, $44\\,\\text{mJ}$)"
+    ],
+    "answer": "0.11 J",
+    "explanation": "**الحل:** $U = \\frac{1}{2}C V^2 = \\frac{1}{2}(22 \\times 10^{-6})(100)^2 = 0.11\\,\\text{J}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "mcq",
+    "pdfPage": 43,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q19",
+    "assignmentSlug": "assignment-4",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$0.22\\,\\text{J}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$0.11\\,\\text{J}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$22\\,\\text{J}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$11\\,\\text{J}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$44\\,\\text{mJ}$"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-4-q20",
+    "assignment": "Assignment 4",
+    "assignmentSort": 40,
+    "questionNumber": "Q20",
+    "questionSort": 20,
+    "lecture": 5,
+    "lectureSlug": "05-capacitance-dielectrics",
+    "questionText": "To store $80\\,\\text{mJ}$ of energy in a $100\\,\\mu\\text{F}$ capacitor, what voltage is necessary?",
+    "options": [],
+    "answer": "40 V",
+    "explanation": "**الحل:** $V = \\sqrt{\\frac{2U}{C}} = \\sqrt{\\frac{2(80 \\times 10^{-3})}{100 \\times 10^{-6}}} = \\sqrt{1600} = 40\\,\\text{V}$.",
+    "status": "official",
+    "statusLabelAr": "مفتاح إجابة رسمي",
+    "statusLabelEn": "Official Key",
+    "questionType": "numerical",
+    "pdfPage": 43,
+    "duplicateOf": null,
+    "sourceNote": null,
+    "legacyId": "q-assignment4-q20",
+    "assignmentSlug": "assignment-4",
+    "choices": [],
+    "numericalFields": [
+      {
+        "id": "voltage",
+        "label": "الجهد المطلوب ($\\Delta V$)",
+        "unit": "V",
+        "expected": 40,
+        "relativeTolerance": 0.02,
+        "absoluteTolerance": 0.5,
+        "precisionNote": "القيمة الدقيقة من $U = \\frac{1}{2}C(\\Delta V)^2$ هي $40\\,\\text{V}$ (بمعنويين، يُقبل هامش $\\pm 2\\%$ وصيغ مثل `40` أو `4e1` أو `40.0`)."
+      }
+    ],
+    "missingSourceReason": null
+  },
+  {
+    "id": "lecture-7-hw1",
+    "assignment": "Lecture 7 Homework",
+    "assignmentSort": 45,
+    "questionNumber": "HW1",
+    "questionSort": 1,
+    "lecture": 7,
+    "lectureSlug": "07-kirchhoffs-rules",
+    "questionText": "The ammeter in the middle branch (with $5.00\\,\\Omega$) reads $2.00\\,\\text{A}$ to the right. Top branch has $7.00\\,\\Omega$ and $15.0\\,\\text{V}$ ($I_1$ enters left junction), bottom branch has $2.00\\,\\Omega$ and $\\mathcal{E}$ ($I_2$ enters left junction). Find (a) $I_1$, (b) $I_2$, and (c) $\\mathcal{E}$.",
+    "options": [],
+    "answer": "$I_1 = 0.714\\,\\text{A}$، $I_2 = 1.29\\,\\text{A}$، $\\mathcal{E} = 12.6\\,\\text{V}$.",
+    "explanation": "* **Question:** The ammeter in the middle branch (with $5.00\\,\\Omega$) reads $2.00\\,\\text{A}$ to the right. Top branch has $7.00\\,\\Omega$ and $15.0\\,\\text{V}$ ($I_1$ enters left junction), bottom branch has $2.00\\,\\Omega$ and $\\mathcal{E}$ ($I_2$ enters left junction). Find (a) $I_1$, (b) $I_2$, and (c) $\\mathcal{E}$.\n* **Given:** $I_{\\text{mid}} = 2.00\\,\\text{A}$، $R_{\\text{mid}} = 5.00\\,\\Omega$، $R_1 = 7.00\\,\\Omega$، $\\mathcal{E}_1 = 15.0\\,\\text{V}$، $R_2 = 2.00\\,\\Omega$.\n* **Required:** $I_1, I_2, \\mathcal{E}$.\n* **Law & Calculations:**\n  1. من قاعدة الوصلة عند اليسار: $I_1 + I_2 = 2.00\\,\\text{A}$.\n  2. من الحلقة العلوية (مع التيار في الفرع الأوسط والأعلى):\n\n$$-5.00(2.00) + 15.0 - 7.00 I_1 = 0 \\implies 5.00 = 7.00 I_1 \\implies I_1 = 0.714\\,\\text{A}$$\n\n  3. إذن $I_2 = 2.00 - 0.714 = 1.29\\,\\text{A}$.\n  4. من الحلقة السفلية:\n\n$$-5.00(2.00) + \\mathcal{E} - 2.00(1.286) = 0 \\implies \\mathcal{E} = 10.0 + 2.57 = 12.6\\,\\text{V}$$\n\n* **Final Answer:** $I_1 = 0.714\\,\\text{A}$، $I_2 = 1.29\\,\\text{A}$، $\\mathcal{E} = 12.6\\,\\text{V}$.",
+    "status": "hw",
+    "statusLabelAr": "واجب محاضرة محلول",
+    "statusLabelEn": "Lecture Homework",
+    "questionType": "numerical",
+    "pdfPage": 54,
+    "duplicateOf": null,
+    "sourceNote": "مسألة واجب محاضرة من المحاضرة السابعة (قواعد كيرشوف) وليست ضمن الواجبات المرقمة.",
+    "legacyId": "q-l7-hw1",
+    "assignmentSlug": "lecture-7-homework",
+    "choices": [],
+    "figureHooks": [
+      "L7_HW1"
+    ],
+    "numericalFields": [
+      {
+        "id": "i1",
+        "label": "(a) التيار $I_1$",
+        "unit": "A",
+        "expected": 0.714,
+        "relativeTolerance": 0.025,
+        "absoluteTolerance": 0.015,
+        "precisionNote": "القيمة المضبوطة $5/7 \\approx 0.714\\,\\text{A}$ (3 أرقام معنوية، هامش $\\pm 2.5\\%$)."
+      },
+      {
+        "id": "i2",
+        "label": "(b) التيار $I_2$",
+        "unit": "A",
+        "expected": 1.29,
+        "relativeTolerance": 0.025,
+        "absoluteTolerance": 0.02,
+        "precisionNote": "القيمة المضبوطة $9/7 \\approx 1.286 \\approx 1.29\\,\\text{A}$ (3 أرقام معنوية)."
+      },
+      {
+        "id": "emf",
+        "label": "(c) القوة الدافعة $\\mathcal{E}$",
+        "unit": "V",
+        "expected": 12.6,
+        "relativeTolerance": 0.025,
+        "absoluteTolerance": 0.15,
+        "precisionNote": "القيمة المضبوطة $10 + 18/7 \\approx 12.57 \\approx 12.6\\,\\text{V}$ (3 أرقام معنوية)."
+      }
+    ],
+    "missingSourceReason": null
+  },
+  {
+    "id": "lecture-7-hw2",
+    "assignment": "Lecture 7 Homework",
+    "assignmentSort": 45,
+    "questionNumber": "HW2",
+    "questionSort": 2,
+    "lecture": 7,
+    "lectureSlug": "07-kirchhoffs-rules",
+    "questionText": "Find (a) the current in each resistor and (b) the power delivered to each resistor in a circuit with top branch ($24.0\\,\\text{V}$, $28.0\\,\\Omega$, $I_1$ right), middle branch ($12.0\\,\\text{V}$, $12.0\\,\\Omega$, $I_2$ right), and bottom branch ($16.0\\,\\Omega$, $I_3$ returning left).",
+    "options": [],
+    "answer": "$I_1 = 0.492\\,\\text{A},\\; I_2 = 0.148\\,\\text{A},\\; I_3 = 0.639\\,\\text{A}$; $P = 6.77,\\, 0.26,\\, 6.54\\,\\text{W}$",
+    "explanation": "* **Question:** Find (a) the current in each resistor and (b) the power delivered to each resistor in a circuit with top branch ($24.0\\,\\text{V}$, $28.0\\,\\Omega$, $I_1$ right), middle branch ($12.0\\,\\text{V}$, $12.0\\,\\Omega$, $I_2$ right), and bottom branch ($16.0\\,\\Omega$, $I_3$ returning left).\n* **Given:** $\\mathcal{E}_1 = 24.0\\,\\text{V}$، $R_1 = 28.0\\,\\Omega$، $\\mathcal{E}_2 = 12.0\\,\\text{V}$، $R_2 = 12.0\\,\\Omega$، $R_3 = 16.0\\,\\Omega$.\n* **Required:** $I_1, I_2, I_3$ والقدرة لكل مقاومة.\n* **Law & Calculations:**\n  1. الوصلة: $I_3 = I_1 + I_2$.\n  2. الحلقة العلوية: $24.0 - 28.0 I_1 + 12.0 I_2 - 12.0 = 0 \\implies 7 I_1 - 3 I_2 = 3$.\n  3. الحلقة السفلية: $12.0 - 12.0 I_2 - 16.0(I_1 + I_2) = 0 \\implies 4 I_1 + 7 I_2 = 3$.\n  4. بحل المعادلتين آنياً: $I_1 = \\frac{30}{61} \\approx 0.492\\,\\text{A}$، $I_2 = \\frac{9}{61} \\approx 0.148\\,\\text{A}$، $I_3 = \\frac{39}{61} \\approx 0.639\\,\\text{A}$.\n  5. القدرة ($P = I^2 R$): $P_{28} = (0.492)^2(28.0) = 6.77\\,\\text{W}$، $P_{12} = (0.148)^2(12.0) = 0.26\\,\\text{W}$، $P_{16} = (0.639)^2(16.0) = 6.54\\,\\text{W}$.\n* **Final Answer:** $I_1 = 0.492\\,\\text{A}$، $I_2 = 0.148\\,\\text{A}$، $I_3 = 0.639\\,\\text{A}$؛ والقدرات $6.77\\,\\text{W}$ و$0.26\\,\\text{W}$ و$6.54\\,\\text{W}$.\n\n---",
+    "status": "hw",
+    "statusLabelAr": "واجب محاضرة محلول",
+    "statusLabelEn": "Lecture Homework",
+    "questionType": "numerical",
+    "pdfPage": 55,
+    "duplicateOf": null,
+    "sourceNote": "مسألة واجب محاضرة من المحاضرة السابعة (قواعد كيرشوف) وليست ضمن الواجبات المرقمة.",
+    "legacyId": "q-l7-hw2",
+    "assignmentSlug": "lecture-7-homework",
+    "choices": [],
+    "figureHooks": [
+      "L7_HW2"
+    ],
+    "numericalFields": [
+      {
+        "id": "i1",
+        "label": "(a) التيار $I_1$ (في $28.0\\,\\Omega$)",
+        "unit": "A",
+        "expected": 0.492,
+        "relativeTolerance": 0.025,
+        "absoluteTolerance": 0.01,
+        "precisionNote": "$I_1 = 30/61 \\approx 0.492\\,\\text{A}$."
+      },
+      {
+        "id": "i2",
+        "label": "(a) التيار $I_2$ (في $12.0\\,\\Omega$)",
+        "unit": "A",
+        "expected": 0.148,
+        "relativeTolerance": 0.03,
+        "absoluteTolerance": 0.008,
+        "precisionNote": "$I_2 = 9/61 \\approx 0.148\\,\\text{A}$."
+      },
+      {
+        "id": "i3",
+        "label": "(a) التيار $I_3$ (في $16.0\\,\\Omega$)",
+        "unit": "A",
+        "expected": 0.639,
+        "relativeTolerance": 0.025,
+        "absoluteTolerance": 0.015,
+        "precisionNote": "$I_3 = 39/61 \\approx 0.639\\,\\text{A}$."
+      },
+      {
+        "id": "p28",
+        "label": "(b) القدرة $P_{28}$",
+        "unit": "W",
+        "expected": 6.77,
+        "relativeTolerance": 0.03,
+        "absoluteTolerance": 0.1,
+        "precisionNote": "$P_{28} = I_1^2(28.0) \\approx 6.77\\,\\text{W}$."
+      },
+      {
+        "id": "p12",
+        "label": "(b) القدرة $P_{12}$",
+        "unit": "W",
+        "expected": 0.26,
+        "relativeTolerance": 0.05,
+        "absoluteTolerance": 0.02,
+        "precisionNote": "$P_{12} = I_2^2(12.0) \\approx 0.26\\,\\text{W}$."
+      },
+      {
+        "id": "p16",
+        "label": "(b) القدرة $P_{16}$",
+        "unit": "W",
+        "expected": 6.54,
+        "relativeTolerance": 0.03,
+        "absoluteTolerance": 0.1,
+        "precisionNote": "$P_{16} = I_3^2(16.0) \\approx 6.54\\,\\text{W}$."
+      }
+    ],
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q1",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q1",
+    "questionSort": 1,
+    "lecture": 6,
+    "lectureSlug": "06-current-resistance-dc-circuits",
+    "questionText": "If $64$ coulombs flow along a wire in $4.0$ seconds, what is the average current?",
+    "options": [
+      "(A. $64\\,\\text{A}$, B. $16\\,\\text{A}$, C. $32\\,\\text{A}$, D. $4.0\\,\\text{A}$, E. none)"
+    ],
+    "answer": "B) 16 A",
+    "explanation": "**الحل:** $I_{\\text{avg}} = \\frac{\\Delta Q}{\\Delta t} = \\frac{64}{4.0} = 16\\,\\text{A}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 49,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q1",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$64\\,\\text{A}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$16\\,\\text{A}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$32\\,\\text{A}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$4.0\\,\\text{A}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "none"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q2",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q2",
+    "questionSort": 2,
+    "lecture": 6,
+    "lectureSlug": "06-current-resistance-dc-circuits",
+    "questionText": "An ampere, $\\text{A}$, is equivalent to a:",
+    "options": [
+      "(A. $\\text{V}\\cdot\\text{C}$, B. $\\text{N/V}$, C. $\\text{V/m}$, D. $\\text{C/s}$, E. $\\text{C}\\cdot\\text{s}$)"
+    ],
+    "answer": "D) C/s.",
+    "explanation": "**الحل:** من $I = \\Delta Q/\\Delta t \\implies 1\\,\\text{A} = 1\\,\\text{C/s}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 49,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q2",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$\\text{V}\\cdot\\text{C}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$\\text{N/V}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$\\text{V/m}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$\\text{C/s}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$\\text{C}\\cdot\\text{s}$"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q3",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q3",
+    "questionSort": 3,
+    "lecture": 6,
+    "lectureSlug": "06-current-resistance-dc-circuits",
+    "questionText": "When current flows through a wire:",
+    "options": [
+      "(A. protons move in direction of current, B. electrons move in direction of current, C. both move in direction of current, D. electrons are moving opposite the direction of the current, E. protons move opposite)"
+    ],
+    "answer": "D) electrons are moving opposite the direction of the current.",
+    "explanation": "**الحل:** الإلكترونات السالبة تتحرك عكس اتجاه التيار الاصطلاحي.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 49,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q3",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "protons move in direction of current"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "electrons move in direction of current"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "both move in direction of current"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "electrons are moving opposite the direction of the current"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "protons move opposite"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q4",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q4",
+    "questionSort": 4,
+    "lecture": 6,
+    "lectureSlug": "06-current-resistance-dc-circuits",
+    "questionText": "An ohm is equivalent to which of the following?",
+    "options": [
+      "(A. volt/ampere, B. ampere/coulomb, C. ampere·coulomb, D. coulomb/volt, E. volt/meter)"
+    ],
+    "answer": "A) volt/ampere",
+    "explanation": "**الحل:** من قانون أوم $R = \\Delta V / I \\implies 1\\,\\Omega = 1\\,\\text{V/A}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 49,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q4",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "volt/ampere"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "ampere/coulomb"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "ampere·coulomb"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "coulomb/volt"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "volt/meter"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q5",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q5",
+    "questionSort": 5,
+    "lecture": 6,
+    "lectureSlug": "06-current-resistance-dc-circuits",
+    "questionText": "Aluminum has a resistivity of $2.65 \\times 10^{-8}\\,\\Omega\\cdot\\text{m}$. What is the resistance of $15\\,\\text{m}$ of aluminum wire with cross-sectional area $1.0\\,\\text{mm}^2$?",
+    "options": [
+      "(A. $0.13\\,\\Omega$, B. $1.6\\,\\Omega$, C. $56\\,\\Omega$, D. $1.3 \\times 10^2\\,\\Omega$, E. $0.40\\,\\Omega$)"
+    ],
+    "answer": "E) 0.40 Ω",
+    "explanation": "**الحل:** $A = 1.0 \\times 10^{-6}\\,\\text{m}^2$، $R = \\rho\\frac{L}{A} = \\frac{(2.65 \\times 10^{-8})(15)}{1.0 \\times 10^{-6}} \\approx 0.40\\,\\Omega$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 49,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q5",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$0.13\\,\\Omega$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$1.6\\,\\Omega$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$56\\,\\Omega$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$1.3 \\times 10^2\\,\\Omega$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$0.40\\,\\Omega$"
+      }
+    ],
+    "correctChoiceKey": "E",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q6",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q6",
+    "questionSort": 6,
+    "lecture": 6,
+    "lectureSlug": "06-current-resistance-dc-circuits",
+    "questionText": "A $12.0\\,\\text{V}$ battery is connected across a $4.00\\text{-}\\Omega$ resistor. If the current through the resistor is $2.80\\,\\text{A}$, what is the internal resistance of the battery?",
+    "options": [
+      "(A. $0.200\\,\\Omega$, B. $0.800\\,\\Omega$, C. $0.286\\,\\Omega$, D. $3.71\\,\\Omega$, E. $4.29\\,\\Omega$)"
+    ],
+    "answer": "C) 0.286 Ω",
+    "explanation": "**الحل:** $r = \\frac{\\mathcal{E}}{I} - R = \\frac{12.0}{2.80} - 4.00 = 4.286 - 4.00 = 0.286\\,\\Omega$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 50,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q6",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$0.200\\,\\Omega$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$0.800\\,\\Omega$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$0.286\\,\\Omega$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$3.71\\,\\Omega$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$4.29\\,\\Omega$"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q7",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q7",
+    "questionSort": 7,
+    "lecture": 6,
+    "lectureSlug": "06-current-resistance-dc-circuits",
+    "questionText": "Four $12\\,\\Omega$ resistors are connected together. What is the maximum resistance that can be attained with these resistors by connecting them in various ways?",
+    "options": [
+      "(A. $24\\,\\Omega$, B. $12\\,\\Omega$, C. $48\\,\\Omega$, D. $36\\,\\Omega$, E. $44\\,\\Omega$)"
+    ],
+    "answer": "C) 48 Ω",
+    "explanation": "**الحل:** أقصى مقاومة بالتوصيل على التوالي: $R_{\\max} = 4 \\times 12 = 48\\,\\Omega$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 50,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q7",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$24\\,\\Omega$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$12\\,\\Omega$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$48\\,\\Omega$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$36\\,\\Omega$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$44\\,\\Omega$"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q8",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q8",
+    "questionSort": 8,
+    "lecture": 6,
+    "lectureSlug": "06-current-resistance-dc-circuits",
+    "questionText": "Four $12\\,\\Omega$ resistors are connected together. What is the least resistance that can be attained with these resistors by connecting them in various ways?",
+    "options": [
+      "(A. $6.0\\,\\Omega$, B. $2.0\\,\\Omega$, C. $12\\,\\Omega$, D. $3.0\\,\\Omega$, E. $1.0\\,\\Omega$)"
+    ],
+    "answer": "D) 3.0 Ω",
+    "explanation": "**الحل:** أقل مقاومة بالتوصيل على التوازي: $R_{\\min} = \\frac{12}{4} = 3.0\\,\\Omega$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 50,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q8",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$6.0\\,\\Omega$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$2.0\\,\\Omega$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$12\\,\\Omega$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$3.0\\,\\Omega$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$1.0\\,\\Omega$"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q9",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q9",
+    "questionSort": 9,
+    "lecture": 6,
+    "lectureSlug": "06-current-resistance-dc-circuits",
+    "questionText": "A $6.0\\,\\Omega$ resistor and a $3.0\\,\\Omega$ resistor are connected in series to a $1.5\\,\\text{V}$ battery of negligible internal resistance. What is the current in the $3.0\\,\\Omega$ resistor?",
+    "options": [
+      "(A. $0.17\\,\\text{A}$, B. $0.75\\,\\text{A}$, C. $0.25\\,\\text{A}$, D. $0.50\\,\\text{A}$, E. $2.0\\,\\text{A}$)"
+    ],
+    "answer": "A) 0.17 A",
+    "explanation": "**الحل:** $R_{\\text{eq}} = 6.0 + 3.0 = 9.0\\,\\Omega$، $I = \\frac{1.5}{9.0} \\approx 0.17\\,\\text{A}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 50,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q9",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$0.17\\,\\text{A}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$0.75\\,\\text{A}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$0.25\\,\\text{A}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$0.50\\,\\text{A}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$2.0\\,\\text{A}$"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q10",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q10",
+    "questionSort": 10,
+    "lecture": 6,
+    "lectureSlug": "06-current-resistance-dc-circuits",
+    "questionText": "A $6.0\\,\\Omega$ resistor and a $3.0\\,\\Omega$ resistor are connected in parallel to a $1.5\\,\\text{V}$ battery of negligible internal resistance. What is the current in the $3.0\\,\\Omega$ resistor?",
+    "options": [
+      "(A. $2.0\\,\\text{A}$, B. $0.50\\,\\text{A}$, C. $0.75\\,\\text{A}$, D. $0.25\\,\\text{A}$, E. $0.17\\,\\text{A}$)"
+    ],
+    "answer": "B) 0.50 A",
+    "explanation": "**الحل:** في التوازي الجهد ثابت $1.5\\,\\text{V}$، إذن $I = \\frac{1.5}{3.0} = 0.50\\,\\text{A}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 50,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q10",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$2.0\\,\\text{A}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$0.50\\,\\text{A}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$0.75\\,\\text{A}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$0.25\\,\\text{A}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$0.17\\,\\text{A}$"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q11",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q11",
+    "questionSort": 11,
+    "lecture": 8,
+    "lectureSlug": "08-magnetism-faraday-law",
+    "questionText": "The SI unit of magnetic field is the tesla, which is equivalent to a:",
+    "options": [
+      "(A. magnon, B. $\\text{A/m}$, C. $\\text{N/(A}\\cdot\\text{m)}$, D. $\\text{N/C}$, E. None)"
+    ],
+    "answer": "C) N/(A·m).",
+    "explanation": "**الحل:** من $F = I L B \\implies B = \\frac{F}{IL} \\implies \\text{N/(A}\\cdot\\text{m)}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 60,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q11",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "magnon"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$\\text{A/m}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$\\text{N/(A}\\cdot\\text{m)}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$\\text{N/C}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "None"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q12",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q12",
+    "questionSort": 12,
+    "lecture": 8,
+    "lectureSlug": "08-magnetism-faraday-law",
+    "questionText": "The magnitude of the magnetic force on a charge depends on all of the following except for which one?",
+    "options": [
+      "(A. magnitude of $B$, B. magnitude of $v$, C. magnitude of $q$, D. the sign of the charge, E. angle between $v$ and $B$, F. perpendicular velocity component)"
+    ],
+    "answer": "D) the sign of the charge",
+    "explanation": "**الحل:** إشارة الشحنة تحدد الاتجاه فقط وليس المقدار.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 60,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q12",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "magnitude of $B$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "magnitude of $v$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "magnitude of $q$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "the sign of the charge"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "angle between $v$ and $B$"
+      },
+      {
+        "key": "F",
+        "label": "F",
+        "text": "perpendicular velocity component"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q13",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q13",
+    "questionSort": 13,
+    "lecture": 8,
+    "lectureSlug": "08-magnetism-faraday-law",
+    "questionText": "A proton is moving perpendicular to a magnetic field at $3.0 \\times 10^6\\,\\text{m/s}$ and experiences a magnetic force of magnitude $2.5 \\times 10^{-16}\\,\\text{N}$. What is the magnitude of the magnetic field?",
+    "options": [
+      "(A. $3.8 \\times 10^{-2}\\,\\text{T}$, B. $2.6 \\times 10^{-4}\\,\\text{T}$, C. $0.52\\,\\text{T}$, D. $1.9 \\times 10^{-3}\\,\\text{T}$, E. $5.2 \\times 10^{-4}\\,\\text{T}$)"
+    ],
+    "answer": "E) 5.2 × 10⁻⁴ T",
+    "explanation": "**الحل:** $B = \\frac{F}{q v} = \\frac{2.5 \\times 10^{-16}}{(1.6 \\times 10^{-19})(3.0 \\times 10^6)} \\approx 5.2 \\times 10^{-4}\\,\\text{T}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 60,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q13",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$3.8 \\times 10^{-2}\\,\\text{T}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$2.6 \\times 10^{-4}\\,\\text{T}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$0.52\\,\\text{T}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$1.9 \\times 10^{-3}\\,\\text{T}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$5.2 \\times 10^{-4}\\,\\text{T}$"
+      }
+    ],
+    "correctChoiceKey": "E",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q14",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q14",
+    "questionSort": 14,
+    "lecture": 8,
+    "lectureSlug": "08-magnetism-faraday-law",
+    "questionText": "An electron is moving at $2.5 \\times 10^6\\,\\text{m/s}$ perpendicular to a uniform $3.5\\,\\text{mT}$ magnetic field. What is the radius of its path?",
+    "options": [
+      "(A. $3.9\\,\\text{cm}$, B. $2.0\\,\\text{mm}$, C. $5.1\\,\\text{cm}$, D. $4.1\\,\\text{mm}$, E. $1.6\\,\\text{cm}$)"
+    ],
+    "answer": "D) 4.1 mm",
+    "explanation": "**الحل:** $r = \\frac{m v}{q B} = \\frac{(9.11 \\times 10^{-31})(2.5 \\times 10^6)}{(1.6 \\times 10^{-19})(3.5 \\times 10^{-3})} \\approx 4.1 \\times 10^{-3}\\,\\text{m} = 4.1\\,\\text{mm}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 61,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q14",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$3.9\\,\\text{cm}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$2.0\\,\\text{mm}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$5.1\\,\\text{cm}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$4.1\\,\\text{mm}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$1.6\\,\\text{cm}$"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q15",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q15",
+    "questionSort": 15,
+    "lecture": 8,
+    "lectureSlug": "08-magnetism-faraday-law",
+    "questionText": "An electron is moving at $3.0 \\times 10^6\\,\\text{m/s}$ perpendicular to a uniform magnetic field. If the radius of the motion is $18\\,\\text{mm}$, what is the magnitude of the magnetic field?",
+    "options": [
+      "(A. $1.6\\,\\mu\\text{T}$, B. $8.9\\,\\text{nT}$, C. $70\\,\\text{mT}$, D. $9.3\\,\\text{mT}$, E. $0.95\\,\\text{mT}$)"
+    ],
+    "answer": "E) 0.95 mT",
+    "explanation": "**الحل:** $B = \\frac{m v}{q r} = \\frac{(9.11 \\times 10^{-31})(3.0 \\times 10^6)}{(1.6 \\times 10^{-19})(18 \\times 10^{-3})} \\approx 0.95\\,\\text{mT}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 61,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q15",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$1.6\\,\\mu\\text{T}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$8.9\\,\\text{nT}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$70\\,\\text{mT}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$9.3\\,\\text{mT}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$0.95\\,\\text{mT}$"
+      }
+    ],
+    "correctChoiceKey": "E",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q16",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q16",
+    "questionSort": 16,
+    "lecture": 8,
+    "lectureSlug": "08-magnetism-faraday-law",
+    "questionText": "An electron is moving at $3.0 \\times 10^6\\,\\text{m/s}$ at an angle of $40^\\circ$ to a $0.80\\,\\text{T}$ magnetic field. What is the magnitude of the force on the electron?",
+    "options": [
+      "(A. $2.9\\times 10^{-13}\\,\\text{N}$, B. $1.2\\times 10^{-13}\\,\\text{N}$, C. $4.8\\times 10^{-13}\\,\\text{N}$, D. $3.8\\times 10^{-13}\\,\\text{N}$, E. $2.5\\times 10^{-13}\\,\\text{N}$)"
+    ],
+    "answer": "E) 2.5 × 10⁻¹³ N",
+    "explanation": "**الحل:** $F = (1.6 \\times 10^{-19})(3.0 \\times 10^6)(0.80)\\sin(40^\\circ) \\approx 2.47 \\times 10^{-13} \\approx 2.5 \\times 10^{-13}\\,\\text{N}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 61,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q16",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$2.9\\times 10^{-13}\\,\\text{N}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$1.2\\times 10^{-13}\\,\\text{N}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$4.8\\times 10^{-13}\\,\\text{N}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$3.8\\times 10^{-13}\\,\\text{N}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$2.5\\times 10^{-13}\\,\\text{N}$"
+      }
+    ],
+    "correctChoiceKey": "E",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q17",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q17",
+    "questionSort": 17,
+    "lecture": 8,
+    "lectureSlug": "08-magnetism-faraday-law",
+    "questionText": "If a charged particle is moving through a magnetic field with its velocity at an angle of $45^\\circ$ with respect to the field, what happens to the magnetic force on it if both the speed and magnetic field are doubled?",
+    "options": [
+      "(A. stays same, B. halves, C. $5.66\\times$, D. quadruples, E. doubles)"
+    ],
+    "answer": "D) It quadruples.",
+    "explanation": "**الحل:** $F' = q(2v)(2B)\\sin 45^\\circ = 4F$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 61,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q17",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "stays same"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "halves"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$5.66\\times$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "quadruples"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "doubles"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q18",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q18",
+    "questionSort": 18,
+    "lecture": 8,
+    "lectureSlug": "08-magnetism-faraday-law",
+    "questionText": "A $3.0\\,\\text{cm}$ section of a horizontal wire, carrying a $6.7\\,\\text{A}$ current from east to west, is placed in a horizontal north-to-south $0.42\\,\\text{T}$ uniform magnetic field. What is the magnitude of the force on the $3.0\\,\\text{cm}$ section of the wire?",
+    "options": [
+      "(A. $0.17\\,\\text{N}$, B. $0.084\\,\\text{N}$, C. $0.0017\\,\\text{N}$, D. $0.0025\\,\\text{N}$, E. $0.25\\,\\text{N}$)"
+    ],
+    "answer": "B) 0.084 N",
+    "explanation": "**الحل:** شرق-غرب متعامد مع شمال-جنوب ($\\theta = 90^\\circ$): $F = I L B = (6.7)(0.030)(0.42) \\approx 0.084\\,\\text{N}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 61,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q18",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$0.17\\,\\text{N}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$0.084\\,\\text{N}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$0.0017\\,\\text{N}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$0.0025\\,\\text{N}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$0.25\\,\\text{N}$"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q19",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q19",
+    "questionSort": 19,
+    "lecture": 8,
+    "lectureSlug": "08-magnetism-faraday-law",
+    "questionText": "The emf produced by an ac generator is given by $\\mathcal{E} = \\omega N B A \\sin\\omega t$. In SI units, what is the value of $\\omega$ for a frequency of $60.0\\,\\text{Hz}$?",
+    "options": [
+      "(A. $2.00\\pi\\,\\text{rad/s}$, B. $60.0\\,\\text{Hz}$, C. $377\\,\\text{Hz}$, D. $120\\,\\text{rad/s}$, E. $377\\,\\text{rad/s}$)"
+    ],
+    "answer": "E) 377 rad/s",
+    "explanation": "**الحل:** $\\omega = 2\\pi f = 2\\pi(60.0) \\approx 377\\,\\text{rad/s}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 61,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q19",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$2.00\\pi\\,\\text{rad/s}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$60.0\\,\\text{Hz}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$377\\,\\text{Hz}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$120\\,\\text{rad/s}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$377\\,\\text{rad/s}$"
+      }
+    ],
+    "correctChoiceKey": "E",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q20",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q20",
+    "questionSort": 20,
+    "lecture": 8,
+    "lectureSlug": "08-magnetism-faraday-law",
+    "questionText": "The SI unit $\\text{H}$ (the henry) is equal to a:",
+    "options": [
+      "(A. $\\text{V}\\cdot\\text{s}$, B. $\\text{V/m}$, C. $\\text{V}\\cdot\\text{s/A}$, D. $\\text{V}\\cdot\\text{A/s}$, E. $\\text{V/A}$)"
+    ],
+    "answer": "C) V·s/A.",
+    "explanation": "**الحل:** من $\\mathcal{E}_L = -L\\frac{dI}{dt} \\implies 1\\,\\text{H} = 1\\,\\text{V}\\cdot\\text{s/A}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 62,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q20",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$\\text{V}\\cdot\\text{s}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$\\text{V/m}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$\\text{V}\\cdot\\text{s/A}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$\\text{V}\\cdot\\text{A/s}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$\\text{V/A}$"
+      }
+    ],
+    "correctChoiceKey": "C",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q21",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q21",
+    "questionSort": 21,
+    "lecture": 8,
+    "lectureSlug": "08-magnetism-faraday-law",
+    "questionText": "Faraday's law of induction states that the emf induced in a rectangular loop of wire is proportional to:",
+    "options": [
+      "(A. the rate of change of the magnetic flux, B. flux density $\\times$ area, C. magnetic flux, D. current/time)"
+    ],
+    "answer": "A) the rate of change of the magnetic flux.",
+    "explanation": "**الحل:** $\\mathcal{E} = -d\\Phi_B/dt$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 62,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q21",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "the rate of change of the magnetic flux"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "flux density $\\times$ area"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "magnetic flux"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "current/time"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q22",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q22",
+    "questionSort": 22,
+    "lecture": 8,
+    "lectureSlug": "08-magnetism-faraday-law",
+    "questionText": "A $20$ turn coil of area $10\\,\\text{cm}^2$ is placed in a magnetic field so that the normal to the coil's area is in the same direction as the field. If the field has a value of $0.25\\,\\text{T}$, what is the total flux through the coil?",
+    "options": [
+      "(A. $5.0\\times 10^{-3}\\,\\text{T}\\cdot\\text{m}^2$, B. $25\\times 10^{-5}\\,\\text{T}\\cdot\\text{m}^2$, C. $50\\,\\text{T}\\cdot\\text{m}^2$, D. $25\\,\\text{T}\\cdot\\text{m}^2$, E. $0.0$)"
+    ],
+    "answer": "A) 5.0 × 10⁻³ T·m²",
+    "explanation": "**الحل:** $\\Phi_{\\text{total}} = N B A \\cos 0^\\circ = 20 \\times 0.25 \\times (10 \\times 10^{-4}) = 5.0 \\times 10^{-3}\\,\\text{T}\\cdot\\text{m}^2$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 62,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q22",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$5.0\\times 10^{-3}\\,\\text{T}\\cdot\\text{m}^2$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$25\\times 10^{-5}\\,\\text{T}\\cdot\\text{m}^2$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$50\\,\\text{T}\\cdot\\text{m}^2$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$25\\,\\text{T}\\cdot\\text{m}^2$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$0.0$"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q23",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q23",
+    "questionSort": 23,
+    "lecture": 8,
+    "lectureSlug": "08-magnetism-faraday-law",
+    "questionText": "A $33\\,\\text{mH}$ inductor has a current going through it that is increasing at a rate of $2.3\\,\\text{A/s}$. What is the magnitude of the induced emf in this coil?",
+    "options": [
+      "(A. $2.5\\,\\text{V}$, B. $95\\,\\text{mV}$, C. $33\\,\\text{mV}$, D. $13\\,\\text{mV}$, E. $76\\,\\text{mV}$)"
+    ],
+    "answer": "E) 76 mV",
+    "explanation": "**الحل:** $|\\mathcal{E}| = L \\frac{dI}{dt} = (33 \\times 10^{-3})(2.3) = 0.0759\\,\\text{V} \\approx 76\\,\\text{mV}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 62,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q23",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$2.5\\,\\text{V}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$95\\,\\text{mV}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$33\\,\\text{mV}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$13\\,\\text{mV}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$76\\,\\text{mV}$"
+      }
+    ],
+    "correctChoiceKey": "E",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q24",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q24",
+    "questionSort": 24,
+    "lecture": 8,
+    "lectureSlug": "08-magnetism-faraday-law",
+    "questionText": "A generator is designed to produce a maximum emf of $170\\,\\text{V}$ while rotating at $3200\\,\\text{rpm}$. The $1531$ coils of the generator are circular with diameter $7.5\\,\\text{cm}$. What is the necessary magnetic field for the generator?",
+    "options": [
+      "(A. $0.30\\,\\text{T}$, B. $0.24\\,\\text{T}$, C. $0.0079\\,\\text{T}$, D. $0.075\\,\\text{T}$)"
+    ],
+    "answer": "D) 0.075 T",
+    "explanation": "**الحل:** $r = 0.0375\\,\\text{m} \\implies A = \\pi(0.0375)^2 = 4.418 \\times 10^{-3}\\,\\text{m}^2$، $\\omega = \\frac{3200 \\times 2\\pi}{60} = 335.1\\,\\text{rad/s}$.\n$$B = \\frac{\\mathcal{E}_{\\max}}{N A \\omega} = \\frac{170}{1531 \\times 4.418 \\times 10^{-3} \\times 335.1} \\approx 0.075\\,\\text{T}$$",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 62,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q24",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$0.30\\,\\text{T}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$0.24\\,\\text{T}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$0.0079\\,\\text{T}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$0.075\\,\\text{T}$"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q25",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q25",
+    "questionSort": 25,
+    "lecture": 9,
+    "lectureSlug": "09-alternating-current",
+    "questionText": "What is the period for a frequency of $60\\,\\text{Hz}$?",
+    "options": [
+      "(1. $120\\,\\text{s}$, 2. $60\\,\\text{s}$, 3. $(1/60)\\,\\text{s}$, 4. $(1/120)\\,\\text{s}$, 5. $(1/377)\\,\\text{s}$)"
+    ],
+    "answer": "3) (1/60) s",
+    "explanation": "**الحل (مستنتج):** الزمن الدوري هو مقلوب التردد: $T = \\frac{1}{f} = \\frac{1}{60}\\,\\text{s}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 69,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q25",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "1",
+        "label": "1",
+        "text": "$120\\,\\text{s}$"
+      },
+      {
+        "key": "2",
+        "label": "2",
+        "text": "$60\\,\\text{s}$"
+      },
+      {
+        "key": "3",
+        "label": "3",
+        "text": "$(1/60)\\,\\text{s}$"
+      },
+      {
+        "key": "4",
+        "label": "4",
+        "text": "$(1/120)\\,\\text{s}$"
+      },
+      {
+        "key": "5",
+        "label": "5",
+        "text": "$(1/377)\\,\\text{s}$"
+      }
+    ],
+    "correctChoiceKey": "3",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q26",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q26",
+    "questionSort": 26,
+    "lecture": 9,
+    "lectureSlug": "09-alternating-current",
+    "questionText": "The voltage supplied to an ac circuit is given by $v(t) = (120\\,\\text{V}) \\sin(377t)$. What is the voltage at $t = 3.00 \\times 10^{-3}\\,\\text{s}$?",
+    "options": [
+      "(A. $0.00\\,\\text{V}$, B. $2.37\\,\\text{V}$, C. $119\\,\\text{V}$, D. $109\\,\\text{V}$, E. $63.0\\,\\text{V}$)"
+    ],
+    "answer": "D) 109 V",
+    "explanation": "**الحل (مستنتج):** بالتعويض بالراديان: $377 \\times 3.00 \\times 10^{-3} = 1.131\\,\\text{rad}$، ومنه $v = 120 \\sin(1.131) = 120 \\times 0.9048 \\approx 109\\,\\text{V}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 69,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q26",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$0.00\\,\\text{V}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$2.37\\,\\text{V}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$119\\,\\text{V}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$109\\,\\text{V}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$63.0\\,\\text{V}$"
+      }
+    ],
+    "correctChoiceKey": "D",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q27",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q27",
+    "questionSort": 27,
+    "lecture": 9,
+    "lectureSlug": "09-alternating-current",
+    "questionText": "The voltage supplied to an ac circuit is given by $v(t) = (120\\,\\text{V}) \\sin(60t)$. What are the rms voltage and the frequency?",
+    "options": [
+      "(1. $85\\,\\text{V}, 9.5\\,\\text{Hz}$, 2. $120\\,\\text{V}, 60\\,\\text{Hz}$, 3. $170\\,\\text{V}, 9.5\\,\\text{Hz}$, 4. $240\\,\\text{V}, 30\\,\\text{Hz}$, 5. $120\\,\\text{V}, 380\\,\\text{Hz}$)"
+    ],
+    "answer": "1) 85 V, 9.5 Hz",
+    "explanation": "**الحل (مستنتج):** $\\Delta V_{\\max} = 120\\,\\text{V} \\implies \\Delta V_{\\text{rms}} = \\frac{120}{\\sqrt{2}} \\approx 85\\,\\text{V}$، و$\\omega = 60\\,\\text{rad/s} \\implies f = \\frac{60}{2\\pi} \\approx 9.5\\,\\text{Hz}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 70,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q27",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "1",
+        "label": "1",
+        "text": "$85\\,\\text{V}, 9.5\\,\\text{Hz}$"
+      },
+      {
+        "key": "2",
+        "label": "2",
+        "text": "$120\\,\\text{V}, 60\\,\\text{Hz}$"
+      },
+      {
+        "key": "3",
+        "label": "3",
+        "text": "$170\\,\\text{V}, 9.5\\,\\text{Hz}$"
+      },
+      {
+        "key": "4",
+        "label": "4",
+        "text": "$240\\,\\text{V}, 30\\,\\text{Hz}$"
+      },
+      {
+        "key": "5",
+        "label": "5",
+        "text": "$120\\,\\text{V}, 380\\,\\text{Hz}$"
+      }
+    ],
+    "correctChoiceKey": "1",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q28",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q28",
+    "questionSort": 28,
+    "lecture": 9,
+    "lectureSlug": "09-alternating-current",
+    "questionText": "What is the capacitive reactance of an $8.00\\,\\mu\\text{F}$ capacitor attached to $120\\,\\text{V}$ rms at $60.0\\,\\text{Hz}$?",
+    "options": [
+      "(A. $332\\,\\Omega$, B. $166\\,\\Omega$, C. $960\\,\\Omega$, D. $480\\,\\Omega$, E. $663\\,\\Omega$)"
+    ],
+    "answer": "A) 332 Ω",
+    "explanation": "**الحل (مستنتج):** $X_C = \\frac{1}{2\\pi(60.0)(8.00\\times 10^{-6})} \\approx 332\\,\\Omega$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 70,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q28",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$332\\,\\Omega$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$166\\,\\Omega$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$960\\,\\Omega$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$480\\,\\Omega$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$663\\,\\Omega$"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q29",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q29",
+    "questionSort": 29,
+    "lecture": 9,
+    "lectureSlug": "09-alternating-current",
+    "questionText": "What is the rms current for an $8.0\\,\\mu\\text{F}$ capacitor attached to a $120\\,\\text{V}$ rms $60\\,\\text{Hz}$ source?",
+    "options": [
+      "(A. $0.36\\,\\text{A}$, B. $0.18\\,\\text{A}$, C. $1.4\\,\\text{A}$, D. $2.8\\,\\text{A}$, E. $0.72\\,\\text{A}$)"
+    ],
+    "answer": "A) 0.36 A",
+    "explanation": "**الحل (مستنتج):** من السؤال السابق $X_C \\approx 331.6\\,\\Omega$، إذن $I_{\\text{rms}} = \\frac{\\Delta V_{\\text{rms}}}{X_C} = \\frac{120}{331.6} \\approx 0.36\\,\\text{A}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 70,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q29",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$0.36\\,\\text{A}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$0.18\\,\\text{A}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$1.4\\,\\text{A}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$2.8\\,\\text{A}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$0.72\\,\\text{A}$"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q30",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q30",
+    "questionSort": 30,
+    "lecture": 9,
+    "lectureSlug": "09-alternating-current",
+    "questionText": "In an ac circuit, the current in a capacitor:",
+    "options": [
+      "(1. leads the voltage by $90^\\circ$, 2. lags the voltage by $\\pi$ radians, 3. leads the voltage by $\\pi$ radians, 4. is in phase with the voltage, 5. lags the voltage by $90^\\circ$)"
+    ],
+    "answer": "1) leads the voltage by 90°.",
+    "explanation": "**الحل (مستنتج):** في المكثف يسبق التيار فرق الجهد بزاوية $90^\\circ$ ($\\pi/2$).",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 70,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q30",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "1",
+        "label": "1",
+        "text": "leads the voltage by $90^\\circ$"
+      },
+      {
+        "key": "2",
+        "label": "2",
+        "text": "lags the voltage by $\\pi$ radians"
+      },
+      {
+        "key": "3",
+        "label": "3",
+        "text": "leads the voltage by $\\pi$ radians"
+      },
+      {
+        "key": "4",
+        "label": "4",
+        "text": "is in phase with the voltage"
+      },
+      {
+        "key": "5",
+        "label": "5",
+        "text": "lags the voltage by $90^\\circ$"
+      }
+    ],
+    "correctChoiceKey": "1",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q31",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q31",
+    "questionSort": 31,
+    "lecture": 9,
+    "lectureSlug": "09-alternating-current",
+    "questionText": "At what frequency is the reactance of a $20.0\\,\\text{mH}$ inductor equal to $18.8\\,\\Omega$?",
+    "options": [
+      "(A. $150\\,\\text{Hz}$, B. $75.0\\,\\text{Hz}$, C. $1500\\,\\text{Hz}$, D. $15.0\\,\\text{Hz}$)"
+    ],
+    "answer": "A) 150 Hz",
+    "explanation": "**الحل (مستنتج):** $X_L = 2\\pi f L \\implies f = \\frac{18.8}{2\\pi(20.0 \\times 10^{-3})} \\approx 150\\,\\text{Hz}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 70,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q31",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$150\\,\\text{Hz}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$75.0\\,\\text{Hz}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$1500\\,\\text{Hz}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$15.0\\,\\text{Hz}$"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q32",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q32",
+    "questionSort": 32,
+    "lecture": 9,
+    "lectureSlug": "09-alternating-current",
+    "questionText": "What is the rms current in a $200\\,\\text{mH}$ inductor attached to a $120\\,\\text{V}$ rms, $60.0\\,\\text{Hz}$ source?",
+    "options": [
+      "(A. $1.00\\,\\text{A}$, B. $600\\,\\text{A}$, C. $12.0\\,\\text{A}$, D. $100\\,\\text{A}$, E. $1.59\\,\\text{A}$)"
+    ],
+    "answer": "E) 1.59 A",
+    "explanation": "**الحل (مستنتج):** $X_L = 2\\pi(60.0)(0.200) = 75.4\\,\\Omega \\implies I_{\\text{rms}} = \\frac{120}{75.4} \\approx 1.59\\,\\text{A}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 70,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q32",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$1.00\\,\\text{A}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$600\\,\\text{A}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$12.0\\,\\text{A}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$100\\,\\text{A}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$1.59\\,\\text{A}$"
+      }
+    ],
+    "correctChoiceKey": "E",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q33",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q33",
+    "questionSort": 33,
+    "lecture": 9,
+    "lectureSlug": "09-alternating-current",
+    "questionText": "A series RLC ac circuit has a capacitive reactance of $55\\,\\Omega$, an inductive reactance of $25\\,\\Omega$, and a resistance of $40\\,\\Omega$. What is the impedance of this circuit?",
+    "options": [
+      "(A. $50\\,\\Omega$, B. $12\\,\\Omega$, C. $10\\,\\Omega$, D. $70\\,\\Omega$, E. $95\\,\\Omega$)"
+    ],
+    "answer": "A) 50 Ω",
+    "explanation": "**الحل (مستنتج):** $Z = \\sqrt{R^2 + (X_L - X_C)^2} = \\sqrt{40^2 + (25 - 55)^2} = \\sqrt{1600 + 900} = 50\\,\\Omega$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 71,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q33",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$50\\,\\Omega$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$12\\,\\Omega$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$10\\,\\Omega$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$70\\,\\Omega$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$95\\,\\Omega$"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q34",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q34",
+    "questionSort": 34,
+    "lecture": 9,
+    "lectureSlug": "09-alternating-current",
+    "questionText": "A series RLC ac circuit has a capacitive reactance of $55\\,\\Omega$, an inductive reactance of $25\\,\\Omega$, and a resistance of $40\\,\\Omega$. What is the phase constant of this circuit?",
+    "options": [
+      "(A. $37^\\circ$, B. $-37^\\circ$, C. $66^\\circ$, D. $53^\\circ$, E. $-53^\\circ$)"
+    ],
+    "answer": "B) −37°",
+    "explanation": "**الحل (مستنتج):** $\\phi = \\tan^{-1}\\left(\\frac{X_L - X_C}{R}\\right) = \\tan^{-1}\\left(\\frac{25 - 55}{40}\\right) = \\tan^{-1}(-0.75) \\approx -37^\\circ$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 71,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q34",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$37^\\circ$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$-37^\\circ$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$66^\\circ$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$53^\\circ$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$-53^\\circ$"
+      }
+    ],
+    "correctChoiceKey": "B",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q35",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q35",
+    "questionSort": 35,
+    "lecture": 10,
+    "lectureSlug": "10-geometric-optics",
+    "questionText": "Specular reflection occurs whenever:",
+    "options": [
+      "(1. rays reflect in all directions from a surface, 2. parallel rays all reflect at the same angle from a surface, 3. rays reflect from a surface, 4. rays reflect at only one angle from a surface, 5. visible light rays reflect)"
+    ],
+    "answer": "2) parallel rays all reflect at the same angle from a surface.",
+    "explanation": "**الحل (مستنتج):** الانعكاس المنتظم يحدث من السطح الأملس بحيث تنعكس الأشعة المتوازية بنفس الزاوية وتظل متوازية.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 79,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q35",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "1",
+        "label": "1",
+        "text": "rays reflect in all directions from a surface"
+      },
+      {
+        "key": "2",
+        "label": "2",
+        "text": "parallel rays all reflect at the same angle from a surface"
+      },
+      {
+        "key": "3",
+        "label": "3",
+        "text": "rays reflect from a surface"
+      },
+      {
+        "key": "4",
+        "label": "4",
+        "text": "rays reflect at only one angle from a surface"
+      },
+      {
+        "key": "5",
+        "label": "5",
+        "text": "visible light rays reflect"
+      }
+    ],
+    "correctChoiceKey": "2",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q36",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q36",
+    "questionSort": 36,
+    "lecture": 10,
+    "lectureSlug": "10-geometric-optics",
+    "questionText": "A light ray reflects from a surface. If the angle of incidence is $24^\\circ$, what is the angle between the reflected ray and the incident ray at the surface?",
+    "options": [
+      "(A. $48^\\circ$, B. $66^\\circ$, C. $102^\\circ$, D. $24^\\circ$, E. $12^\\circ$)"
+    ],
+    "answer": "A) 48°",
+    "explanation": "**الحل (مستنتج):** زاوية الانعكاس تساوي زاوية السقوط ($\\theta_1' = \\theta_1 = 24^\\circ$)، والزاوية بين الشعاعين تساوي مجموعهما مع العمود المقام: $24^\\circ + 24^\\circ = 48^\\circ$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 79,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q36",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$48^\\circ$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$66^\\circ$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$102^\\circ$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$24^\\circ$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$12^\\circ$"
+      }
+    ],
+    "correctChoiceKey": "A",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q37",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q37",
+    "questionSort": 37,
+    "lecture": 10,
+    "lectureSlug": "10-geometric-optics",
+    "questionText": "What is the critical angle for diamond ($n = 2.42$) in air?",
+    "options": [
+      "(A. $65.6^\\circ$, B. $67.5^\\circ$, C. $37.1^\\circ$, D. $2.42^\\circ$, E. $24.4^\\circ$)"
+    ],
+    "answer": "E) 24.4°",
+    "explanation": "**الحل (مستنتج):** $\\theta_c = \\sin^{-1}\\left(\\frac{1}{2.42}\\right) \\approx 24.4^\\circ$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 79,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q37",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$65.6^\\circ$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$67.5^\\circ$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$37.1^\\circ$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$2.42^\\circ$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$24.4^\\circ$"
+      }
+    ],
+    "correctChoiceKey": "E",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q38",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q38",
+    "questionSort": 38,
+    "lecture": 10,
+    "lectureSlug": "10-geometric-optics",
+    "questionText": "A convex mirror has a radius of $10\\,\\text{cm}$. What is its focal length?",
+    "options": [
+      "(A. $20\\,\\text{cm}$, B. $-10\\,\\text{cm}$, C. $5.0\\,\\text{cm}$, D. $10\\,\\text{cm}$, E. $-5.0\\,\\text{cm}$)"
+    ],
+    "answer": "E) −5.0 cm",
+    "explanation": "**الحل (مستنتج):** للمرآة المحدبة (المفرقة) البعد البؤري سالب: $f = -\\frac{R}{2} = -\\frac{10}{2} = -5.0\\,\\text{cm}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 79,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q38",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "A",
+        "label": "A",
+        "text": "$20\\,\\text{cm}$"
+      },
+      {
+        "key": "B",
+        "label": "B",
+        "text": "$-10\\,\\text{cm}$"
+      },
+      {
+        "key": "C",
+        "label": "C",
+        "text": "$5.0\\,\\text{cm}$"
+      },
+      {
+        "key": "D",
+        "label": "D",
+        "text": "$10\\,\\text{cm}$"
+      },
+      {
+        "key": "E",
+        "label": "E",
+        "text": "$-5.0\\,\\text{cm}$"
+      }
+    ],
+    "correctChoiceKey": "E",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q39",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q39",
+    "questionSort": 39,
+    "lecture": 10,
+    "lectureSlug": "10-geometric-optics",
+    "questionText": "A mirror has a focal length $-20\\,\\text{cm}$. If an object is placed $10\\,\\text{cm}$ in front of the mirror, where will the image form?",
+    "options": [
+      "(1. $6.7$ behind the mirror, 2. $20\\,\\text{cm}$ in front of the mirror, 3. $6.7$ in front of the mirror, 4. $20\\,\\text{cm}$ behind the mirror, 5. no image will form)"
+    ],
+    "answer": "1) 6.7 behind the mirror",
+    "explanation": "**الحل (مستنتج):** $\\frac{1}{x_i} = \\frac{1}{f} - \\frac{1}{x_o} = \\frac{1}{-20} - \\frac{1}{10} = -\\frac{3}{20} \\implies x_i = -6.7\\,\\text{cm}$ (الإشارة السالبة تعني خلف المرآة).",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 79,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q39",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "1",
+        "label": "1",
+        "text": "$6.7$ behind the mirror"
+      },
+      {
+        "key": "2",
+        "label": "2",
+        "text": "$20\\,\\text{cm}$ in front of the mirror"
+      },
+      {
+        "key": "3",
+        "label": "3",
+        "text": "$6.7$ in front of the mirror"
+      },
+      {
+        "key": "4",
+        "label": "4",
+        "text": "$20\\,\\text{cm}$ behind the mirror"
+      },
+      {
+        "key": "5",
+        "label": "5",
+        "text": "no image will form"
+      }
+    ],
+    "correctChoiceKey": "1",
+    "missingSourceReason": null
+  },
+  {
+    "id": "assignment-5-9-q40",
+    "assignment": "Assignments 5–9",
+    "assignmentSort": 50,
+    "questionNumber": "Q40",
+    "questionSort": 40,
+    "lecture": 10,
+    "lectureSlug": "10-geometric-optics",
+    "questionText": "An object is placed $60\\,\\text{cm}$ in front of a mirror and the image is upright and $1/4$ the size of the object. What is the focal length of the mirror?",
+    "options": [
+      "(1. $-75\\,\\text{cm}$, 2. $-20\\,\\text{cm}$, 3. $-45\\,\\text{cm}$, 4. $-12\\,\\text{cm}$, 5. some positive value not given)"
+    ],
+    "answer": "2) −20 cm",
+    "explanation": "**الحل (مستنتج):** بما أن الصورة معتدلة فالتكبير موجب: $M = +\\frac{1}{4} = -\\frac{x_i}{x_o} \\implies x_i = -\\frac{60}{4} = -15\\,\\text{cm}$. بالتعويض في معادلة المرآة: $\\frac{1}{f} = \\frac{1}{60} + \\frac{1}{-15} = \\frac{1 - 4}{60} = -\\frac{3}{60} = -\\frac{1}{20} \\implies f = -20\\,\\text{cm}$.",
+    "status": "derived",
+    "statusLabelAr": "حل مستنتج ومشروح",
+    "statusLabelEn": "Derived Answer",
+    "questionType": "mcq",
+    "pdfPage": 79,
+    "duplicateOf": null,
+    "sourceNote": "وردت الأسئلة Q1–Q40 في المصدر كحزمة مجمّعة (Assignments 5–9) دون ترقيم فردي موثوق لكل واجب.",
+    "legacyId": "q-assignments5-q40",
+    "assignmentSlug": "assignments-5-9",
+    "choices": [
+      {
+        "key": "1",
+        "label": "1",
+        "text": "$-75\\,\\text{cm}$"
+      },
+      {
+        "key": "2",
+        "label": "2",
+        "text": "$-20\\,\\text{cm}$"
+      },
+      {
+        "key": "3",
+        "label": "3",
+        "text": "$-45\\,\\text{cm}$"
+      },
+      {
+        "key": "4",
+        "label": "4",
+        "text": "$-12\\,\\text{cm}$"
+      },
+      {
+        "key": "5",
+        "label": "5",
+        "text": "some positive value not given"
+      }
+    ],
+    "correctChoiceKey": "2",
+    "missingSourceReason": null
+  }
+]

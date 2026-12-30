@@ -1,0 +1,236 @@
+---
+import { pdfPageUrl } from '../../data/course';
+import figuresData from '../../data/figures.json';
+import { renderInline } from '../../lib/math-markdown';
+import type { CanonicalQuestionRecord } from '../../data/assignments/types';
+import type { FigureEntry } from '../../lib/lecture-parser';
+import FigureCard from '../diagrams/FigureCard.astro';
+import MultipleChoiceQuestion from './MultipleChoiceQuestion.astro';
+import NumericalQuestion from './NumericalQuestion.astro';
+import TrueFalseQuestion from './TrueFalseQuestion.astro';
+import ShortAnswerQuestion from './ShortAnswerQuestion.astro';
+import QuestionFeedback from './QuestionFeedback.astro';
+import QuestionSolution from './QuestionSolution.astro';
+
+interface Props {
+  item: CanonicalQuestionRecord;
+  showLectureLink?: boolean;
+  showAssignmentLink?: boolean;
+  compactAnchor?: boolean;
+  instanceKey?: string;
+}
+
+const {
+  item,
+  showLectureLink = true,
+  showAssignmentLink = true,
+  compactAnchor = false,
+  instanceKey = '',
+} = Astro.props;
+
+const statusClass =
+  item.status === 'official'
+    ? 'badge-official'
+    : item.status === 'hw'
+    ? 'badge-hw'
+    : 'badge-derived';
+
+const priorityClass =
+  item.priorityKey === 'high'
+    ? 'badge-high'
+    : item.priorityKey === 'medium'
+    ? 'badge-medium'
+    : item.priorityKey === 'additional'
+    ? 'badge-extra'
+    : '';
+
+const typeLabelMap: Record<string, string> = {
+  mcq: 'اختيار من متعدد',
+  numerical: 'مسألة عددية',
+  'true-false': 'صح / خطأ',
+  'short-answer': 'إجابة قصيرة / خطوات',
+  'multi-select': 'اختيار متعدد',
+  'incomplete-source': 'مصدر غير مكتمل',
+};
+
+const lectureHref = `/lectures/${item.lectureSlug}/#${item.id}`;
+const assignmentHref =
+  item.assignmentSlug === 'exam-practice'
+    ? '/exam-practice/'
+    : `/assignments/${item.assignmentSlug}/`;
+
+const hookMap = figuresData.hookToFigures as Record<string, FigureEntry[]>;
+const attachedFigures: FigureEntry[] = (item.figureHooks || []).flatMap((h) => hookMap[h] || []);
+
+const validationConfig = {
+  id: item.id,
+  questionType: item.questionType,
+  correctChoiceKey: item.correctChoiceKey,
+  correctChoiceKeys: item.correctChoiceKeys,
+  numericalFields: item.numericalFields,
+  shortAnswer: item.shortAnswer,
+  answerLabel: item.answer,
+};
+---
+
+<article
+  class="question-card iq-card"
+  id={compactAnchor ? item.id : undefined}
+  data-interactive-question
+  data-question-card
+  data-qid={item.id}
+  data-legacy-id={item.legacyId || undefined}
+  data-assignment={item.assignment}
+  data-assignment-slug={item.assignmentSlug}
+  data-lecture={String(item.lecture)}
+  data-status={item.status}
+  data-qtype={item.questionType}
+  data-qsort={String(item.questionSort)}
+  data-asort={String(item.assignmentSort)}
+  data-q-state={item.questionType === 'incomplete-source' ? 'incomplete-source' : 'unanswered'}
+>
+  <script type="application/json" data-qconfig set:html={JSON.stringify(validationConfig)} />
+
+  <div class="question-top">
+    <div class="question-meta-left">
+      <span class="q-num-badge">{item.questionNumber}</span>
+      {showAssignmentLink && item.assignmentSlug !== 'exam-practice' ? (
+        <a href={assignmentHref} class="badge badge-neutral iq-assign-link" dir="ltr">
+          {item.assignment}
+        </a>
+      ) : (
+        <span class="badge badge-neutral" dir="ltr">{item.assignment}</span>
+      )}
+      {item.priority && item.priorityAr && (
+        <span class:list={['badge', priorityClass]}>
+          {item.priorityAr} — {item.priority}
+        </span>
+      )}
+      <span class:list={['badge', statusClass]}>
+        {item.statusLabelAr} — {item.statusLabelEn}
+      </span>
+      <span class="badge badge-neutral">{typeLabelMap[item.questionType] || item.questionType}</span>
+    </div>
+
+    <div class="question-meta-right no-print">
+      <span class="iq-state-pill iq-state-unanswered" data-q-state-badge>
+        {item.questionType === 'incomplete-source' ? '⚠ مصدر غير مكتمل' : '○ لم يُجب بعد'}
+      </span>
+      {showLectureLink && (
+        <a href={lectureHref} class="btn btn-sm" title={`الانتقال إلى المحاضرة ${item.lecture}`}>
+          المحاضرة {item.lecture}
+        </a>
+      )}
+      <a
+        href={pdfPageUrl(item.pdfPage)}
+        target="_blank"
+        rel="noopener"
+        class="btn btn-sm"
+        title={`فتح صفحة ${item.pdfPage} في ملف PDF الأصلي`}
+      >
+        PDF ص {item.pdfPage}
+      </a>
+    </div>
+  </div>
+
+  {item.rationale && (
+    <div class="iq-rationale">
+      <strong>مبرر الأولوية:</strong> <span set:html={renderInline(item.rationale)} />
+      {item.sourceAttribution && <span class="iq-rationale-src"> ({item.sourceAttribution})</span>}
+    </div>
+  )}
+
+  <div class="q-stem" set:html={renderInline(item.questionText)} />
+
+  {attachedFigures.length > 0 && (
+    <div class="iq-figures-wrap">
+      {attachedFigures.map((fig) => (
+        <FigureCard figure={fig} />
+      ))}
+    </div>
+  )}
+
+  {item.sourceNote && (
+    <div class="q-source-note">
+      <strong>ملاحظة مصدرية:</strong> {item.sourceNote}
+      {item.duplicateOf && (
+        <>
+          {' '}
+          <a href={`/assignments/#${item.duplicateOf}`}>عرض البند المرتبط ({item.duplicateOf})</a>
+        </>
+      )}
+    </div>
+  )}
+
+  <div class="iq-interaction-area no-print">
+    {item.questionType === 'incomplete-source' ? (
+      <div class="callout callout-warning" style="margin:0;">
+        <strong>سجل مصدري غير مكتمل:</strong>{' '}
+        {item.missingSourceReason || 'لم يتوفر نص السؤال أو خياراته بالكامل في المصدر المرجعي.'}
+      </div>
+    ) : item.questionType === 'mcq' ? (
+      <MultipleChoiceQuestion
+        questionId={item.id}
+        choices={item.choices}
+        multiSelect={false}
+        instanceKey={instanceKey}
+      />
+    ) : item.questionType === 'multi-select' ? (
+      <MultipleChoiceQuestion
+        questionId={item.id}
+        choices={item.choices}
+        multiSelect={true}
+        instanceKey={instanceKey}
+      />
+    ) : item.questionType === 'true-false' ? (
+      <TrueFalseQuestion
+        questionId={item.id}
+        choices={item.choices.length >= 2 ? item.choices : undefined}
+        instanceKey={instanceKey}
+      />
+    ) : item.questionType === 'numerical' && item.numericalFields ? (
+      <NumericalQuestion
+        questionId={item.id}
+        fields={item.numericalFields}
+        instanceKey={instanceKey}
+      />
+    ) : item.questionType === 'short-answer' && item.shortAnswer ? (
+      <ShortAnswerQuestion
+        questionId={item.id}
+        config={item.shortAnswer}
+        instanceKey={instanceKey}
+      />
+    ) : null}
+
+    {item.questionType !== 'incomplete-source' && (
+      <div class="iq-actions-bar">
+        <button type="button" class="btn btn-primary iq-check-btn" data-q-check>
+          {item.questionType === 'short-answer' && item.shortAnswer?.requiresSelfAssessment
+            ? 'تسجيل الإجابة وعرض الحل النموذجي'
+            : 'تحقق من الإجابة — Check Answer'}
+        </button>
+        <button type="button" class="btn iq-retry-btn" data-q-retry hidden>
+          ↻ إعادة المحاولة — Try Again
+        </button>
+        <button
+          type="button"
+          class="btn btn-ghost iq-reveal-btn"
+          data-q-reveal
+          aria-expanded="false"
+        >
+          عرض الحل الكامل
+        </button>
+      </div>
+    )}
+  </div>
+
+  <QuestionFeedback />
+
+  <QuestionSolution
+    answer={item.answer}
+    explanation={item.explanation}
+    statusLabelAr={item.statusLabelAr}
+    statusLabelEn={item.statusLabelEn}
+    precisionNotes={item.numericalFields?.map((f) => f.precisionNote).filter((n): n is string => Boolean(n)) ?? []}
+  />
+</article>

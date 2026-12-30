@@ -1,0 +1,101 @@
+/* PHY211 Learning Portal — Design Tokens (Light & Dark via color-scheme + light-dark()) */
+
+:root {
+  color-scheme: light dark;
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+
+  /* Brand & Academic Palette */
+  --navy-950: #091b2e;
+  --navy-900: #0f2942;
+  --navy-800: #163b5c;
+  --teal-700: #145e75;
+  --teal-600: #1d6f8a;
+  --blue-600: #1d4e89;
+  --gold-500: #d97706;
+  --gold-400: #f59e0b;
+
+  /* Adaptive Semantic Surfaces */
+  --bg-page: light-dark(#f8fafc, #0a121f);
+  --bg-surface: light-dark(#ffffff, #101b2d);
+  --bg-subtle: light-dark(#f1f5f9, #16243b);
+  --bg-elevated: light-dark(#ffffff, #182942);
+  --bg-math: light-dark(#f8fafc, #132238);
+  --bg-code: light-dark(#eef2f6, #1a2d47);
+
+  /* Adaptive Text Colors */
+  --text-primary: light-dark(#1f2937, #e5edf7);
+  --text-heading: light-dark(#0f2942, #f1f5f9);
+  --text-secondary: light-dark(#475569, #a9bbd3);
+  --text-muted: light-dark(#64748b, #8ea3be);
+
+  /* Adaptive Accents */
+  --accent-primary: light-dark(#0f2942, #7dd3fc);
+  --accent-teal: light-dark(#1d6f8a, #38bdf8);
+  --accent-blue: light-dark(#1d4e89, #60a5fa);
+  --accent-gold: light-dark(#b45309, #fbbf24);
+  --accent-soft: light-dark(#eff6ff, #152a45);
+  --accent-soft-border: light-dark(#bfdbfe, #274a75);
+
+  /* Borders & Shadows */
+  --border-subtle: light-dark(#e2e8f0, #233650);
+  --border-strong: light-dark(#cbd5e1, #324b6e);
+  --shadow-sm: light-dark(0 1px 2px rgba(15, 41, 66, 0.05), 0 1px 3px rgba(0, 0, 0, 0.35));
+  --shadow-md: light-dark(0 4px 14px rgba(15, 41, 66, 0.08), 0 6px 20px rgba(0, 0, 0, 0.45));
+  --shadow-lg: light-dark(0 14px 36px rgba(15, 41, 66, 0.14), 0 18px 44px rgba(0, 0, 0, 0.6));
+
+  /* Semantic Status Badges */
+  --status-official-bg: light-dark(#ecfdf5, #083328);
+  --status-official-text: light-dark(#065f46, #6ee7b7);
+  --status-official-border: light-dark(#a7f3d0, #0f5c47);
+
+  --status-derived-bg: light-dark(#fffbeb, #3b2207);
+  --status-derived-text: light-dark(#92400e, #fcd34d);
+  --status-derived-border: light-dark(#fde68a, #6e3f0e);
+
+  --status-hw-bg: light-dark(#eff6ff, #13294b);
+  --status-hw-text: light-dark(#1e40af, #93c5fd);
+  --status-hw-border: light-dark(#bfdbfe, #24487d);
+
+  --priority-high-bg: light-dark(#fef2f2, #3b1318);
+  --priority-high-text: light-dark(#991b1b, #fca5a5);
+  --priority-high-border: light-dark(#fecaca, #7f1d1d);
+
+  --priority-medium-bg: light-dark(#fffbeb, #3a2308);
+  --priority-medium-text: light-dark(#92400e, #fcd34d);
+  --priority-medium-border: light-dark(#fde68a, #713f12);
+
+  --priority-extra-bg: light-dark(#f0f9ff, #0d2b3e);
+  --priority-extra-text: light-dark(#075985, #7dd3fc);
+  --priority-extra-border: light-dark(#bae6fd, #164e63);
+
+  /* Callouts */
+  --callout-info-bg: light-dark(#f0f9ff, #0f2438);
+  --callout-info-border: light-dark(#0284c7, #38bdf8);
+  --callout-warn-bg: light-dark(#fffbeb, #2e1d08);
+  --callout-warn-border: light-dark(#d97706, #f59e0b);
+  --callout-summary-bg: light-dark(#ecfdf5, #0a2820);
+  --callout-summary-border: light-dark(#059669, #34d399);
+
+  /* Layout Dimensions */
+  --topbar-height: 64px;
+  --sidebar-width: 280px;
+  --toc-width: 232px;
+  --content-max: 900px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 999px;
+
+  /* Fonts */
+  --font-body: 'Noto Sans Arabic', 'Segoe UI', Tahoma, Arial, sans-serif;
+  --font-heading: 'Cairo', 'Noto Sans Arabic', 'Segoe UI', sans-serif;
+  --font-latin: 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  --font-mono: Consolas, 'Cascadia Code', ui-monospace, monospace;
+}

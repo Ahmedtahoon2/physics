@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phy211-portal.local/sitemap-index.xml

@@ -1,0 +1,96 @@
+---
+import FigureCard from '../diagrams/FigureCard.astro';
+import { renderInline, renderMarkdownBlocks } from '../../lib/math-markdown';
+import type { SolvedExampleBlock } from '../../lib/lecture-parser';
+
+interface Props {
+  example: SolvedExampleBlock;
+}
+
+const { example } = Astro.props;
+---
+
+<article class="example-card" id={example.id}>
+  <header class="example-header">
+    <span set:html={renderInline(example.heading)} />
+    {example.hwBadge && <span class="badge badge-hw">{example.hwBadge}</span>}
+  </header>
+
+  <div class="example-body">
+    {example.steps.map((step) => {
+      if (step.isQuestion) {
+        return (
+          <div class="example-question">
+            <strong>Question:</strong> <span set:html={renderInline(step.content)} />
+          </div>
+        );
+      }
+      if (step.isAnswer) {
+        return (
+          <div class="example-answer">
+            ✓ الإجابة النهائية: <span set:html={renderInline(step.content)} />
+          </div>
+        );
+      }
+      if (step.label) {
+        const trimmedContent = step.content.trim();
+        const startsWithBlock =
+          trimmedContent.startsWith('$$') ||
+          trimmedContent.startsWith('|') ||
+          trimmedContent.startsWith('* ') ||
+          trimmedContent.startsWith('- ');
+        const lines = trimmedContent.split('\n');
+        const hasMulti = trimmedContent.includes('\n') || trimmedContent.includes('$$');
+
+        if (startsWithBlock) {
+          return (
+            <div class="example-step">
+              <div class="step-head-row">
+                <span class="step-badge">{step.label}</span>
+              </div>
+              <div set:html={renderMarkdownBlocks(trimmedContent)} />
+            </div>
+          );
+        }
+        if (hasMulti) {
+          const firstLine = lines[0]?.trim() ?? '';
+          const rest = lines.slice(1).join('\n').trim();
+          return (
+            <div class="example-step">
+              <div class="step-head-row">
+                <span class="step-badge">{step.label}</span>
+                {firstLine && <span set:html={renderInline(firstLine)} />}
+              </div>
+              {rest && <div set:html={renderMarkdownBlocks(rest)} />}
+            </div>
+          );
+        }
+        return (
+          <div class="example-step">
+            <span class="step-badge">{step.label}</span>
+            <span set:html={renderInline(trimmedContent)} />
+          </div>
+        );
+      }
+      return <div set:html={renderMarkdownBlocks(step.content)} />;
+    })}
+
+    {example.figures.length > 0 && (
+      <div class="figure-grid">
+        {example.figures.map((fig) => (
+          <FigureCard figure={fig} />
+        ))}
+      </div>
+    )}
+
+    {example.auditNote && (
+      <div class="callout callout-info" style="margin-block-end: 0;">
+        <div class="callout-title">
+          <span>ملاحظة توثيق حسابي (Academic Audit Note)</span>
+          <a href="/academic-audit/#drift-velocity" class="btn btn-sm">تفاصيل التدقيق</a>
+        </div>
+        <p set:html={renderInline(example.auditNote)} />
+      </div>
+    )}
+  </div>
+</article>

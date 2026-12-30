@@ -1,0 +1,601 @@
+---
+import '@fontsource/cairo/600.css';
+import '@fontsource/cairo/700.css';
+import '@fontsource/cairo/800.css';
+import '@fontsource/noto-sans-arabic/400.css';
+import '@fontsource/noto-sans-arabic/600.css';
+import '@fontsource/noto-sans-arabic/700.css';
+import 'katex/dist/katex.min.css';
+import '../styles/tokens.css';
+import '../styles/typography.css';
+import '../styles/global.css';
+import '../styles/questions.css';
+import '../styles/print.css';
+
+import { COURSE } from '../data/course';
+import SidebarNav from '../components/navigation/SidebarNav.astro';
+import SearchModal from '../components/search/SearchModal.astro';
+import FigureLightbox from '../components/diagrams/FigureLightbox.astro';
+
+interface Props {
+  title: string;
+  description?: string;
+  wide?: boolean;
+  isLectureShell?: boolean;
+}
+
+const {
+  title,
+  description = COURSE.descriptionAr,
+  wide = false,
+  isLectureShell = false,
+} = Astro.props;
+
+const currentPath = Astro.url.pathname;
+const fullTitle = title.includes(COURSE.courseCode)
+  ? title
+  : `${title} | ${COURSE.portalName}`;
+const canonicalUrl = new URL(currentPath, Astro.site ?? 'https://phy211-portal.local').toString();
+---
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <script is:inline>
+      try {
+        const saved = localStorage.getItem('phy211-color-scheme');
+        if (saved === 'light' || saved === 'dark') {
+          document.querySelector('meta[name="color-scheme"]')?.setAttribute('content', saved);
+        }
+      } catch {}
+    </script>
+    <title>{fullTitle}</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="description" content={description} />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_EG" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:site_name" content={COURSE.portalName} />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">انتقل مباشرة إلى المحتوى الرئيسي</a>
+
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="topbar-inner">
+          <div class="brand-group">
+            <button
+              type="button"
+              id="mobile-drawer-open"
+              class="btn btn-icon mobile-menu-btn"
+              aria-label="فتح قائمة التنقل"
+              aria-controls="mobile-nav-drawer"
+              aria-expanded="false"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <line x1="3" y1="6" x2="21" y2="6" />
+                <line x1="3" y1="12" x2="21" y2="12" />
+                <line x1="3" y1="18" x2="21" y2="18" />
+              </svg>
+            </button>
+
+            <a href="/" class="brand-link">
+              <span class="brand-badge">PHY211</span>
+              <span class="brand-text">
+                <span class="brand-title">بوابة الفيزياء 2 التعليمية</span>
+                <span class="brand-sub" dir="ltr">Physics II Learning Portal</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="topbar-actions">
+            <button
+              type="button"
+              id="open-search-btn"
+              class="btn search-trigger"
+              aria-label="البحث في محتوى المقرر (Ctrl+K)"
+            >
+              <span style="display:inline-flex;align-items:center;gap:0.4rem;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <span class="search-trigger-label">بحث في المنهج...</span>
+              </span>
+              <kbd class="search-kbd">Ctrl K</kbd>
+            </button>
+
+            <button
+              type="button"
+              id="theme-toggle-btn"
+              class="btn btn-icon"
+              aria-label="تبديل المظهر الفاتح والداكن"
+              title="تبديل الوضع الليلي / النهاري"
+            >
+              <span class="theme-icon-moon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                </svg>
+              </span>
+              <span class="theme-icon-sun" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="4" />
+                  <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+                </svg>
+              </span>
+            </button>
+
+            <a href="/pdf/" class="btn btn-primary topbar-pdf-btn" title="النسخة الأصلية من كتاب المراجعة PDF (90 صفحة)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+              </svg>
+              <span>ملف PDF</span>
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <div class="workspace-layout">
+        <aside class="desktop-sidebar" aria-label="قائمة المقرر الجانبية">
+          <SidebarNav currentPath={currentPath} idPrefix="desktop" />
+        </aside>
+
+        <main id="main-content" class="main-column">
+          {isLectureShell ? (
+            <slot />
+          ) : (
+            <div class:list={['main-inner', { wide }]}>
+              <slot />
+            </div>
+          )}
+        </main>
+      </div>
+
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div>
+            <strong>{COURSE.portalNameAr}</strong> — مبنية بالكامل على كتاب المراجعة النهائية المعتمد (90 صفحة) مع حفظ جميع المصطلحات العلمية والرسومات الأصلية.
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.85rem;">
+            <a href="/academic-audit/">التدقيق الأكاديمي</a>
+            <a href="/pdf/">ملف PDF الأصلي</a>
+            <a href="/formula-sheet/">ورقة القوانين</a>
+            <a href="/assignments/">بنك الواجبات (114)</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Mobile Navigation Drawer Dialog -->
+    <dialog
+      id="mobile-nav-drawer"
+      class="portal-dialog drawer-dialog"
+      closedby="any"
+      aria-label="قائمة التنقل المحمولة"
+    >
+      <div class="drawer-head">
+        <strong>قائمة مقرر PHY211</strong>
+        <button type="button" id="mobile-drawer-close" class="btn btn-sm" aria-label="إغلاق القائمة" autofocus>
+          إغلاق ✕
+        </button>
+      </div>
+      <div class="drawer-body">
+        <SidebarNav currentPath={currentPath} idPrefix="mobile" />
+      </div>
+    </dialog>
+
+    <SearchModal />
+    <FigureLightbox />
+
+    <!-- Accessible Confirmation Dialog for Resetting Local Study Progress -->
+    <dialog
+      id="phy211-reset-progress-dialog"
+      class="portal-dialog"
+      closedby="any"
+      aria-labelledby="reset-dialog-title"
+    >
+      <div class="reset-dialog-body">
+        <h3 id="reset-dialog-title">تأكيد إعادة ضبط التقدم المحلي</h3>
+        <p data-confirm-reset-msg>
+          هل تريد بالتأكيد إعادة ضبط تقدمك المحلي المحفوظ في هذا المتصفح؟
+        </p>
+        <div class="reset-dialog-actions">
+          <button type="button" class="btn" data-confirm-reset-no autofocus>إلغاء</button>
+          <button type="button" class="btn btn-primary" data-confirm-reset-yes>نعم، إعادة الضبط</button>
+        </div>
+      </div>
+    </dialog>
+
+    <button
+      type="button"
+      id="back-to-top-btn"
+      class="btn btn-primary back-to-top no-print"
+      aria-label="العودة إلى أعلى الصفحة"
+      title="العودة للأعلى"
+    >
+      ↑ الأعلى
+    </button>
+
+    <script>
+      // === 1. Light-Dismiss Polyfill Fallback for Browsers Without dialog.closedBy ===
+      function attachDialogBackdropFallback(dialog: HTMLDialogElement | null) {
+        if (!dialog || 'closedBy' in HTMLDialogElement.prototype) return;
+        dialog.addEventListener('click', (event) => {
+          if (event.target !== dialog) return;
+          const rect = dialog.getBoundingClientRect();
+          const inside =
+            rect.top <= event.clientY &&
+            event.clientY <= rect.top + rect.height &&
+            rect.left <= event.clientX &&
+            event.clientX <= rect.left + rect.width;
+          if (!inside) dialog.close();
+        });
+      }
+
+      // === 2. Dark Mode Two-State Toggle (respects OS default & cross-tab sync) ===
+      const THEME_KEY = 'phy211-color-scheme';
+      const metaColorScheme = document.querySelector<HTMLMetaElement>('meta[name="color-scheme"]');
+      const themeBtn = document.getElementById('theme-toggle-btn');
+
+      function applySchemeMeta(val: string | null) {
+        if (!metaColorScheme) return;
+        metaColorScheme.content = val === 'light' || val === 'dark' ? val : 'light dark';
+      }
+
+      function currentRenderedScheme(): 'light' | 'dark' {
+        const stored = (() => {
+          try {
+            return localStorage.getItem(THEME_KEY);
+          } catch {
+            return null;
+          }
+        })();
+        if (stored === 'light' || stored === 'dark') return stored;
+        return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+
+      themeBtn?.addEventListener('click', () => {
+        const rendered = currentRenderedScheme();
+        const target = rendered === 'dark' ? 'light' : 'dark';
+        const osScheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        try {
+          if (target === osScheme) {
+            localStorage.removeItem(THEME_KEY);
+            applySchemeMeta(null);
+          } else {
+            localStorage.setItem(THEME_KEY, target);
+            applySchemeMeta(target);
+          }
+        } catch {
+          applySchemeMeta(target);
+        }
+      });
+
+      window.addEventListener('storage', (e) => {
+        if (e.key === THEME_KEY) applySchemeMeta(e.newValue);
+      });
+
+      // === 3. Mobile Navigation Drawer ===
+      const drawer = document.getElementById('mobile-nav-drawer') as HTMLDialogElement | null;
+      const drawerOpen = document.getElementById('mobile-drawer-open');
+      const drawerClose = document.getElementById('mobile-drawer-close');
+      attachDialogBackdropFallback(drawer);
+
+      drawerOpen?.addEventListener('click', () => {
+        drawer?.showModal();
+        drawerOpen.setAttribute('aria-expanded', 'true');
+      });
+      drawerClose?.addEventListener('click', () => drawer?.close());
+      drawer?.addEventListener('close', () => {
+        drawerOpen?.setAttribute('aria-expanded', 'false');
+      });
+
+      // === 4. Figure Lightbox ===
+      const lightbox = document.getElementById('figure-lightbox') as HTMLDialogElement | null;
+      const lightboxImg = document.getElementById('lightbox-img') as HTMLImageElement | null;
+      const lightboxTitle = document.getElementById('lightbox-title');
+      const lightboxCaption = document.getElementById('lightbox-caption');
+      const lightboxClose = document.getElementById('lightbox-close');
+      attachDialogBackdropFallback(lightbox);
+
+      document.addEventListener('click', (e) => {
+        const btn = (e.target as HTMLElement | null)?.closest<HTMLButtonElement>('[data-lightbox-src]');
+        if (!btn || !lightbox || !lightboxImg) return;
+        lightboxImg.src = btn.dataset.lightboxSrc || '';
+        lightboxImg.alt = btn.dataset.lightboxAlt || '';
+        if (lightboxTitle) lightboxTitle.textContent = btn.dataset.lightboxLabel || 'معاينة الشكل العلمي';
+        if (lightboxCaption) lightboxCaption.textContent = btn.dataset.lightboxCaption || '';
+        lightbox.showModal();
+      });
+      lightboxClose?.addEventListener('click', () => lightbox?.close());
+
+      // === 5. Back to Top ===
+      const bttBtn = document.getElementById('back-to-top-btn');
+      const updateBtt = () => {
+        if (!bttBtn) return;
+        bttBtn.classList.toggle('is-visible', window.scrollY > 420);
+      };
+      window.addEventListener('scroll', updateBtt, { passive: true });
+      updateBtt();
+      bttBtn?.addEventListener('click', () => {
+        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+      });
+
+      // === 6. Unified Local Study Progress & Interactive Question Engine ===
+      import {
+        loadProgressStore,
+        toggleLectureDone,
+      } from '../lib/question-progress';
+      import { initQuestionEngine, updateAllProgressWidgets } from '../lib/question-engine';
+
+      const resetModal = document.getElementById('phy211-reset-progress-dialog') as HTMLDialogElement | null;
+      attachDialogBackdropFallback(resetModal);
+
+      function renderLectureProgressUI() {
+        const state = loadProgressStore();
+        const lecSet = new Set(state.lectures);
+
+        document.querySelectorAll<HTMLElement>('[data-progress-nav-lecture]').forEach((el) => {
+          const n = Number(el.dataset.progressNavLecture);
+          el.dataset.completed = lecSet.has(n) ? 'true' : 'false';
+        });
+
+        document.querySelectorAll<HTMLButtonElement>('[data-toggle-lecture-done]').forEach((btn) => {
+          const n = Number(btn.dataset.toggleLectureDone);
+          const done = lecSet.has(n);
+          btn.setAttribute('aria-pressed', done ? 'true' : 'false');
+          btn.textContent = done ? '✓ تمت مراجعة المحاضرة' : 'تحديد المحاضرة كمكتملة';
+          btn.classList.toggle('btn-gold', done);
+        });
+
+        const lecPct = Math.round((lecSet.size / 10) * 100);
+        document.querySelectorAll('[data-progress-summary]').forEach((el) => {
+          el.textContent = `${lecSet.size} / 10 محاضرات`;
+        });
+        document.querySelectorAll<HTMLElement>('[data-progress-bar-fill]').forEach((el) => {
+          el.style.width = `${lecPct}%`;
+        });
+        document.querySelectorAll<HTMLElement>('[data-progress-bar-wrap]').forEach((el) => {
+          el.setAttribute('aria-valuenow', String(lecSet.size));
+        });
+
+        updateAllProgressWidgets(state);
+      }
+
+      document.addEventListener('click', (e) => {
+        const target = e.target as HTMLElement | null;
+        const lecBtn = target?.closest<HTMLButtonElement>('[data-toggle-lecture-done]');
+        if (lecBtn) {
+          const n = Number(lecBtn.dataset.toggleLectureDone);
+          toggleLectureDone(n);
+          renderLectureProgressUI();
+          return;
+        }
+      });
+
+      window.addEventListener('phy211:progress-updated', renderLectureProgressUI);
+
+      initQuestionEngine();
+      renderLectureProgressUI();
+
+      // Auto-scroll active lecture link into view inside sticky desktop sidebar
+      document.querySelector('.desktop-sidebar .nav-link.is-active')?.scrollIntoView({
+        block: 'nearest',
+        behavior: 'instant',
+      });
+
+      // === 7. Site-Wide Arabic + English Search Modal ===
+      const searchDialog = document.getElementById('site-search-dialog') as HTMLDialogElement | null;
+      const searchOpenBtn = document.getElementById('open-search-btn');
+      const searchCloseBtn = document.getElementById('search-close-btn');
+      const searchInput = document.getElementById('site-search-input') as HTMLInputElement | null;
+      const searchResultsEl = document.getElementById('search-results');
+      const searchStatusEl = document.getElementById('search-status');
+      attachDialogBackdropFallback(searchDialog);
+
+      interface SearchItem {
+        id: string;
+        category: string;
+        categoryLabel: string;
+        lecture: number | null;
+        title: string;
+        subtitle: string;
+        snippet: string;
+        searchText: string;
+        url: string;
+        _norm?: string;
+      }
+
+      let searchDocs: SearchItem[] | null = null;
+      let activeCategory = 'all';
+      let selectedIndex = -1;
+
+      function normalizeArabicAndLatin(input: string): string {
+        return input
+          .toLowerCase()
+          .replace(/[\u064B-\u065F\u0670\u0640]/g, '') // strip tashkeel & tatweel
+          .replace(/[أإآٱ]/g, 'ا')
+          .replace(/ى/g, 'ي')
+          .replace(/ة/g, 'ه')
+          .replace(/ؤ/g, 'و')
+          .replace(/ئ/g, 'ي')
+          .replace(/\s+/g, ' ')
+          .trim();
+      }
+
+      async function ensureSearchIndex() {
+        if (searchDocs) return searchDocs;
+        if (searchStatusEl) searchStatusEl.textContent = 'جاري تحميل فهرس البحث الشامل...';
+        try {
+          const res = await fetch('/search-index.json');
+          const data: SearchItem[] = await res.json();
+          searchDocs = data.map((d) => ({
+            ...d,
+            _norm: normalizeArabicAndLatin(`${d.title} ${d.subtitle} ${d.searchText} ${d.categoryLabel}`),
+          }));
+          return searchDocs;
+        } catch {
+          if (searchStatusEl) searchStatusEl.textContent = 'تعذر تحميل فهرس البحث.';
+          return [];
+        }
+      }
+
+      function escapeHtmlStr(s: string): string {
+        return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      }
+
+      async function runSearch() {
+        const docs = await ensureSearchIndex();
+        const rawQuery = searchInput?.value || '';
+        const qNorm = normalizeArabicAndLatin(rawQuery);
+        const tokens = qNorm.split(' ').filter(Boolean);
+
+        let matches = docs.filter((d) => activeCategory === 'all' || d.category === activeCategory);
+
+        if (tokens.length > 0) {
+          matches = matches
+            .map((d) => {
+              const normTitle = normalizeArabicAndLatin(d.title);
+              let score = 0;
+              for (const tok of tokens) {
+                if (normTitle.includes(tok)) score += 6;
+                else if (d._norm?.includes(tok)) score += 2;
+                else return null;
+              }
+              return { doc: d, score };
+            })
+            .filter((x): x is { doc: SearchItem; score: number } => x !== null)
+            .sort((a, b) => b.score - a.score)
+            .map((x) => x.doc);
+        } else {
+          matches = matches.slice(0, 12);
+        }
+
+        const shown = matches.slice(0, 30);
+        selectedIndex = shown.length > 0 ? 0 : -1;
+
+        if (searchStatusEl) {
+          if (tokens.length === 0) {
+            searchStatusEl.textContent = `عرض ${shown.length} عنصر مقترح من أصل ${docs.length} عنصر مفهرس.`;
+          } else if (matches.length === 0) {
+            searchStatusEl.textContent = `لم يتم العثور على نتائج مطابقة لـ "${rawQuery}". جرّب كلمة أقصر أو المصطلح الإنجليزي.`;
+          } else {
+            searchStatusEl.textContent = `تم العثور على ${matches.length} نتيجة${matches.length > 30 ? ' (عرض أول 30 نتيجة)' : ''}.`;
+          }
+        }
+
+        if (searchResultsEl) {
+          if (shown.length === 0) {
+            searchResultsEl.innerHTML = `<li class="empty-state" style="padding:1.5rem;">لا توجد نتائج مطابقة لبحثك. جرّب البحث باسم المحاضرة أو رمز القانون أو رقم السؤال (مثل Q14).</li>`;
+          } else {
+            searchResultsEl.innerHTML = shown
+              .map(
+                (item, idx) => `
+                <li role="option" aria-selected="${idx === 0 ? 'true' : 'false'}">
+                  <a href="${escapeHtmlStr(item.url)}" class="search-item-link${idx === 0 ? ' is-selected' : ''}" data-search-idx="${idx}">
+                    <div class="search-item-top">
+                      <span class="search-item-title">${escapeHtmlStr(item.title)}</span>
+                      <span class="search-item-meta">${escapeHtmlStr(item.categoryLabel)}</span>
+                    </div>
+                    <div class="search-item-snippet">${escapeHtmlStr(item.snippet)}</div>
+                  </a>
+                </li>`
+              )
+              .join('');
+          }
+        }
+      }
+
+      function openSearchModal(initialQuery = '') {
+        if (!searchDialog) return;
+        searchDialog.showModal();
+        if (searchInput) {
+          if (initialQuery) searchInput.value = initialQuery;
+          searchInput.focus();
+          searchInput.select();
+        }
+        runSearch();
+      }
+
+      searchOpenBtn?.addEventListener('click', () => openSearchModal());
+      searchCloseBtn?.addEventListener('click', () => searchDialog?.close());
+      searchInput?.addEventListener('input', () => runSearch());
+
+      document.querySelectorAll<HTMLButtonElement>('[data-open-search-query]').forEach((el) => {
+        el.addEventListener('click', () => openSearchModal(el.dataset.openSearchQuery || ''));
+      });
+
+      const homeQuickSearchForm = document.getElementById('home-quick-search-form');
+      homeQuickSearchForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const homeInput = document.getElementById('home-quick-search-input') as HTMLInputElement | null;
+        openSearchModal(homeInput?.value || '');
+      });
+
+      document.querySelectorAll<HTMLButtonElement>('[data-search-cat]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.dataset.searchCat || 'all';
+          document.querySelectorAll('[data-search-cat]').forEach((b) => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          runSearch();
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          openSearchModal();
+          return;
+        }
+        if (searchDialog?.open && searchResultsEl) {
+          const links = Array.from(searchResultsEl.querySelectorAll<HTMLAnchorElement>('.search-item-link'));
+          if (links.length === 0) return;
+          if (e.key === 'ArrowDown') {
+            e.preventDefault();
+            selectedIndex = (selectedIndex + 1) % links.length;
+          } else if (e.key === 'ArrowUp') {
+            e.preventDefault();
+            selectedIndex = (selectedIndex - 1 + links.length) % links.length;
+          } else if (e.key === 'Enter' && selectedIndex >= 0 && links[selectedIndex]) {
+            e.preventDefault();
+            links[selectedIndex].click();
+            return;
+          } else {
+            return;
+          }
+          links.forEach((lnk, idx) => {
+            lnk.classList.toggle('is-selected', idx === selectedIndex);
+            lnk.parentElement?.setAttribute('aria-selected', idx === selectedIndex ? 'true' : 'false');
+          });
+          links[selectedIndex]?.scrollIntoView({ block: 'nearest' });
+        }
+      });
+    </script>
+  </body>
+</html>
+
+<style>
+  .drawer-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.9rem 1rem;
+    border-block-end: 1px solid var(--border-subtle);
+    background: var(--bg-subtle);
+    font-family: var(--font-heading);
+    color: var(--text-heading);
+  }
+  .drawer-body {
+    padding: 0.85rem;
+    overflow-y: auto;
+    max-block-size: calc(100dvh - 58px);
+  }
+</style>

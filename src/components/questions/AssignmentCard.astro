@@ -1,0 +1,28 @@
+---
+import InteractiveQuestion from './InteractiveQuestion.astro';
+import type { CanonicalQuestionRecord } from '../../data/assignments/types';
+
+interface Props {
+  item: CanonicalQuestionRecord;
+  showLectureLink?: boolean;
+  showAssignmentLink?: boolean;
+  compactAnchor?: boolean;
+  instanceKey?: string;
+}
+
+const {
+  item,
+  showLectureLink = true,
+  showAssignmentLink = true,
+  compactAnchor = false,
+  instanceKey = '',
+} = Astro.props;
+---
+
+<InteractiveQuestion
+  item={item}
+  showLectureLink={showLectureLink}
+  showAssignmentLink={showAssignmentLink}
+  compactAnchor={compactAnchor}
+  instanceKey={instanceKey}
+/>

@@ -1,0 +1,115 @@
+{
+  "pdfPage": 90,
+  "sourcePdfFilename": "PHY211_Final_Revision.pdf",
+  "sourcePdfPages": 90,
+  "driftVelocityCorrection": {
+    "location": "المحاضرة السادسة — مثال (1): حساب سرعة انجراف الإلكترونات في سلك نحاسي (صفحة 47 في PDF)",
+    "printedValuesLatex": "I = 10\\,\\text{A},\\quad n = 8.48\\times 10^{28}\\,\\text{m}^{-3},\\quad |q| = 1.6\\times 10^{-19}\\,\\text{C},\\quad A = 3.31\\times 10^{-6}\\,\\text{m}^2",
+    "calculationLatex": "v_d = \\frac{|I|}{n|q|A} = \\frac{10}{(8.48\\times 10^{28})(1.6\\times 10^{-19})(3.31\\times 10^{-6})} = \\frac{10}{4.491\\times 10^4} \\approx 2.23\\times 10^{-4}\\,\\text{m/s}",
+    "verifiedResultLatex": "v_d = 2.23\\times 10^{-4}\\,\\text{m/s}",
+    "olderManuscriptValueLatex": "2.46\\times 10^{-4}\\,\\text{m/s}",
+    "limitationNote": "لم تتوفر شريحة المحاضرة السادسة الأصلية (PDF/PPTX) في مجلد المشروع للتحقق مما إذا كانت المساحة أو التيار مختلفين في الشريحة الأصلية؛ لذا تم توحيد المعطيات والتعويض والإجابة النهائية في الطبعة المعتمدة من PDF وفي البوابة التعليمية على القيمة الصحيحة حسابياً للمعطيات المطبوعة ($2.23\\times 10^{-4}\\,\\text{m/s}$) مع توثيق القيمة الأقدم بشفافية."
+  },
+  "scientificRefinements": [
+    {
+      "area": "مركبات القوى واتجاه المحصلة المتجهة (Vector Components θ vs. Resultant Angle Φ)",
+      "before": "$\\phi = \\tan^{-1}(F_y / F_x)$ دون تمييز واضح بين $\\theta$ و$\\Phi$ أو تصحيح الأرباع",
+      "after": "$F_x = F\\cos\\theta$، $F_y = F\\sin\\theta$، $F = \\sqrt{F_x^2 + F_y^2}$، $\\Phi = \\tan^{-1}(F_y/F_x) \\equiv \\operatorname{atan2}(F_y, F_x)$ مع التمييز الصريح بين $\\theta$ و$\\Phi$ وتحديد الربع",
+      "scope": "ورقة القوانين (ص 3)، المحاضرة 1 (قسم 3.2)، المحاضرة 2 (مثال 2)"
+    },
+    {
+      "area": "الحركة الدائرية في مجال مغناطيسي (Magnetic Circular Motion)",
+      "before": "$r = \\frac{mv}{qB}$، $\\omega = \\frac{qB}{m}$، $T = \\frac{2\\pi m}{qB}$",
+      "after": "$r = \\frac{mv}{|q|B}$، $\\omega_c = \\frac{|q|B}{m}$، $T = \\frac{2\\pi m}{|q|B}$ ($|q|$ للمقادير، وإشارة $q$ لاتجاه الدوران)",
+      "scope": "ورقة القوانين (ص 4)، المحاضرة 8، تدريبات الامتحان"
+    },
+    {
+      "area": "تيار الانجراف وإشارة الشحنة (Drift Current & Charge Sign)",
+      "before": "$I = n A v_d q$",
+      "after": "$|I| = n A |q| v_d$ مع توضيح أن الإلكترونات تنجرف عكس التيار الاصطلاحي",
+      "scope": "ورقة القوانين (ص 4)، المحاضرة 6"
+    },
+    {
+      "area": "قوة العدسة ووضوح الرموز (Lens Power & Symbol Clarity)",
+      "before": "$F = \\frac{100}{f(\\text{cm})}$",
+      "after": "$P_{\\text{lens}} = \\frac{1}{f(\\text{m})} = \\frac{100}{f(\\text{cm})}$ ($1\\,\\text{D} = 1\\,\\text{m}^{-1}$) مع ذكر رمز الشرائح $F$",
+      "scope": "ورقة القوانين (ص 4)، المحاضرة 10"
+    },
+    {
+      "area": "الطول الموجي في الوسط (Wavelength in a Medium)",
+      "before": "$n = \\frac{\\lambda}{\\lambda_n}$",
+      "after": "$n = \\frac{c}{v} = \\frac{\\lambda_0}{\\lambda_n} \\implies \\lambda_n = \\frac{\\lambda_0}{n}$ (مع ثبات التردد $f$)",
+      "scope": "ورقة القوانين (ص 4)، المحاضرة 10، تدريبات الامتحان"
+    },
+    {
+      "area": "تفريق الرمز $\\rho$ (Dual Symbol $\\rho$ Disambiguation)",
+      "before": "$\\rho$ دون تقييد",
+      "after": "كثافة الشحنة الحجمية $\\rho$ ($\\text{C/m}^3$، م 2–3) مقابل المقاومة النوعية $\\rho$ ($\\Omega\\cdot\\text{m}$، م 6)",
+      "scope": "ورقة القوانين (ص 3–4)، المحاضرات 2 و3 و6"
+    },
+    {
+      "area": "كثافة الطاقة الكهربية والعوازل (Electric Energy Density)",
+      "before": "$u = \\frac{1}{2}\\varepsilon_0 E^2$ دون تقييد",
+      "after": "في الفراغ/الهواء $u = \\frac{1}{2}\\varepsilon_0 E^2$؛ وفي عازل خطي $u = \\frac{1}{2}\\kappa\\varepsilon_0 E^2 = \\frac{1}{2}\\varepsilon E^2$",
+      "scope": "ورقة القوانين (ص 4)، المحاضرة 5"
+    }
+  ],
+  "imageInventory": {
+    "manifestSlots": 159,
+    "filesPresentInAssets": 158,
+    "embeddedInPdfAndSite": 115,
+    "excludedRedundantOrLowQuality": 43,
+    "missingAsset": "115.jpg",
+    "missingAssetNote": "يحتوي مجلد الأصول الأصلي `assets/` على 158 ملفاً (من `1.jpg` إلى `159.jpg` مع غياب `115.jpg`). يقع الملف المفقود تسلسلياً بين `114.jpg` (مخطط دائرة المكثف المتردد في المحاضرة 9) و`116.jpg` (منحنيات الجهد والتيار للمكثف). نظراً لعدم توفر ملفات PDF أصلية للمحاضرات في مساحة العمل، يبقى `115.jpg` غير قابل للاستعادة، ولا يُحدث غيابه أي فجوة تعليمية لأن الثلاثية البصرية (`114.jpg`، `116.jpg`، `117.jpg`) مكتملة بالفعل. لم يتم تصنيع شكل بديل أو إعادة ترقيم الأصول."
+  },
+  "evidencePolicy": [
+    "مفاتيح الإجابة الرسمية (`Official Key — رسمي`): مطبقة على Assignment 2 (Test Bank) وAssignment 3 وAssignment 4.",
+    "الحلول المستنتجة والمشروحة (`Derived Answer — مستنتج`): مطبقة على Assignment 1 وAssignments 5–9 دون تحويلها إلى مفاتيح رسمية.",
+    "واجبات المحاضرة (`Lecture Homework — واجب محاضرة`): مسألتا المحاضرة السابعة (HW1 وHW2) مصنفتان كواجب محاضرة محلول وليستا واجبات مرقمة مختلقة.",
+    "حزمة `Assignments 5–9`: أُبقيت بتسميتها المجمّعة الأصلية (Q1–Q40) دون اختلاق أرقام واجبات فردية.",
+    "تكرار `Assignment 1 Q8` و`Assignment 3 Q13`: محفوظان كلاهما ضمن البنود الـ 114 مع توثيق التكرار صراحةً.",
+    "ملاحظات المحاضرات (`Student Lecture Note`) وتوصيات الأولوية (`Derived Study Recommendation`): معروضة بشارات واضحة دون الادعاء بأنها لائحة امتحان رسمية أو ضمان لأسئلة الاختبار."
+  ],
+  "externalReports": [
+    {
+      "file": "PHY211_Content_Audit.md",
+      "exists": true,
+      "role": "تقرير التدقيق العلمي والرياضي وحصر الصور للكتاب المصدري"
+    },
+    {
+      "file": "PHY211_Image_Manifest.csv",
+      "exists": true,
+      "role": "سجل الأصول الكامل (159 موضعاً، 158 ملفاً، 115 شكلاً مدمجاً)"
+    },
+    {
+      "file": "PHY211_PDF_QA.md",
+      "exists": true,
+      "role": "تقرير ضمان الجودة البصرية والبنيوية لملف PDF ذي الـ 90 صفحة"
+    },
+    {
+      "file": "PDF_TO_SITE_CONTENT_MAP.csv",
+      "exists": true,
+      "role": "خريطة التطابق الكاملة من جميع صفحات PDF الـ 90 إلى مسارات الموقع"
+    },
+    {
+      "file": "SITE_CONTENT_AUDIT.md",
+      "exists": true,
+      "role": "تقرير تدقيق التغطية والاتساق بين PDF والموقع التعليمي"
+    },
+    {
+      "file": "SITE_QA.md",
+      "exists": true,
+      "role": "تقرير اختبار البناء والمتصفح والجودة البصرية لموقع Astro"
+    },
+    {
+      "file": "VECTOR_FORMULA_AUDIT.md",
+      "exists": true,
+      "role": "تقرير تدقيق معادلات تحليل القوى والتمييز بين θ وΦ واختبار الأرباع الأربعة"
+    },
+    {
+      "file": "QUESTION_INTERACTIVITY_AUDIT.md",
+      "exists": true,
+      "role": "تقرير تدقيق تفاعلية جميع بنود بنك الواجبات (114 بنداً) وتدريبات الامتحان"
+    }
+  ]
+}
