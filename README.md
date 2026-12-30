@@ -4,22 +4,22 @@ A fast, static, RTL-first **Astro** educational website transforming the complet
 
 ## Key Features
 
-- **Complete 10-Lecture Curriculum:** All 10 lectures (`/lectures/01-.../` through `/lectures/10-.../`) with Arabic explanations, isolated English scientific terminology, build-time KaTeX equations, 115 Astro-optimized original figures with lightbox zoom, solved examples, instructor lecture notes, interactive lecture-end questions, and summaries.
+- **Complete 10-Lecture Curriculum:** All 10 lectures (`/lectures/01-.../` through `/lectures/10-.../`) with Arabic explanations, English scientific terminology isolated from RTL text, build-time KaTeX equations, 115 build-optimized original figures with lightbox zoom, solved examples, instructor lecture notes, interactive lecture-end questions, and summaries.
 - **Fully Interactive Assignment System (114 / 114 Entries):**
   - Consolidated Interactive Question Bank (`/assignments/`) with 7-facet filtering (search, assignment, lecture, provenance status, question type, progress status, sort), live-synced 114-row Quick Index table, and per-assignment progress cards.
   - **6 Dedicated Interactive Assignment Practice Pages** (`/assignments/assignment-1/`, `/assignments/assignment-2-testbank/`, `/assignments/assignment-3/`, `/assignments/assignment-4/`, `/assignments/assignments-5-9/`, `/assignments/lecture-7-homework/`) supporting **Study Mode**, **Exam Mode** (hidden answers, final score summary, **Retry Incorrect Questions**), and **Review Mode**.
   - Supports **Single-Choice MCQ**, **Numerical** (decimal, scientific notation, physical units, configurable tolerances), **Short-Answer** (self-assessment without brittle text auto-grading), **True/False**, **Multi-Select**, and **Incomplete-Source** records.
-  - Strict source provenance badges (`Official Key`, `Derived Answer`, `Lecture Homework`) and preserved `Assignment 1 Q8 ↔ Assignment 3 Q13` duplicate link with unique non-conflicting IDs.
+  - Strict provenance badges for sources (`Official Key`, `Derived Answer`, `Lecture Homework`) and preserved `Assignment 1 Q8 ↔ Assignment 3 Q13` duplicate link with unique non-conflicting IDs.
 - **Interactive Exam Practice (`/exam-practice/`):** Complete Section 14 priority topics (`14.1–14.3`) and all **11** representative exam-style practice questions powered by the same interactive quiz engine with Study/Exam/Review modes and priority/lecture filters.
 - **Searchable Formula Sheet (`/formula-sheet/`):** All 7 fundamental constants and 42 formulas across 10 subject categories with subject/lecture filters, Arabic + English search, sign/direction conventions, interactive question links, and one-click LaTeX copy.
-- **Browser-Local Progress Persistence:** Cross-page synchronized progress stored safely in `localStorage` (`phy211-question-progress-v2`) with an accessible confirmation modal for scoped or full reset (no backend or login required).
+- **Browser-Local Progress Persistence:** Cross-page synchronized progress stored safely in `localStorage` (`phy211-question-progress-v2`) with an accessible confirmation modal for scoped or full reset, without requiring a backend or login.
 - **Site-Wide Arabic + English Search (`Ctrl+K`), Dark Mode, A4 Print CSS & Original 90-Page PDF Reference (`/pdf/`).**
 
 ---
 
 ## Commands
 
-Run from the workspace root (`d:\dev folder\physics`):
+Run these commands from the repository root:
 
 | Command | Purpose |
 | :--- | :--- |
@@ -73,7 +73,7 @@ physics
 │   ├── validate-content.mjs       # 31-check validator + question-interactivity-report.json generator
 │   └── qa-site.mjs                # Playwright E2E + visual QA suite
 ├── VECTOR_FORMULA_AUDIT.md        # Vector equations, θ vs Φ distinction, & quadrant test audit
-├── QUESTION_INTERACTIVITY_AUDIT.md# 114-entry interactivity coverage & provenance audit
+├── QUESTION_INTERACTIVITY_AUDIT.md  # 114-entry interactivity coverage & provenance audit
 ├── question-interactivity-report.json # Machine-readable interactivity coverage report
 ├── SITE_QA.md                     # Build, test, Playwright, and Visual QA report
 └── PHY211_Final_Revision.pdf      # Original unmodified 90-page source PDF
@@ -139,7 +139,7 @@ Set `questionType: "numerical"` and define one or more entries in `numericalFiel
 }
 ```
 - The validator (`src/lib/question-validation.ts`) computes `tolerance = Math.max(absoluteTolerance ?? 0, Math.abs(expected) * (relativeTolerance ?? 0.02))`.
-- Students may type decimals (`40`, `0.714`), negative numbers (`-37`, `−37`), scientific notation (`4e1`, `4.0E+1`, `2.5 × 10^-4`), or include the unit (`40 V`).
+- Students can type decimals (`40`, `0.714`), negative numbers (`-37`, `−37`), scientific notation (`4e1`, `4.0E+1`, `2.5 × 10^-4`), or include the unit (`40 V`).
 - `precisionNote` is shown **only inside the solution panel** after submission or explicit solution reveal so it never spoils the question beforehand.
 
 ### 4. How Local Progress Is Stored
