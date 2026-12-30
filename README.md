@@ -37,7 +37,7 @@ Run from the workspace root (`d:\dev folder\physics`):
 ## Project Structure
 
 ```text
-d:\dev folder\physics\
+physics 
 ├── src/
 │   ├── assets/figures/            # 115 selected educational figures (optimized at build time)
 │   ├── components/
